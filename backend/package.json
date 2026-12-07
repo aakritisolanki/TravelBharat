@@ -18,7 +18,8 @@
     "test:watch": "vitest",
     "seed": "node src/seeds/seed.js",
     "seed:fresh": "node src/seeds/seed.js --fresh",
-    "db:verify": "node src/seeds/verify.js"
+    "db:verify": "node src/seeds/verify.js",
+    "images:fetch": "node src/seeds/fetch-images.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

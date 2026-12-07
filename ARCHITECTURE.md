@@ -592,7 +592,7 @@ A restrained, editorial design — closer to a museum publication than a travel-
 | ID | Question | My recommendation |
 |---|---|---|
 | **D-1** | Development database: Docker MongoDB, or Atlas M0 free tier? | **Docker for dev, Atlas for production** |
-| **D-2** | Images for seed data: you supply them, Wikimedia + credits, or designed placeholders for now? | **Placeholders now, real images before deployment** |
+| **D-2** | ~~Images for seed data~~ — **RESOLVED**: use real photographs from an online source | **Wikimedia**, implemented — see §19 |
 | **D-3** | Backend host — do you have an AWS account available? | Decide at Phase 9, not now |
 | **D-4** | TypeScript on the frontend? | **Yes — TS frontend, JS backend** |
 | **D-5** | *(added in Phase 2)* Next 16 caching model: the established `export const revalidate` ISR model, or the new opt-in **Cache Components** (`use cache` / `cacheLife` / `cacheTag`)? | **Established ISR model.** Our caching need is plain time-based revalidation of public content. Cache Components adds `use cache` scopes, cacheLife profiles and dynamic-hole semantics for benefits we don't need — §6 says prefer the simplest professional solution. Not enabling `cacheComponents` in `next.config.ts`. Revisitable at Phase 7 without restructuring |
@@ -684,4 +684,66 @@ complete and working; empty placeholder files would violate Rule 9.
 
 ---
 
-**End of Phase 2. Awaiting approval to begin Phase 3 (Database).**
+## 19. Image Sourcing — D-2 Resolved
+
+Decision D-2 was resolved in favour of **real photographs sourced from Wikimedia**, replacing
+the interim placeholder graphics. This supersedes §11 and risk R-3.
+
+### Why Wikimedia rather than a stock-photo API
+
+| | Wikimedia | Unsplash / Pexels / Pixabay |
+|---|---|---|
+| API key | Not required | Required, with per-key rate limits |
+| Subject accuracy | Photographs **of the specific monument** | Generic travel imagery that merely matches a keyword |
+| Licensing | Explicit per file, machine-readable | Varies; often permissive but less traceable |
+| Coverage of Indian heritage sites | Extensive | Patchy for lesser-known sites |
+
+For an encyclopedia of specific named places, subject accuracy decides it. A generic
+"Indian fort" stock photo on the Amer Fort page would be a factual misrepresentation — the
+same class of problem as fabricating a fact, which Rule 18 forbids.
+
+### How images are selected
+
+`npm run images:fetch` resolves each destination to its Wikipedia article and takes the images
+**used in that article**, rather than running an image search. Article images have been chosen
+by editors as depicting the subject, which is a far stronger guarantee than keyword matching.
+
+Candidates are then filtered (no SVG/audio/PDF, no icons, maps, flags or logos, nothing under
+400px) and **ranked**, because the first image becomes the card thumbnail and detail-page hero:
+the article's own lead image scores highest, then a filename naming the subject, then landscape
+orientation; interior details and diagrams are penalised.
+
+Six articles resolved incorrectly by search — "Munnar Tea Gardens" landed on a road article,
+"Vittala Temple" on a survey of Karnataka architecture. Those are pinned in an
+`ARTICLE_OVERRIDES` map, each title verified against the live API before being added.
+
+Results are cached to `seeds/data/images.json`, so seeding is offline, deterministic, and does
+not hit Wikimedia on every run.
+
+### Attribution is enforced, not assumed
+
+Nearly every image is CC BY or CC BY-SA, which requires naming the author, stating the licence
+and linking to the source. All three are stored per image (`credit`, `sourceUrl`), an image
+whose licence metadata cannot be read is **discarded rather than used unattributed**, and
+`npm run db:verify` fails the build if any photograph is missing a credit or source link.
+
+`sourceUrl` was added to the image subdocument for this: a credit string alone does not satisfy
+CC BY-SA, which expects a link back to the original.
+
+### Runtime behaviour and the production path
+
+Wikimedia rate-limits repeated fetches (429), and hotlinking at scale is discouraged. This is
+handled by `next/image`: the **Next.js server** fetches each source image rarely and serves its
+own optimised, resized copies from our origin, with `minimumCacheTTL` set to 30 days. Visitors
+never contact `upload.wikimedia.org`.
+
+**Before production**, images should be re-hosted through the backend's existing Cloudinary
+storage driver so the site has no runtime dependency on Wikimedia at all. The seeded records
+already carry everything needed to re-upload and preserve attribution.
+
+The generated SVG placeholders are retained as a fallback for any destination with no usable
+photograph. Currently 62/62 have real images, so none are in use.
+
+---
+
+**End of Phase 4. Awaiting approval to begin Phase 5 (Frontend).**

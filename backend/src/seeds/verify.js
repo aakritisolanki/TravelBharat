@@ -215,7 +215,38 @@ async function checkContentQuality() {
     0,
   );
 
+  // Licensing. Nearly every seeded photograph is CC BY or CC BY-SA, which
+  // requires naming the author, stating the licence and linking to the source.
+  // Publishing one without attribution is a licence breach, so these are hard
+  // failures rather than warnings.
+  check(
+    'photographs missing an attribution credit',
+    await Destination.countDocuments({
+      images: { $elemMatch: { url: /wikimedia/, credit: { $in: [null, ''] } } },
+    }),
+    0,
+  );
+  check(
+    'photographs missing a source link',
+    await Destination.countDocuments({
+      images: { $elemMatch: { url: /wikimedia/, sourceUrl: { $in: [null, ''] } } },
+    }),
+    0,
+  );
+
+  const [withPhotos, onPlaceholders, imageTotals] = await Promise.all([
+    Destination.countDocuments({ 'images.url': /wikimedia/ }),
+    Destination.countDocuments({ 'images.url': /placeholders/ }),
+    Destination.aggregate([
+      { $project: { n: { $size: '$images' } } },
+      { $group: { _id: null, total: { $sum: '$n' } } },
+    ]),
+  ]);
+
   report('total destinations', total);
+  report('with licensed photographs', withPhotos);
+  report('falling back to placeholders', onPlaceholders);
+  report('total images', imageTotals[0]?.total ?? 0);
   report('published', await Destination.countDocuments({ published: true }));
   report('unpublished (draft)', await Destination.countDocuments({ published: false }));
   report('featured', await Destination.countDocuments({ featured: true }));

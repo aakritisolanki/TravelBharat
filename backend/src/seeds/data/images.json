@@ -1,0 +1,2565 @@
+{
+  "generatedAt": "2026-08-08T19:02:17.893Z",
+  "source": "Wikimedia / English Wikipedia article images",
+  "note": "Each image requires attribution. The seed script writes artist, licence and source page into the image credit field.",
+  "destinations": {
+    "amer-fort": {
+      "slug": "amer-fort",
+      "article": "Amber Fort",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/1920px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:20191219_Fort_Amber,_Amer,_Jaipur_0955_9481.jpg",
+          "artist": "Jakub Hałun",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Amber Fort seen from the bank of Maotha Lake, Jaigarh Fort on the hills in the background",
+          "fileTitle": "File:20191219 Fort Amber, Amer, Jaipur 0955 9481.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sheesh_Mahal%2C_Amer_Fort%2C_India.jpg/1920px-Sheesh_Mahal%2C_Amer_Fort%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sheesh_Mahal,_Amer_Fort,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Architectural arch in Sheesh Mahal (Mirror Palace), Amer Fort. 967 CE. UNESCO World Heritage Site. Amer, Amber, Jaipur, Rajasthan, India.",
+          "fileTitle": "File:Sheesh Mahal, Amer Fort, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Outer_walls_of_Amer_Fort%2C_India.jpg/1920px-Outer_walls_of_Amer_Fort%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Outer_walls_of_Amer_Fort,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Hindu women in saris walking the outer walls of Amer Fort. UNESCO World Heritage Site. Amer, Amber, Jaipur, Rajasthan, India.",
+          "fileTitle": "File:Outer walls of Amer Fort, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Embossed_silver_artwork_in_Sheesh_Mahal%2C_Amer_Fort%2C_India.jpg/1920px-Embossed_silver_artwork_in_Sheesh_Mahal%2C_Amer_Fort%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Embossed_silver_artwork_in_Sheesh_Mahal,_Amer_Fort,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "The mirror mosaics and coloured glasses. Embossed silver artwork in Sheesh Mahal (Mirror Palace) of Amer Fort. 967 CE. UNESCO World Heritage Site. Amer, Amber, Jaipur, Rajasthan, India.",
+          "fileTitle": "File:Embossed silver artwork in Sheesh Mahal, Amer Fort, India.jpg"
+        }
+      ]
+    },
+    "hawa-mahal": {
+      "slug": "hawa-mahal",
+      "article": "Hawa Mahal",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1920px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg",
+          "artist": "Chainwit.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "East facade of Hawa Mahal, Jaipur, Rajasthan",
+          "fileTitle": "File:East facade Hawa Mahal Jaipur from ground level (July 2022) - img 01.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Top_2_Stories_of_Hawa_Mahal_Jaipur.jpg/1920px-Top_2_Stories_of_Hawa_Mahal_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Top_2_Stories_of_Hawa_Mahal_Jaipur.jpg",
+          "artist": "Sameer Goyal",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Hawa Mahal is an icon of Jaipur. It is one of the most visited places in Jaipur. In this photo, you are watching top 2 stories of Hawa Mahal through a Jharokha.",
+          "fileTitle": "File:Top 2 Stories of Hawa Mahal Jaipur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Jaipur%2C_India%2C_Hawa_Mahal_Palace.jpg/1920px-Jaipur%2C_India%2C_Hawa_Mahal_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaipur,_India,_Hawa_Mahal_Palace.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Hawa Mahal (\"Palace of Winds\" or \"Palace of the Breeze\"). Jaipur, Rajasthan, India.",
+          "fileTitle": "File:Jaipur, India, Hawa Mahal Palace.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Inside_hawa_mahal_looking_east_towards_the_famous_facade.jpg/1920px-Inside_hawa_mahal_looking_east_towards_the_famous_facade.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_hawa_mahal_looking_east_towards_the_famous_facade.jpg",
+          "artist": "Chainwit.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Inside Hawa Mahal, looking east",
+          "fileTitle": "File:Inside hawa mahal looking east towards the famous facade.jpg"
+        }
+      ]
+    },
+    "city-palace-jaipur": {
+      "slug": "city-palace-jaipur",
+      "article": "City Palace, Jaipur",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg/1920px-Chandra_Mahal%2C_City_Palace%2C_Jaipur%2C_20191218_0951_9043.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Chandra_Mahal,_City_Palace,_Jaipur,_20191218_0951_9043.jpg",
+          "artist": "Jakub Hałun",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Chandra Mahal, City Palace, Jaipur",
+          "fileTitle": "File:Chandra Mahal, City Palace, Jaipur, 20191218 0951 9043.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Sobha_Niwas%2C_Jaipur_City_Palace.jpg/1920px-Sobha_Niwas%2C_Jaipur_City_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sobha_Niwas,_Jaipur_City_Palace.jpg",
+          "artist": "Chainwit.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Sobha Niwas, Chandra Mahal, Jaipur City Palace",
+          "fileTitle": "File:Sobha Niwas, Jaipur City Palace.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Pritam_Niwas_Chawk_Jaipur_City_Palace_%28July_2022%29.jpg/1920px-Pritam_Niwas_Chawk_Jaipur_City_Palace_%28July_2022%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pritam_Niwas_Chawk_Jaipur_City_Palace_(July_2022).jpg",
+          "artist": "Chainwit.",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Pritam Niwas Chawk",
+          "fileTitle": "File:Pritam Niwas Chawk Jaipur City Palace (July 2022).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Jaipur_city_palace_interior.jpg/1920px-Jaipur_city_palace_interior.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaipur_city_palace_interior.jpg",
+          "artist": "Richard Moross",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "City Palace, Jaipur",
+          "fileTitle": "File:Jaipur city palace interior.jpg"
+        }
+      ]
+    },
+    "jantar-mantar-jaipur": {
+      "slug": "jantar-mantar-jaipur",
+      "article": "Jantar Mantar, Jaipur",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Jantar_Mantar_at_Jaipur.jpg/1920px-Jantar_Mantar_at_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar_at_Jaipur.jpg",
+          "artist": "Knowledge Seeker",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Taken from the observation platform at the top of the Jantar Mantar , showing smaller architectural sundials. The Jantar Mantar is a collection of architectural astronomical instruments, built by Maha",
+          "fileTitle": "File:Jantar Mantar at Jaipur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Jantar_Mantar%2C_Jaipur_India.jpg/1920px-Jantar_Mantar%2C_Jaipur_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jantar_Mantar,_Jaipur_India.jpg",
+          "artist": "Rialfver",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Jantar Mantar in Jaipur (India): an astronomic observation site, built in the early 18th century; 2010: World Heritage Site",
+          "fileTitle": "File:Jantar Mantar, Jaipur India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Jaipur%2C_Jantar_Mantar%2C_Brihat_Samrat_Yantra_%289713595658%29.jpg/1920px-Jaipur%2C_Jantar_Mantar%2C_Brihat_Samrat_Yantra_%289713595658%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaipur,_Jantar_Mantar,_Brihat_Samrat_Yantra_(9713595658).jpg",
+          "artist": "Arian Zwegers from Brussels, Belgium",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Jaipur, Jantar Mantar, Brihat Samrat Yantra Jaipur is the capital and largest city of the Indian state of Rajasthan in Northern India. It was founded on 18 November 1727 by Maharaja Sawai Jai Singh II",
+          "fileTitle": "File:Jaipur, Jantar Mantar, Brihat Samrat Yantra (9713595658).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bhairav_Temple_Jantar_Mantar_Jaipur.jpg/1920px-Bhairav_Temple_Jantar_Mantar_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Bhairav_Temple_Jantar_Mantar_Jaipur.jpg",
+          "artist": "Nagarjun53",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a small temple structure located within the Jantar Mantar complex with the words \"Bhairav temple\" written on a stone plaque. It is supposed to have been constructed at later time period when t",
+          "fileTitle": "File:Bhairav Temple Jantar Mantar Jaipur.jpg"
+        }
+      ]
+    },
+    "nahargarh-fort": {
+      "slug": "nahargarh-fort",
+      "article": "Nahargarh Fort",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nahargarh_13.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nahargarh_13.jpg",
+          "artist": "Sanyam Bahga",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Roof Terrace of Nahargarh Fort, Jaipur",
+          "fileTitle": "File:Nahargarh 13.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/View_from_Nahargarh_Fort.JPG/1920px-View_from_Nahargarh_Fort.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_Nahargarh_Fort.JPG",
+          "artist": "vsvinaykumar",
+          "licence": "Attribution",
+          "licenceUrl": null,
+          "description": "This is the breath taking view from Nahargarh Fort, which is enjoyed by many visitors.",
+          "fileTitle": "File:View from Nahargarh Fort.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-05.JPG/1920px-Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-05.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-05.JPG",
+          "artist": "Acred99",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Nahargarh Fort Jaipur Rajasthan",
+          "fileTitle": "File:Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-05.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-02.JPG/1920px-Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-02.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-02.JPG",
+          "artist": "Acred99",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Nahargarh Fort compound Jaipur, Rajasthan",
+          "fileTitle": "File:Rajasthan-Jaipur-Nahargarh-Fort-compound-Apr-2004-02.JPG"
+        }
+      ]
+    },
+    "city-palace-udaipur": {
+      "slug": "city-palace-udaipur",
+      "article": "City Palace, Udaipur",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Udaipur_City_Palace.jpg/1920px-Udaipur_City_Palace.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur_City_Palace.jpg",
+          "artist": "Henrik Bennetsen",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "Udaipur - City Palace at Udaipur (Rajasthan, India)",
+          "fileTitle": "File:Udaipur City Palace.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/View_of_the_City_Palace%2C_with_entrance_gateway_in_the_foreground%2C_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_the_City_Palace,_with_entrance_gateway_in_the_foreground,_Udaipur.jpg",
+          "artist": "Baudesson, O.S.",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "View of the City Palace, with entrance gateway in the foreground, Udaipur",
+          "fileTitle": "File:View of the City Palace, with entrance gateway in the foreground, Udaipur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/View_across_courtyards_in_the_City_Palace_looking_towards_the_Pichola_Lake%2C_with_the_Jag_Niwas_%28Lake_Palace%29_in_the_foreground%2C_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_across_courtyards_in_the_City_Palace_looking_towards_the_Pichola_Lake,_with_the_Jag_Niwas_(Lake_Palace)_in_the_foreground,_Udaipur.jpg",
+          "artist": "Baudesson, O.S.",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "View across courtyards in the City Palace looking towards the Pichola Lake, with the Jag Niwas (Lake Palace) in the foreground, Udaipur",
+          "fileTitle": "File:View across courtyards in the City Palace looking towards the Pichola Lake, with the Jag Niwas (Lake Palace) in the foreground, Udaipur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Udaipur_city_palace_01.JPG/1920px-Udaipur_city_palace_01.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur_city_palace_01.JPG",
+          "artist": "Uncle Alf",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Udaipur city palace, Bara Pol (Great Gate)",
+          "fileTitle": "File:Udaipur city palace 01.JPG"
+        }
+      ]
+    },
+    "lake-pichola": {
+      "slug": "lake-pichola",
+      "article": "Lake Pichola",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Udaipur_Lake_India.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur_Lake_India.JPG",
+          "artist": "Uri Sittan Tripo",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Lake Pichola in Udaipur, India",
+          "fileTitle": "File:Udaipur Lake India.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Udaipur%2C_India%2C_Lake_Pichola%2C_Boats.jpg/1920px-Udaipur%2C_India%2C_Lake_Pichola%2C_Boats.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur,_India,_Lake_Pichola,_Boats.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Lake Pichola. Udaipur, Rajasthan, India.",
+          "fileTitle": "File:Udaipur, India, Lake Pichola, Boats.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Udaipur%2C_India%2C_Lake_Palace_on_Lake_Pichola_2.jpg/1920px-Udaipur%2C_India%2C_Lake_Palace_on_Lake_Pichola_2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur,_India,_Lake_Palace_on_Lake_Pichola_2.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Taj Lake Palace (Jag Niwas, 1746) on Lake Pichola is a former summer palace of the royal dynasty of Mewar. Udaipur, Rajasthan, India.",
+          "fileTitle": "File:Udaipur, India, Lake Palace on Lake Pichola 2.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Pichola_lake_sunset.JPG/1920px-Pichola_lake_sunset.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pichola_lake_sunset.JPG",
+          "artist": "Arjuncm3",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Sunset from Karni mata temple, Udaipur. Lake Pichola in foreground",
+          "fileTitle": "File:Pichola lake sunset.JPG"
+        }
+      ]
+    },
+    "jagdish-temple": {
+      "slug": "jagdish-temple",
+      "article": "Jagdish Temple, Udaipur",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Jagdish_Temple_Udaipur.jpg/1920px-Jagdish_Temple_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jagdish_Temple_Udaipur.jpg",
+          "artist": "Ingo Mehling",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Jagdish Temple / Udaipur",
+          "fileTitle": "File:Jagdish Temple Udaipur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Udaipur-Jagdish-Tempel-02-2018-gje.jpg/1920px-Udaipur-Jagdish-Tempel-02-2018-gje.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Udaipur-Jagdish-Tempel-02-2018-gje.jpg",
+          "artist": "Gerd Eichmann",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Udaipur, Jagdish temple",
+          "fileTitle": "File:Udaipur-Jagdish-Tempel-02-2018-gje.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Jagdish_Temple_05.jpg/1920px-Jagdish_Temple_05.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jagdish_Temple_05.jpg",
+          "artist": "Antoine Taveneaux",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Jagdish Temple during Krishna Janmashtami (Udaipur)",
+          "fileTitle": "File:Jagdish Temple 05.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Charan_Naruji_Barhat_fighting_Mughals_with_22_warriors_Jagdish_Temple_Udaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Charan_Naruji_Barhat_fighting_Mughals_with_22_warriors_Jagdish_Temple_Udaipur.jpg",
+          "artist": "Himatdan78",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "A historical painting inside the premises of Jagdish Temple, Udaipur. It depicts the heroic stand of Naruji Barhat and his 22 Charan warriors who sacrificed their lives defending the jagdish temple ag",
+          "fileTitle": "File:Charan Naruji Barhat fighting Mughals with 22 warriors Jagdish Temple Udaipur.jpg"
+        }
+      ]
+    },
+    "mehrangarh-fort": {
+      "slug": "mehrangarh-fort",
+      "article": "Mehrangarh",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Mehrangarh_Fort_sanhita.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mehrangarh_Fort_sanhita.jpg",
+          "artist": "Sanhitasinha",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Mehrangarh Fort is a heritage of Jodhpur Rajasthan.",
+          "fileTitle": "File:Mehrangarh Fort sanhita.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Phool_Mahal_%28Flower_Palace%29_at_Mehrangarh_Fort_Jodhpur_India_25Aug2006.jpg/1920px-Phool_Mahal_%28Flower_Palace%29_at_Mehrangarh_Fort_Jodhpur_India_25Aug2006.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Phool_Mahal_(Flower_Palace)_at_Mehrangarh_Fort_Jodhpur_India_25Aug2006.jpg",
+          "artist": "Everhard van Eimeren",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Phool Mahal (Flower Palace) at Mehrangarh Fort, Jodhpur, India",
+          "fileTitle": "File:Phool Mahal (Flower Palace) at Mehrangarh Fort Jodhpur India 25Aug2006.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Palanquins_at_Mehrangarh_Museum%2C_Jodhpur.jpg/1920px-Palanquins_at_Mehrangarh_Museum%2C_Jodhpur.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Palanquins_at_Mehrangarh_Museum,_Jodhpur.jpg",
+          "artist": "Gili Chupak",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "Grand Palanquin - Mahadol , brought to Jodhpur by Maharaja Abhay Singh as war booty, after defeating governor from Gujarat, Sarbuland Khan. Early 18th century, painted wood work, with glass panes in w",
+          "fileTitle": "File:Palanquins at Mehrangarh Museum, Jodhpur.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Mehrangarh_fort_jodhpur_fort.jpg/1920px-Mehrangarh_fort_jodhpur_fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mehrangarh_fort_jodhpur_fort.jpg",
+          "artist": "Mohammed aquib",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Mehrangarh fort at night",
+          "fileTitle": "File:Mehrangarh fort jodhpur fort.jpg"
+        }
+      ]
+    },
+    "umaid-bhawan-palace": {
+      "slug": "umaid-bhawan-palace",
+      "article": "Umaid Bhawan Palace",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_%282233393509%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1996_-218-20A_Jodhpur_Hotel_Umaid_Bhawan_Palace_(2233393509).jpg",
+          "artist": "Dan Lundberg",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "Hotel Umaid Bhawan Palace in Jodhpur.",
+          "fileTitle": "File:1996 -218-20A Jodhpur Hotel Umaid Bhawan Palace (2233393509).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%22The_Making_of_Umaid_Bhawan_Palace%22.jpg/1920px-%22The_Making_of_Umaid_Bhawan_Palace%22.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:%22The_Making_of_Umaid_Bhawan_Palace%22.jpg",
+          "artist": "Mauryansshivam",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Design of Umaid Bhawan Palace explained",
+          "fileTitle": "File:\"The Making of Umaid Bhawan Palace\".jpg"
+        }
+      ]
+    },
+    "jaisalmer-fort": {
+      "slug": "jaisalmer-fort",
+      "article": "Jaisalmer Fort",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/1920px-Jaisalmer_forteresse.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg",
+          "artist": "Gérard Janot",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "Jaisalmer Fort‎ in Jaisalmer city, Rajasthan, India",
+          "fileTitle": "File:Jaisalmer forteresse.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Street_market_in_Jaisalmer_Fort.jpg/1920px-Street_market_in_Jaisalmer_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Street_market_in_Jaisalmer_Fort.jpg",
+          "artist": "Prof Ranga Sai",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Jaisalmer Fort is built in 1155 AD. It is a 'living fort' with people residing in it even today. It is famous for its yellow sand stone buildings and palaces with intricate carvings. There are markets",
+          "fileTitle": "File:Street market in Jaisalmer Fort.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Puppets_onsale_at_Jaisalmer_Fort.jpg/1920px-Puppets_onsale_at_Jaisalmer_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Puppets_onsale_at_Jaisalmer_Fort.jpg",
+          "artist": "Prof Ranga Sai",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Jaisalmer Fort is built in 1155 AD. It is a 'living fort' with people residing in it even today. It is famous for its yellow sand stone buildings and palaces with intricate carvings. There are markets",
+          "fileTitle": "File:Puppets onsale at Jaisalmer Fort.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Main_gate_of_Jaisalmer_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Main_gate_of_Jaisalmer_Fort.jpg",
+          "artist": "Sougata Bhar",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Main gate (Suraj Prol) of Jaisalmer Fort",
+          "fileTitle": "File:Main gate of Jaisalmer Fort.jpg"
+        }
+      ]
+    },
+    "sam-sand-dunes": {
+      "slug": "sam-sand-dunes",
+      "article": "Thar Desert",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Thar_desert_Rajasthan_India.jpg/1920px-Thar_desert_Rajasthan_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thar_desert_Rajasthan_India.jpg",
+          "artist": "sushmita balasubramani",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "The western state of Rajasthan hosts the large Thar desert in northern India. Sand dunes are common in this dry area. The region is home to Jaipur, Jodhpur and many culturally important cities.",
+          "fileTitle": "File:Thar desert Rajasthan India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Dunes%2C_D%C3%A9sert_du_Thar.jpg/1920px-Dunes%2C_D%C3%A9sert_du_Thar.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dunes,_D%C3%A9sert_du_Thar.jpg",
+          "artist": "Clément Bardot",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Dunes in the Thar Desert (Great Indian Desert)",
+          "fileTitle": "File:Dunes, Désert du Thar.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Johad.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Johad.JPG",
+          "artist": "LRBurdak at English Wikipedia",
+          "licence": "CC BY 2.5",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.5",
+          "description": "View of a johad in Thathawata village.",
+          "fileTitle": "File:Johad.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/House_in_the_Thar.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:House_in_the_Thar.JPG",
+          "artist": "LRBurdak",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "A house in the Thar desert.",
+          "fileTitle": "File:House in the Thar.JPG"
+        }
+      ]
+    },
+    "taj-mahal": {
+      "slug": "taj-mahal",
+      "article": "Taj Mahal",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1920px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_(Edited).jpeg",
+          "artist": "Yann ; edited by Jim Carter",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Taj Mahal, Agra . FP on the English Wikipedia .",
+          "fileTitle": "File:Taj Mahal (Edited).jpeg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/The_main_gateway_%28darwaza%29_to_the_Taj_Mahal.jpg/1920px-The_main_gateway_%28darwaza%29_to_the_Taj_Mahal.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_main_gateway_(darwaza)_to_the_Taj_Mahal.jpg",
+          "artist": "Matthew T Rader",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The main gateway (darwaza) to the Taj Mahal",
+          "fileTitle": "File:The main gateway (darwaza) to the Taj Mahal.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Taj_Mahal_in_India_-_Kristian_Bertel.jpg/1920px-Taj_Mahal_in_India_-_Kristian_Bertel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_in_India_-_Kristian_Bertel.jpg",
+          "artist": "Kristian Bertel",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Photograph by Kristian Bertel , Wikimedia Commons. One of the 7 wonders of world and one of the major tourist attraction of India . Agra is synonymous with that monument of love, which is the stunning",
+          "fileTitle": "File:Taj Mahal in India - Kristian Bertel.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Taj_Mahal_9794.jpg/1920px-Taj_Mahal_9794.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_9794.jpg",
+          "artist": "Vengolis",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Taj Mahal",
+          "fileTitle": "File:Taj Mahal 9794.jpg"
+        }
+      ]
+    },
+    "agra-fort": {
+      "slug": "agra-fort",
+      "article": "Agra Fort",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Agra_03-2016_10_Agra_Fort.jpg/1920px-Agra_03-2016_10_Agra_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Agra_03-2016_10_Agra_Fort.jpg",
+          "artist": "A.Savin",
+          "licence": "FAL",
+          "licenceUrl": "http://artlibre.org/licence/lal/en",
+          "description": "Agra Fort in Agra, India.",
+          "fileTitle": "File:Agra 03-2016 10 Agra Fort.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Taj_and_jamuna_river_from_Agra_Fort.jpg/1920px-Taj_and_jamuna_river_from_Agra_Fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Taj_and_jamuna_river_from_Agra_Fort.jpg",
+          "artist": "Unknown author",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "",
+          "fileTitle": "File:Taj and jamuna river from Agra Fort.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Scene_of_the_gunpowder_explosion_at_Agra_Fort%2C_29_November_1871.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Scene_of_the_gunpowder_explosion_at_Agra_Fort,_29_November_1871.jpg",
+          "artist": "The ILLUSTRATED LONDON NEWS",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Scene of the gunpowder explosion at Agra Fort on 29 November 1871 in the laboratory or cartridge factory. https://books.google.co.uk/books?id=0cdGU9T66vUC&pg=PA10&lpg https://www.newspapers.com/clip/6",
+          "fileTitle": "File:Scene of the gunpowder explosion at Agra Fort, 29 November 1871.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Inside_Red_Fort%2C_Agra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Inside_Red_Fort,_Agra.jpg",
+          "artist": "Miro Denck",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Miro Denck, mirodenck.com",
+          "fileTitle": "File:Inside Red Fort, Agra.jpg"
+        }
+      ]
+    },
+    "fatehpur-sikri": {
+      "slug": "fatehpur-sikri",
+      "article": "Fatehpur Sikri",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/1920px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg",
+          "artist": "Marcin Białek",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Buland Darwaza gate to Jami Masjid mosque, Fatehpur Sikiri, India.",
+          "fileTitle": "File:Fatehput Sikiri Buland Darwaza gate 2010.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Rear_View_of_Jodha_Bai_Palace%2C_Fatehpur_Sikri.jpg/1920px-Rear_View_of_Jodha_Bai_Palace%2C_Fatehpur_Sikri.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Rear_View_of_Jodha_Bai_Palace,_Fatehpur_Sikri.jpg",
+          "artist": "Beingsachinsir",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Rear View of Jodha Bai Palace, Fatehpur Sikri",
+          "fileTitle": "File:Rear View of Jodha Bai Palace, Fatehpur Sikri.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG/1920px-Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Panch_Mahal-Fatehpur-Fatehpur_Sikri_India0014.JPG",
+          "artist": "Diego Delso",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Panch Mahal, Fatehpur Sikri, India",
+          "fileTitle": "File:Panch Mahal-Fatehpur-Fatehpur Sikri India0014.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Monuments_in_Fatehpur_Sikri.jpg/1920px-Monuments_in_Fatehpur_Sikri.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Monuments_in_Fatehpur_Sikri.jpg",
+          "artist": "Beingsachinsir",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Monuments in Fatehpur Sikri",
+          "fileTitle": "File:Monuments in Fatehpur Sikri.jpg"
+        }
+      ]
+    },
+    "itmad-ud-daulahs-tomb": {
+      "slug": "itmad-ud-daulahs-tomb",
+      "article": "Tomb of I'timād-ud-Daulah",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/I%27tim%C4%81d-ud-Daulah%2C_Agra.jpg/1920px-I%27tim%C4%81d-ud-Daulah%2C_Agra.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:I%27tim%C4%81d-ud-Daulah,_Agra.jpg",
+          "artist": "Muhammad Mahdi Karim",
+          "licence": "GFDL 1.2",
+          "licenceUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:I'timād-ud-Daulah, Agra.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tomb_of_Itmaduddaulah.jpg/1920px-Tomb_of_Itmaduddaulah.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tomb_of_Itmaduddaulah.jpg",
+          "artist": "Royroydeb",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Tomb of Itmad-ud-Daulah, Agra",
+          "fileTitle": "File:Tomb of Itmaduddaulah.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_5.jpg/1920px-Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_5.jpg",
+          "artist": "Royroydeb",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Decoration on the wall of the masoleoum of Itmad-ud-Daulah's tomb",
+          "fileTitle": "File:Decoration on the wall of the masoleoum of Itmad-ud-Daulah's tomb 5.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_4.jpg/1920px-Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_4.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Decoration_on_the_wall_of_the_masoleoum_of_Itmad-ud-Daulah%27s_tomb_4.jpg",
+          "artist": "Royroydeb",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Decoration on the wall of the masoleoum of Itmad-ud-Daulah's tomb",
+          "fileTitle": "File:Decoration on the wall of the masoleoum of Itmad-ud-Daulah's tomb 4.jpg"
+        }
+      ]
+    },
+    "kashi-vishwanath-temple": {
+      "slug": "kashi-vishwanath-temple",
+      "article": "Kashi Vishwanath Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kashi_Vishwanath.jpg",
+          "artist": "Architkumar1234",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "काशी विश्वनाथम",
+          "fileTitle": "File:Kashi Vishwanath.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/The_Prime_Minister%2C_Shri_Narendra_Modi_addressing_at_the_inauguration_of_Kashi_Vishwanath_Dham%2C_in_Varanasi%2C_Uttar_Pradesh_on_December_13%2C_2021_%28105966%29.jpg/1920px-The_Prime_Minister%2C_Shri_Narendra_Modi_addressing_at_the_inauguration_of_Kashi_Vishwanath_Dham%2C_in_Varanasi%2C_Uttar_Pradesh_on_December_13%2C_2021_%28105966%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_addressing_at_the_inauguration_of_Kashi_Vishwanath_Dham,_in_Varanasi,_Uttar_Pradesh_on_December_13,_2021_(105966).jpg",
+          "artist": "Prime Minister's Office",
+          "licence": "GODL-India",
+          "licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+          "description": "The Prime Minister, Shri Narendra Modi addressing at the inauguration of Kashi Vishwanath Dham, in Varanasi, Uttar Pradesh on December 13, 2021.",
+          "fileTitle": "File:The Prime Minister, Shri Narendra Modi addressing at the inauguration of Kashi Vishwanath Dham, in Varanasi, Uttar Pradesh on December 13, 2021 (105966).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ganga_Dwar%2C_Gateway_of_Corridor_of_Kashi_Vishwanath_Temple%2C_Varanasi_2.webp?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ganga_Dwar,_Gateway_of_Corridor_of_Kashi_Vishwanath_Temple,_Varanasi_2.webp",
+          "artist": "Ashvin Kaitabhya , clicked by Abhishek Pandey",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Ganga Dwar (गंगा द्वार), Gateway of corridor that connects the ghats of Ganges with Kashi Vishwanath Temple . The Gateway was built in 2019-2021 as a part of Kashi Vishwanath Corridor Project to resol",
+          "fileTitle": "File:Ganga Dwar, Gateway of Corridor of Kashi Vishwanath Temple, Varanasi 2.webp"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Elevation_of_Kashi_Vishwanath_Temple_1891.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Elevation_of_Kashi_Vishwanath_Temple_1891.jpg",
+          "artist": "Internet Archive Book Images",
+          "licence": "No restrictions",
+          "licenceUrl": "https://www.flickr.com/commons/usage/",
+          "description": "Identifier : indikacountrypeo00hursuoft Title : Indika. The country and the people of India and Ceylon Year : 1891 ( 1890s ) Authors : Hurst, J. F. (John Fletcher), 1834-1903 Subjects : Sri Lanka Indi",
+          "fileTitle": "File:Elevation of Kashi Vishwanath Temple 1891.jpg"
+        }
+      ]
+    },
+    "dashashwamedh-ghat": {
+      "slug": "dashashwamedh-ghat",
+      "article": "Dashashwamedh Ghat",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Dasaswamedh_ghat-varanasi_india-andres_larin.jpg/1920px-Dasaswamedh_ghat-varanasi_india-andres_larin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dasaswamedh_ghat-varanasi_india-andres_larin.jpg",
+          "artist": "Saaremees",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Dasaswamedh Ghat in Varanasi, India",
+          "fileTitle": "File:Dasaswamedh ghat-varanasi india-andres larin.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ganga_Aarti-Dashashwamedh_Ghat_Varanasi_India-Andres_Larin.jpg/1920px-Ganga_Aarti-Dashashwamedh_Ghat_Varanasi_India-Andres_Larin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ganga_Aarti-Dashashwamedh_Ghat_Varanasi_India-Andres_Larin.jpg",
+          "artist": "Saaremees",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Ganga Aarti",
+          "fileTitle": "File:Ganga Aarti-Dashashwamedh Ghat Varanasi India-Andres Larin.jpg"
+        }
+      ]
+    },
+    "sarnath": {
+      "slug": "sarnath",
+      "article": "Sarnath",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site%2C_Sarnath.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ancient_Buddhist_monasteries_near_Dhamekh_Stupa_Monument_Site,_Sarnath.jpg",
+          "artist": "Yusuke Kawasaki",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Ancient Buddhist monasteries near Dhamekh Stupa Monument Site, Sarnath.",
+          "fileTitle": "File:Ancient Buddhist monasteries near Dhamekh Stupa Monument Site, Sarnath.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Sarnath_tibetan_temple_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarnath_tibetan_temple_1.jpg",
+          "artist": "Flying Pharmacist",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "The Tibetan temple in Sarnath, India.",
+          "fileTitle": "File:Sarnath tibetan temple 1.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Sarnath_pillar_stump_and_the_parts.jpg/1920px-Sarnath_pillar_stump_and_the_parts.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarnath_pillar_stump_and_the_parts.jpg",
+          "artist": "Fowler&fowler",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Pieces of the pillar of the lion capital at Sarnath, the lowest portion in situ , on view but protected",
+          "fileTitle": "File:Sarnath pillar stump and the parts.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sarnath_excavation_site_1907_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sarnath_excavation_site_1907_(2).jpg",
+          "artist": "Mechanical Department, Thomason College of Civil Engineering, Roorkee, India, 1911",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "The site of excavation at Sarnath, India in 1907",
+          "fileTitle": "File:Sarnath excavation site 1907 (2).jpg"
+        }
+      ]
+    },
+    "fort-kochi": {
+      "slug": "fort-kochi",
+      "article": "Fort Kochi",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Kochi%2C_Fishing_nets_at_sunset%2C_Kerala%2C_India.jpg/1920px-Kochi%2C_Fishing_nets_at_sunset%2C_Kerala%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets_at_sunset,_Kerala,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Chinese fishing nets (Cheena vala), a type of stationary lift net in India that are fixed land installations for fishing. Fort Kochi, Cochin, Kerala, India.",
+          "fileTitle": "File:Kochi, Fishing nets at sunset, Kerala, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Street_Art_in_Fort_Kochi_by_Ijas_Muhammed.jpg/1920px-Street_Art_in_Fort_Kochi_by_Ijas_Muhammed.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Street_Art_in_Fort_Kochi_by_Ijas_Muhammed.jpg",
+          "artist": "Ijasmuhammed",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Street Art in Fort Kochi by Ijas Muhammed",
+          "fileTitle": "File:Street Art in Fort Kochi by Ijas Muhammed.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Kochi%2C_Fishing_nets%2C_Kerala%2C_India.jpg/1920px-Kochi%2C_Fishing_nets%2C_Kerala%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kochi,_Fishing_nets,_Kerala,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Chinese fishing nets (Cheena vala), a type of stationary lift net in India. Fort Kochi, Cochin, Kerala, India.",
+          "fileTitle": "File:Kochi, Fishing nets, Kerala, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Fort_kochi_steam_boilers.jpg/1920px-Fort_kochi_steam_boilers.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Fort_kochi_steam_boilers.jpg",
+          "artist": "Ranjithsiji",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Steam Boilers in Fort Kochi Beach",
+          "fileTitle": "File:Fort kochi steam boilers.jpg"
+        }
+      ]
+    },
+    "mattancherry-palace": {
+      "slug": "mattancherry-palace",
+      "article": "Mattancherry Palace",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Mattancherry_Palace_DSC_0899.JPG/1920px-Mattancherry_Palace_DSC_0899.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mattancherry_Palace_DSC_0899.JPG",
+          "artist": "Ranjith Siji",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Mattancherry Palace DSC 0899.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mattancherry_palace_murals.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mattancherry_palace_murals.jpg",
+          "artist": "Mark Hills",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Murals at the Mattancherry Palace, Kochi, India. Shiva and Mohini as Parvati looks in distaste",
+          "fileTitle": "File:Mattancherry palace murals.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Mattancherry_palace_at_night.jpg/1920px-Mattancherry_palace_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mattancherry_palace_at_night.jpg",
+          "artist": "Satdeep Gill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Mattancherry palace at night",
+          "fileTitle": "File:Mattancherry palace at night.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Mattancherry_Palace_DSC_0912.JPG/1920px-Mattancherry_Palace_DSC_0912.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mattancherry_Palace_DSC_0912.JPG",
+          "artist": "Ranjith Siji",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Mattancherry Palace DSC 0912.JPG"
+        }
+      ]
+    },
+    "st-francis-church": {
+      "slug": "st-francis-church",
+      "article": "Church of Saint Francis, Kochi",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/St_Francis_Church_Fort_Kochi_DSC_1048.JPG/1920px-St_Francis_Church_Fort_Kochi_DSC_1048.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:St_Francis_Church_Fort_Kochi_DSC_1048.JPG",
+          "artist": "Ranjith Siji",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:St Francis Church Fort Kochi DSC 1048.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/St_Francis_Church%2C_Cochin.jpg/1920px-St_Francis_Church%2C_Cochin.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:St_Francis_Church,_Cochin.jpg",
+          "artist": "Brian Snelson (exfordy)",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "St. Francis Church, the first European Church to be built in India. Burial site of Vasco da Gama. 1503 to 1663 Portuguese, 1664 to 1804 Dutch, 1804 to 1947 British, 1947 onwards Church of South India ",
+          "fileTitle": "File:St Francis Church, Cochin.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/St_Francis_Church_Entrance.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:St_Francis_Church_Entrance.jpg",
+          "artist": "Mangesh Nadkarni",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Towards the entrance in front of St Francis Church",
+          "fileTitle": "File:St Francis Church Entrance.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/India_image_with_Golden_cross_on_it.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:India_image_with_Golden_cross_on_it.png",
+          "artist": "Author Derivative work: Beao; Jayarathina; Jogy T. Mathew",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "India image with golden cross",
+          "fileTitle": "File:India image with Golden cross on it.png"
+        }
+      ]
+    },
+    "eravikulam-national-park": {
+      "slug": "eravikulam-national-park",
+      "article": "Eravikulam National Park",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Eravikulam_National_Park_%2849444006652%29.jpg/1920px-Eravikulam_National_Park_%2849444006652%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Eravikulam_National_Park_(49444006652).jpg",
+          "artist": "Mike Prince from Bangalore, India",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "View of Eravikulam National Park . Taken from Eravikulam National Park Road.",
+          "fileTitle": "File:Eravikulam National Park (49444006652).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Eravikulam_1.jpg/1920px-Eravikulam_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Eravikulam_1.jpg",
+          "artist": "Arun Suresh",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Eravikulam National Park",
+          "fileTitle": "File:Eravikulam 1.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/View_of_Munnar_Mountains.jpg/1920px-View_of_Munnar_Mountains.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_of_Munnar_Mountains.jpg",
+          "artist": "Kaitha Poo Manam",
+          "licence": "CC0",
+          "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "description": "This a Visitor's View image of Munnar Mountains from top of Eravikulam National Park ( മൂന്നാർ മലനിരകളിലേക്ക് ഇരവികുളം ദേശീയോദ്യാനത്തിൽ നിന്നും സന്ദർശകരുടെ ഒരു നോട്ടം )",
+          "fileTitle": "File:View of Munnar Mountains.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Nilgiri_Tahr.jpg/1920px-The_Nilgiri_Tahr.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Nilgiri_Tahr.jpg",
+          "artist": "Manu.mohan",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Photograph of Nilgiri Tahrs at Eravikulam National Park",
+          "fileTitle": "File:The Nilgiri Tahr.jpg"
+        }
+      ]
+    },
+    "munnar-tea-gardens": {
+      "slug": "munnar-tea-gardens",
+      "article": "Munnar",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Munnar_Overview.jpg/1920px-Munnar_Overview.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Munnar_Overview.jpg",
+          "artist": "Kondephy",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "View over Munnar town from North East (see geotag location)",
+          "fileTitle": "File:Munnar Overview.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Tea_plantations_in_Munnar_-_panoramio.jpg/1920px-Tea_plantations_in_Munnar_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tea_plantations_in_Munnar_-_panoramio.jpg",
+          "artist": "www.eatoutzone.com",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Tea plantations in Munnar . Taken from State Highway 18 .",
+          "fileTitle": "File:Tea plantations in Munnar - panoramio.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Munnar_Tea_Plantations-IMG_20250321_093255.jpg/1920px-Munnar_Tea_Plantations-IMG_20250321_093255.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Munnar_Tea_Plantations-IMG_20250321_093255.jpg",
+          "artist": "Rainer Halama",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Munnar - Tea Plantations",
+          "fileTitle": "File:Munnar Tea Plantations-IMG 20250321 093255.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Munnar_K.S.R.T.C_Stand_-_%E0%B4%AE%E0%B5%82%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B5%BC_%E0%B4%95%E0%B5%86.%E0%B4%8E%E0%B4%B8%E0%B5%8D.%E0%B4%86%E0%B5%BC.%E0%B4%9F%E0%B4%BF.%E0%B4%B8%E0%B4%BF_%E0%B4%AC%E0%B4%B8%E0%B5%8D_%E0%B4%B8%E0%B5%8D%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%BE%E0%B5%BB%E0%B4%A1%E0%B5%8D_02.JPG/1920px-Munnar_K.S.R.T.C_Stand_-_%E0%B4%AE%E0%B5%82%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B5%BC_%E0%B4%95%E0%B5%86.%E0%B4%8E%E0%B4%B8%E0%B5%8D.%E0%B4%86%E0%B5%BC.%E0%B4%9F%E0%B4%BF.%E0%B4%B8%E0%B4%BF_%E0%B4%AC%E0%B4%B8%E0%B5%8D_%E0%B4%B8%E0%B5%8D%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%BE%E0%B5%BB%E0%B4%A1%E0%B5%8D_02.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Munnar_K.S.R.T.C_Stand_-_%E0%B4%AE%E0%B5%82%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B4%BE%E0%B5%BC_%E0%B4%95%E0%B5%86.%E0%B4%8E%E0%B4%B8%E0%B5%8D.%E0%B4%86%E0%B5%BC.%E0%B4%9F%E0%B4%BF.%E0%B4%B8%E0%B4%BF_%E0%B4%AC%E0%B4%B8%E0%B5%8D_%E0%B4%B8%E0%B5%8D%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%BE%E0%B5%BB%E0%B4%A1%E0%B5%8D_02.JPG",
+          "artist": "കാക്കര",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Munnar K.S.R.T.C Stand - മൂന്നാർ കെ.എസ്.ആർ.ടി.സി ബസ് സ്റ്റാൻഡ്",
+          "fileTitle": "File:Munnar K.S.R.T.C Stand - മൂന്നാർ കെ.എസ്.ആർ.ടി.സി ബസ് സ്റ്റാൻഡ് 02.JPG"
+        }
+      ]
+    },
+    "alappuzha-backwaters": {
+      "slug": "alappuzha-backwaters",
+      "article": "Kerala backwaters",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/House_Boat_DSW.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:House_Boat_DSW.jpg",
+          "artist": "Augustus Binu : flickr",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "A house Boat View from Vembanad Lake",
+          "fileTitle": "File:House Boat DSW.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Around_Alappuzha_backwaters_Kerala.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Around_Alappuzha_backwaters_Kerala.jpg",
+          "artist": "No machine-readable author provided. Ezeu assumed (based on copyright claims).",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "A picture taken by me in 2001 - while \"roaming around\" in en:Kerala Backwaters on a moving en:Kettuvallam . -- Bhadani 13:21, 24 September 2005 (UTC)",
+          "fileTitle": "File:Around Alappuzha backwaters Kerala.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Kerala_backwaters%2C_Sheep%2C_India.jpg/1920px-Kerala_backwaters%2C_Sheep%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Sheep,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "The Kerala backwaters are a network of lagoons, lakes, interconnected canals and rivers, lying parallel to the Arabian Sea coast of Kerala in southern India. There are many unique species of aquatic l",
+          "fileTitle": "File:Kerala backwaters, Sheep, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Kerala_backwaters%2C_Cruise%2C_India.jpg/1920px-Kerala_backwaters%2C_Cruise%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kerala_backwaters,_Cruise,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Kerala houseboats in the backwaters are one of the prominent tourist attractions in Kerala. Kerala backwaters, South India.",
+          "fileTitle": "File:Kerala backwaters, Cruise, India.jpg"
+        }
+      ]
+    },
+    "gateway-of-india": {
+      "slug": "gateway-of-india",
+      "article": "Gateway of India",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mumbai_03-2016_30_Gateway_of_India.jpg/1920px-Mumbai_03-2016_30_Gateway_of_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mumbai_03-2016_30_Gateway_of_India.jpg",
+          "artist": "A.Savin",
+          "licence": "FAL",
+          "licenceUrl": "http://artlibre.org/licence/lal/en",
+          "description": "The Gateway of India in Mumbai, India",
+          "fileTitle": "File:Mumbai 03-2016 30 Gateway of India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background_%28cropped%29.jpg/1920px-Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Taj_Palace_Hotel_and_Taj_Tower_with_the_iconic_Gateway_of_India_in_the_background_(cropped).jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Panoramic view of Taj Palace Hotel and Taj Tower with the iconic Gateway of India in the background, overlooking the Arabian Sea in Mumbai",
+          "fileTitle": "File:Panoramic view of Taj Palace Hotel and Taj Tower with the iconic Gateway of India in the background (cropped).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Pano-20230403-Gateway-of-India.jpg/1920px-Pano-20230403-Gateway-of-India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pano-20230403-Gateway-of-India.jpg",
+          "artist": "Fuzheado",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Gateway of India, Mumbai, India, panoramic 360 photo",
+          "fileTitle": "File:Pano-20230403-Gateway-of-India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Gateway_of_india_a.jpg/1920px-Gateway_of_india_a.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Gateway_of_india_a.jpg",
+          "artist": "Kprpiyush",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Gateway of india",
+          "fileTitle": "File:Gateway of india a.jpg"
+        }
+      ]
+    },
+    "elephanta-caves": {
+      "slug": "elephanta-caves",
+      "article": "Elephanta Caves",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Elephanta_Caves_Trimurti.jpg/1920px-Elephanta_Caves_Trimurti.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Elephanta_Caves_Trimurti.jpg",
+          "artist": "Christian Haugen",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "The sculptures here were created beginning in the late Gupta Empire, or some time after, and at later dates. Elephanta Island was designated a UNESCO World Heritage Site in 1987 to preserve the artwor",
+          "fileTitle": "File:Elephanta Caves Trimurti.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Shiva_Linga_shrine_in_Elephanta_Caves.jpg/1920px-Shiva_Linga_shrine_in_Elephanta_Caves.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shiva_Linga_shrine_in_Elephanta_Caves.jpg",
+          "artist": "Ricardo Martins",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "",
+          "fileTitle": "File:Shiva Linga shrine in Elephanta Caves.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Grottes_d%27Elephanta_-_Sanctuaire_de_la_grotte_principale.jpg/1920px-Grottes_d%27Elephanta_-_Sanctuaire_de_la_grotte_principale.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Grottes_d%27Elephanta_-_Sanctuaire_de_la_grotte_principale.jpg",
+          "artist": "Patrice78500",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Grottes d'Elephanta - Sanctuaire de la grotte principale",
+          "fileTitle": "File:Grottes d'Elephanta - Sanctuaire de la grotte principale.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Elephanta_caves3.jpg/1920px-Elephanta_caves3.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Elephanta_caves3.jpg",
+          "artist": "Philip Larson",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "",
+          "fileTitle": "File:Elephanta caves3.jpg"
+        }
+      ]
+    },
+    "chhatrapati-shivaji-maharaj-terminus": {
+      "slug": "chhatrapati-shivaji-maharaj-terminus",
+      "article": "Chhatrapati Shivaji Terminus",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chhatrapati_shivaji_terminus%2C_esterno_01.jpg/1920px-Chhatrapati_shivaji_terminus%2C_esterno_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Chhatrapati_shivaji_terminus,_esterno_01.jpg",
+          "artist": "Sailko",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Chhatrapati Shivaji Terminus (formerly Victoria Terminus)",
+          "fileTitle": "File:Chhatrapati shivaji terminus, esterno 01.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Victoria_Terminus_on_Republic_Day_eve.jpg/1920px-Victoria_Terminus_on_Republic_Day_eve.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Terminus_on_Republic_Day_eve.jpg",
+          "artist": "Ubaidullahbudye",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "",
+          "fileTitle": "File:Victoria Terminus on Republic Day eve.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/VictoriaTerminusNameBoard.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:VictoriaTerminusNameBoard.png",
+          "artist": "Anonymousboii",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Old photo of Victoria Terminus, before being renamed Chhatrapati Shivaji Terminus . I took a photo with my camera from my old picture book and cropped it in GIMP",
+          "fileTitle": "File:VictoriaTerminusNameBoard.png"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/VictoriaTerminus1910.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:VictoriaTerminus1910.jpg",
+          "artist": "Anonymousboii",
+          "licence": "CC0",
+          "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "description": "Young boys pose in front of Bombay's Victoria Terminus railway station, circa 1910",
+          "fileTitle": "File:VictoriaTerminus1910.jpg"
+        }
+      ]
+    },
+    "ajanta-caves": {
+      "slug": "ajanta-caves",
+      "article": "Ajanta Caves",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Temptation_of_the_Buddha.jpg/1920px-19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Temptation_of_the_Buddha.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:19th_century_sketch_and_21st_century_photo_collage,_Cave_26_Ajanta,_Temptation_of_the_Buddha.jpg",
+          "artist": "Ms Sarah Welch",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a derivative work on the following two files available on wikimedia commons: 115 Cave 26, the Temptation (34219399812).jpg Ajanta Cave 26 Temptation of the Buddha.jpg",
+          "fileTitle": "File:19th century sketch and 21st century photo collage, Cave 26 Ajanta, Temptation of the Buddha.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Digoba_Stupa.jpg/1920px-19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Digoba_Stupa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:19th_century_sketch_and_21st_century_photo_collage,_Cave_26_Ajanta,_Digoba_Stupa.jpg",
+          "artist": "Ms Sarah Welch",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a derivative work on the following two files available on wikimedia commons: 1880 sketch sanctum digoba stupa side view Cave 26 Ajanta Maharashtra India.jpg Cave 26 Ajanta Caves India - panora",
+          "fileTitle": "File:19th century sketch and 21st century photo collage, Cave 26 Ajanta, Digoba Stupa.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Buddha_Parinirvana.jpg/1920px-19th_century_sketch_and_21st_century_photo_collage%2C_Cave_26_Ajanta%2C_Buddha_Parinirvana.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:19th_century_sketch_and_21st_century_photo_collage,_Cave_26_Ajanta,_Buddha_Parinirvana.jpg",
+          "artist": "Ms Sarah Welch",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a derivative work on the following two files available on wikimedia commons: 100 Cave 26, Buddha in Parinirvana (34219037182).jpg Ajanta Cave 26 Nirvana of the Buddha.jpg",
+          "fileTitle": "File:19th century sketch and 21st century photo collage, Cave 26 Ajanta, Buddha Parinirvana.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/1880_sketch_Buddha_in_sanctum_Cave_17_Ajanta_Maharashtra_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:1880_sketch_Buddha_in_sanctum_Cave_17_Ajanta_Maharashtra_India.jpg",
+          "artist": "J Burgess (1880)",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "The Buddha seated in the sanctum of Cave 17 Ajanta Caves (2nd century BCE to 5th century CE), sketched in 1880 by Burgess. Maharashtra, India",
+          "fileTitle": "File:1880 sketch Buddha in sanctum Cave 17 Ajanta Maharashtra India.jpg"
+        }
+      ]
+    },
+    "ellora-caves": {
+      "slug": "ellora-caves",
+      "article": "Ellora Caves",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Inner_sanctum_with_Mahavira_statue%2C_Ellora_Cave_32.jpg/1920px-Inner_sanctum_with_Mahavira_statue%2C_Ellora_Cave_32.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Inner_sanctum_with_Mahavira_statue,_Ellora_Cave_32.jpg",
+          "artist": "Vasukrishnan57",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Inner sanctum with Mahavira statue, Ellora Cave 32.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Ellora_cave16_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ellora_cave16_001.jpg",
+          "artist": "Y.Shishido",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "Ellora caves. Cave 16. Kailasanatha Temple.",
+          "fileTitle": "File:Ellora cave16 001.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Ellora_Caves_86.jpg/1920px-Ellora_Caves_86.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ellora_Caves_86.jpg",
+          "artist": "Anupamg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Ellora Caves 86.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Ellora_Caves%2C_India%2C_The_Vishvakarma_Buddhist_Cave.jpg/1920px-Ellora_Caves%2C_India%2C_The_Vishvakarma_Buddhist_Cave.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ellora_Caves,_India,_The_Vishvakarma_Buddhist_Cave.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Ellora Caves, Maharashtra, India. 600–1000 CE.",
+          "fileTitle": "File:Ellora Caves, India, The Vishvakarma Buddhist Cave.jpg"
+        }
+      ]
+    },
+    "marina-beach": {
+      "slug": "marina-beach",
+      "article": "Marina Beach",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Chennai_-_bird%27s-eye_view.jpg/1920px-Chennai_-_bird%27s-eye_view.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Chennai_-_bird%27s-eye_view.jpg",
+          "artist": "SlowPhoton",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Bird's-eye view of Chennai city from Chennai Lighthouse near Marina Beach",
+          "fileTitle": "File:Chennai - bird's-eye view.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Marina_Fishermen_Chennai_1_retouched.jpg/1920px-Marina_Fishermen_Chennai_1_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Marina_Fishermen_Chennai_1_retouched.jpg",
+          "artist": "Unknown author",
+          "licence": "CC BY-SA 2.0 de",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+          "description": "",
+          "fileTitle": "File:Marina Fishermen Chennai 1 retouched.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Marina_Beach_Rd%2C_Chennai.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Marina_Beach_Rd,_Chennai.jpg",
+          "artist": "Aslamwonders",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "A view of Marina Beach Rd in the Metro city of Chennai under the maintenance of Chennai Metropolitan Development Authority, Chennai",
+          "fileTitle": "File:Marina Beach Rd, Chennai.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/MarinaProtests1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:MarinaProtests1.jpg",
+          "artist": "Gan13166",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "jallikattu supporters at Marina",
+          "fileTitle": "File:MarinaProtests1.jpg"
+        }
+      ]
+    },
+    "kapaleeshwarar-temple": {
+      "slug": "kapaleeshwarar-temple",
+      "article": "Kapaleeshwarar Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Kapaleeswarar1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kapaleeswarar1.jpg",
+          "artist": "Mohan Krishnan ( en:User talk:Nsmohan",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Kapaleeshwarar temple",
+          "fileTitle": "File:Kapaleeswarar1.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kapaleeshwarar_Temple._Chennai._2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kapaleeshwarar_Temple._Chennai._2010.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Kapaleeshwarar Temple. Chennai. 2010",
+          "fileTitle": "File:Kapaleeshwarar Temple. Chennai. 2010.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Devotees_praying_at_KapaleeshwararTemple%2C_Chennai._2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Devotees_praying_at_KapaleeshwararTemple,_Chennai._2010.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Devotees praying at KapaleeshwararTemple, Chennai. 2010",
+          "fileTitle": "File:Devotees praying at KapaleeshwararTemple, Chennai. 2010.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Pilgrims_taking_offerings_to_festival_from_Kapaleeshwarar_Temple%2C_Chennai._2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pilgrims_taking_offerings_to_festival_from_Kapaleeshwarar_Temple,_Chennai._2010.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Pilgrims taking offerings to festival from Kapaleeshwarar Temple, Chennai. 2010",
+          "fileTitle": "File:Pilgrims taking offerings to festival from Kapaleeshwarar Temple, Chennai. 2010.jpg"
+        }
+      ]
+    },
+    "meenakshi-amman-temple": {
+      "slug": "meenakshi-amman-temple",
+      "article": "Meenakshi Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg/1920px-An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Madurai_city_from_atop_of_Meenakshi_Amman_temple.jpg",
+          "artist": "எஸ்ஸார்",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "An aerial view of Madurai city from atop of Meenakshi Amman temple. Landscape at the horizon is not original and has been badly photoshopped.",
+          "fileTitle": "File:An aerial view of Madurai city from atop of Meenakshi Amman temple.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Meenakshi_Amman_West_Tower.jpg/1920px-Meenakshi_Amman_West_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Meenakshi_Amman_West_Tower.jpg",
+          "artist": "KennyOMG",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "West tower of the Meenakshi Amman Temple in Madurai, Tamil Nadu, India.",
+          "fileTitle": "File:Meenakshi Amman West Tower.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/01MaduraiMeenakshiAmmanTemple%26IndoorCorridorView.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:01MaduraiMeenakshiAmmanTemple%26IndoorCorridorView.jpg",
+          "artist": "brad.coy",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Meenakshi Amman Temple (Tamil: மீனாட்சி அம்மன் கோவில்) is a historic Hindu temple located in the holy city of Madurai, Tamil Nadu, South India.",
+          "fileTitle": "File:01MaduraiMeenakshiAmmanTemple&IndoorCorridorView.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Thousand-Pillared_Hall%2C_16th_century%2C_Meenakshi_Temple_at_Madurai_%283%29_%2836817476384%29.jpg/1920px-Thousand-Pillared_Hall%2C_16th_century%2C_Meenakshi_Temple_at_Madurai_%283%29_%2836817476384%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thousand-Pillared_Hall,_16th_century,_Meenakshi_Temple_at_Madurai_(3)_(36817476384).jpg",
+          "artist": "Richard Mortel from Riyadh, Saudi Arabia",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Thousand-Pillared Hall, 16th century, Meenakshi Temple at Madurai (3) Meenakshi Temple is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India. It is ",
+          "fileTitle": "File:Thousand-Pillared Hall, 16th century, Meenakshi Temple at Madurai (3) (36817476384).jpg"
+        }
+      ]
+    },
+    "shore-temple": {
+      "slug": "shore-temple",
+      "article": "Shore Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg/1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
+          "artist": "Swarna1311",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Shore temple in Mamallapuram gets its name because of its location next to the shore.",
+          "fileTitle": "File:Shore Temple -Mamallapuram -Tamil Nadu -N-TN-C55.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Shore_temple_ariel.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shore_temple_ariel.jpg",
+          "artist": "Karthik Easvur",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Aerial view of the Shore Temple",
+          "fileTitle": "File:Shore temple ariel.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Shore_Temple_night.jpg/1920px-Shore_Temple_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shore_Temple_night.jpg",
+          "artist": "Tushraa",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The Shore Temple is the icon of the ancient monuments of Mahabalipuram. The temple gets its name from its location on the Coromandel shore overseeing the Bay of Bengal. The sculptural excellence symbo",
+          "fileTitle": "File:Shore Temple night.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Shore_Temple_-_Deities.JPG/1920px-Shore_Temple_-_Deities.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Shore_Temple_-_Deities.JPG",
+          "artist": "SatishKumar",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Shore Temple - Deities.JPG"
+        }
+      ]
+    },
+    "pancha-rathas": {
+      "slug": "pancha-rathas",
+      "article": "Pancha Rathas",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Five_Rathas_at_Mahaballipuram%2CTamil_Nadu.jpg/1920px-Five_Rathas_at_Mahaballipuram%2CTamil_Nadu.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Five_Rathas_at_Mahaballipuram,Tamil_Nadu.jpg",
+          "artist": "Arupparia",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Five Rathas at Mahaballipuram,Tamil Nadu",
+          "fileTitle": "File:Five Rathas at Mahaballipuram,Tamil Nadu.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/PanchaRathas.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:PanchaRathas.jpg",
+          "artist": "Daarznieks",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Scheme, Pancha Rathas in Mahabalipuram.",
+          "fileTitle": "File:PanchaRathas.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Five_rathas_1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Five_rathas_1.jpg",
+          "artist": "poobesh a.k.a ECTOTHERMS lakshman",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Compltete view of Pancha Ratahas in Mahabalipuram",
+          "fileTitle": "File:Five rathas 1.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Info_Five_Rathas_Mahabalipuram_Sep22_A7C_02536.jpg/1920px-Info_Five_Rathas_Mahabalipuram_Sep22_A7C_02536.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Info_Five_Rathas_Mahabalipuram_Sep22_A7C_02536.jpg",
+          "artist": "This Photo was taken by Timothy A. Gonsalves . Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page , for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved. Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract .",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Five Rathas information board, Mahabalipuram, Tamil Nadu, India",
+          "fileTitle": "File:Info Five Rathas Mahabalipuram Sep22 A7C 02536.jpg"
+        }
+      ]
+    },
+    "virupaksha-temple": {
+      "slug": "virupaksha-temple",
+      "article": "Virupaksha Temple, Hampi",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg/1920px-Complex_of_Virupaksha_Temple%2C_Hampi_%2804%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Complex_of_Virupaksha_Temple,_Hampi_(04).jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The complex of the Virupaksha Temple in Hampi is a significant architectural marvel and a pivotal site in the region's rich cultural heritage. This temple is dedicated to Lord Shiva and is one of the ",
+          "fileTitle": "File:Complex of Virupaksha Temple, Hampi (04).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Virupaksha_Temple_from_hilltop.jpg/1920px-Virupaksha_Temple_from_hilltop.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_from_hilltop.jpg",
+          "artist": "Basavaraj M",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": ".mw-parser-output .messagebox{margin:4px 0;width:auto;border-collapse:collapse;border:2px solid var(--border-color-progressive,#6485d1);background-color:var(--background-color-neutral-subtle,#fbfcff);",
+          "fileTitle": "File:Virupaksha Temple from hilltop.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Virupaksha_Temple_DSC00910.jpg/1920px-Virupaksha_Temple_DSC00910.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_DSC00910.jpg",
+          "artist": "Titofoodie",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The temple is dedicated to Sri Virupaksha, a form of Lord Shiva. Situated on the banks of Tungabhadra River, a part of the Group of Monumnets at Hampi, designated as Unesco World Heritage Site",
+          "fileTitle": "File:Virupaksha Temple DSC00910.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Virupaksha_Temple_Complex%2C_Interior%2C_Eastern_Sanctuary_1856_photo.jpg/1920px-Virupaksha_Temple_Complex%2C_Interior%2C_Eastern_Sanctuary_1856_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Virupaksha_Temple_Complex,_Interior,_Eastern_Sanctuary_1856_photo.jpg",
+          "artist": "Greenlaw, Alexander John Colonel, born 1818 - died 1870 (photographer)",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "According to V&A Museum source details standard for the Greenlaw 1856 collection of Hampi photographs: Vijayanagara, meaning city of victory was the imperial capital of the last great Hindu empire to ",
+          "fileTitle": "File:Virupaksha Temple Complex, Interior, Eastern Sanctuary 1856 photo.jpg"
+        }
+      ]
+    },
+    "vittala-temple": {
+      "slug": "vittala-temple",
+      "article": "Hampi",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hampi_-_Vittala_Temple_-_Entrance_Gopuram.jpg/1920px-Hampi_-_Vittala_Temple_-_Entrance_Gopuram.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hampi_-_Vittala_Temple_-_Entrance_Gopuram.jpg",
+          "artist": "Ingo Mehling",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Hampi / Karnataka - Vittala Temple - Entrance Gopuram",
+          "fileTitle": "File:Hampi - Vittala Temple - Entrance Gopuram.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Le_temple_Hazara_Rama_Thousand_Vishnu_Avatar_Hampi_Vijayanagar_India_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Le_temple_Hazara_Rama_Thousand_Vishnu_Avatar_Hampi_Vijayanagar_India_2014.jpg",
+          "artist": "Jean-Pierre Dalbéra",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Hazare Rama, or thousand Rama (the 7th avatar of Rama), is one of many Hindu temples in Vijayanagara Karnataka. These bas reliefs, carved before the start of the Mughal Empire in South Asia, show a sp",
+          "fileTitle": "File:Le temple Hazara Rama Thousand Vishnu Avatar Hampi Vijayanagar India 2014.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Krishna_Pushkarani_-_Hampi_Ruins.jpg/1920px-Krishna_Pushkarani_-_Hampi_Ruins.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Krishna_Pushkarani_-_Hampi_Ruins.jpg",
+          "artist": "Dey.sandip",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "This is the sacred pushkarani or tank located on the eastern side of Krishna temple in Hampi, India. It's a fine example of water tank design of Vijayanagar time. The photograph captures the place in ",
+          "fileTitle": "File:Krishna Pushkarani - Hampi Ruins.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Interior_of_Vitthala_temple_mandapa_in_Hampi%2C_Vijayanagara_1880_photo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_Vitthala_temple_mandapa_in_Hampi,_Vijayanagara_1880_photo.jpg",
+          "artist": "Henry Hardy Cole (1885)",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Photographer: Cole, Henry Hardy Medium: Photographic print Years created: 1880-1884 Year published: 1885 Collection now at the British Library Vijayanagara, the City of Victory, was the most powerful ",
+          "fileTitle": "File:Interior of Vitthala temple mandapa in Hampi, Vijayanagara 1880 photo.jpg"
+        }
+      ]
+    },
+    "mysore-palace": {
+      "slug": "mysore-palace",
+      "article": "Mysore Palace",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Mysore_Palace_Morning.jpg/1920px-Mysore_Palace_Morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_Morning.jpg",
+          "artist": "Muhammad Mahdi Karim",
+          "licence": "GFDL 1.2",
+          "licenceUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+          "description": "Front facade of the Mysore Palace in the morning",
+          "fileTitle": "File:Mysore Palace Morning.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Old_Amba_Vilas_Palace_Mysore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Old_Amba_Vilas_Palace_Mysore.jpg",
+          "artist": "Unknown author",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "The Amba Vilas Palace at Mysore(commonly known simply as the Mysore Palace) before the additions to the palace, and specifically the Durbar Hall, made between 1932-1940.",
+          "fileTitle": "File:Old Amba Vilas Palace Mysore.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Mysore_palace_June2025_02.jpg/1920px-Mysore_palace_June2025_02.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mysore_palace_June2025_02.jpg",
+          "artist": "Wanderlust Megha",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Majestic by day, magical by night — Mysore Palace is a royal marvel that captures the soul of Karnataka.",
+          "fileTitle": "File:Mysore palace June2025 02.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mysore_Palace_gate.jpg/1920px-Mysore_Palace_gate.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mysore_Palace_gate.jpg",
+          "artist": "Muhammad Mahdi Karim",
+          "licence": "GFDL 1.2",
+          "licenceUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+          "description": "Gate of the Mysore Palace",
+          "fileTitle": "File:Mysore Palace gate.jpg"
+        }
+      ]
+    },
+    "chamundeshwari-temple": {
+      "slug": "chamundeshwari-temple",
+      "article": "Chamundeshwari Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Chamundeshwari_Temple_Mysore.jpg/1920px-Chamundeshwari_Temple_Mysore.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Chamundeshwari_Temple_Mysore.jpg",
+          "artist": "Rithwik",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Chamundeswari Temple, Mysore",
+          "fileTitle": "File:Chamundeshwari Temple Mysore.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Nandi%2C_the_bull-Chamundi_hills.jpg/1920px-Nandi%2C_the_bull-Chamundi_hills.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Nandi,_the_bull-Chamundi_hills.jpg",
+          "artist": "Ramesh NG",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "Vehicle of Shiva: The bull Nandi is Shiva's primary vehicle and is the principal gana (follower) of Shiva.",
+          "fileTitle": "File:Nandi, the bull-Chamundi hills.jpg"
+        }
+      ]
+    },
+    "lalbagh-botanical-garden": {
+      "slug": "lalbagh-botanical-garden",
+      "article": "Lal Bagh",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Glasshouse_and_fountain_at_lalbagh.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Glasshouse_and_fountain_at_lalbagh.jpg",
+          "artist": "Muhammad Mahdi Karim",
+          "licence": "GFDL 1.2",
+          "licenceUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+          "description": "Victorian Pavilion at Lal Bagh botanical gardens, Bangalore, India.",
+          "fileTitle": "File:Glasshouse and fountain at lalbagh.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Lotus_Pond%2C_Lalbagh_Botanical_Garden.jpg/1920px-Lotus_Pond%2C_Lalbagh_Botanical_Garden.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lotus_Pond,_Lalbagh_Botanical_Garden.jpg",
+          "artist": "Rb.sg",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Lotus Pond, Lalbagh Botanical Garden, Bengaluru",
+          "fileTitle": "File:Lotus Pond, Lalbagh Botanical Garden.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Lake_inside_Lalbagh_Botanical_Garden_Bangalore_An_Evening_View.jpg/1920px-Lake_inside_Lalbagh_Botanical_Garden_Bangalore_An_Evening_View.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lake_inside_Lalbagh_Botanical_Garden_Bangalore_An_Evening_View.jpg",
+          "artist": "PrasanthR",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Evening View of the Lake inside Lalbagh Botanical Garden Bangalore",
+          "fileTitle": "File:Lake inside Lalbagh Botanical Garden Bangalore An Evening View.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lalbaghglasshouse.JPG/1920px-Lalbaghglasshouse.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lalbaghglasshouse.JPG",
+          "artist": "Stylistica",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Interior view of the Glass house at Lalbagh Botanical Gardens, Bangalore, India",
+          "fileTitle": "File:Lalbaghglasshouse.JPG"
+        }
+      ]
+    },
+    "the-ridge-shimla": {
+      "slug": "the-ridge-shimla",
+      "article": "The Ridge, Shimla",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/The_Ridge_Shimla_5.jpg/1920px-The_Ridge_Shimla_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Ridge_Shimla_5.jpg",
+          "artist": "Virusism",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The Ridge Shimla",
+          "fileTitle": "File:The Ridge Shimla 5.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/The_Ridge%2C_Shimla_2014-08-13_03-44.jpg/1920px-The_Ridge%2C_Shimla_2014-08-13_03-44.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Ridge,_Shimla_2014-08-13_03-44.jpg",
+          "artist": "User:Numerounovedant",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "The Ridge, Shimla",
+          "fileTitle": "File:The Ridge, Shimla 2014-08-13 03-44.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Stamp_of_India_-_2018_-_Colnect_805703_-_The_Ridge_in_Shimla.jpeg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Stamp_of_India_-_2018_-_Colnect_805703_-_The_Ridge_in_Shimla.jpeg",
+          "artist": "Post of India",
+          "licence": "GODL-India",
+          "licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+          "description": "Printed in sheets of 12 with setenant labels that customers can choose to submit images for printing.",
+          "fileTitle": "File:Stamp of India - 2018 - Colnect 805703 - The Ridge in Shimla.jpeg"
+        }
+      ]
+    },
+    "jakhu-temple": {
+      "slug": "jakhu-temple",
+      "article": "Jakhu Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Jakhoo_temple.jpg/1920px-Jakhoo_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jakhoo_temple.jpg",
+          "artist": "Rohan1331",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "",
+          "fileTitle": "File:Jakhoo temple.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Jakhu-Temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jakhu-Temple.jpg",
+          "artist": "Skp098",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "108ft tall statue of God Shree Hanuman at Jakhu Temple in Shimla, Himachal Pradesh, India",
+          "fileTitle": "File:Jakhu-Temple.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Jakku_Temple_Simla.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Jakku_Temple_Simla.jpg",
+          "artist": "Unknown author Unknown author",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "Jakku Temple Simla",
+          "fileTitle": "File:Jakku Temple Simla.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG/1920px-Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hanuman_Statue_-_Jakhoo_-_Shimla_2014-05-07_1272.JPG",
+          "artist": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Photographed in Shimla.",
+          "fileTitle": "File:Hanuman Statue - Jakhoo - Shimla 2014-05-07 1272.JPG"
+        }
+      ]
+    },
+    "solang-valley": {
+      "slug": "solang-valley",
+      "article": "Solang Valley",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Solang_Valley_%2CManali%2C_Himachal_Pardes%2C_India.JPG/1920px-Solang_Valley_%2CManali%2C_Himachal_Pardes%2C_India.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Solang_Valley_,Manali,_Himachal_Pardes,_India.JPG",
+          "artist": "Harvinder Chandigarh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Solang Valley ,Manali, Himachal Pardes, India",
+          "fileTitle": "File:Solang Valley ,Manali, Himachal Pardes, India.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Solang_valley_Ropeway1_%2828-02-2019%29.jpg/1920px-Solang_valley_Ropeway1_%2828-02-2019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Solang_valley_Ropeway1_(28-02-2019).jpg",
+          "artist": "Shashikant71",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Solang valley ParaGliding Ground/Rope way (28-02-2019)",
+          "fileTitle": "File:Solang valley Ropeway1 (28-02-2019).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Solang_valley_2019-02-28_.jpg/1920px-Solang_valley_2019-02-28_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Solang_valley_2019-02-28_.jpg",
+          "artist": "Shashikant71",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Solang valley power House",
+          "fileTitle": "File:Solang valley 2019-02-28 .jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Solang_Valley_Welcome_sign._2010.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Solang_Valley_Welcome_sign._2010.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Solang Valley Welcome sign. 2010",
+          "fileTitle": "File:Solang Valley Welcome sign. 2010.jpg"
+        }
+      ]
+    },
+    "hadimba-devi-temple": {
+      "slug": "hadimba-devi-temple",
+      "article": "Hidimba Devi Temple",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Hidimba_Devi_Temple_-_North-east_View_-_Manali_2014-05-11_2648-2649.TIF/lossy-page1-1920px-Hidimba_Devi_Temple_-_North-east_View_-_Manali_2014-05-11_2648-2649.TIF.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hidimba_Devi_Temple_-_North-east_View_-_Manali_2014-05-11_2648-2649.TIF",
+          "artist": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Hidimba Devi Temple - North-east View - Manali 2014-05-11 2648-2649.TIF"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Cedar_Forest_around_Hadimba_Devi_Temple%2C_Manali.jpg/1920px-Cedar_Forest_around_Hadimba_Devi_Temple%2C_Manali.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Cedar_Forest_around_Hadimba_Devi_Temple,_Manali.jpg",
+          "artist": "TheSlumPanda",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Cedar forest",
+          "fileTitle": "File:Cedar Forest around Hadimba Devi Temple, Manali.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Yak_near_Hadimba_temple.jpg/1920px-Yak_near_Hadimba_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Yak_near_Hadimba_temple.jpg",
+          "artist": "Chinchu.c",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "A yak near the Hadimba temple, Manali, Himachal Pradesh",
+          "fileTitle": "File:Yak near Hadimba temple.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Hadimbatemple2.jpg/1920px-Hadimbatemple2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Hadimbatemple2.jpg",
+          "artist": "Reflectionsbyprajakta",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Hadimba Devi Temple, Manali",
+          "fileTitle": "File:Hadimbatemple2.jpg"
+        }
+      ]
+    },
+    "rohtang-pass": {
+      "slug": "rohtang-pass",
+      "article": "Rohtang Pass",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kullu_Valley_from_Rohtang_Pass%2C_India.jpg/1920px-Kullu_Valley_from_Rohtang_Pass%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Kullu_Valley_from_Rohtang_Pass,_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Kullu Valley lies between Lower Himalayan and Great Himalayan Ranges. A gateway to the majestic realms of Lahaul and Spiti. The enigmatic landscape of the Himalayan Kullu Valley is breathtakingly beau",
+          "fileTitle": "File:Kullu Valley from Rohtang Pass, India.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/View_from_top_of_rohtang.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:View_from_top_of_rohtang.jpg",
+          "artist": "Iapain wiki at English Wikipedia",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "View from the \"top\". Top is an official tourist point in Rohtang pass.",
+          "fileTitle": "File:View from top of rohtang.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Traffic_jam_on_road_to_Rohtang_Pass.jpg/1920px-Traffic_jam_on_road_to_Rohtang_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Traffic_jam_on_road_to_Rohtang_Pass.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "Rohtang Pass, Himachal Pradesh, India. Taken by myself, John Hill. 2004. John E. Hill ( talk ) 00:56, 12 June 2014 (UTC)",
+          "fileTitle": "File:Traffic jam on road to Rohtang Pass.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tourist_vehicles_at_Rohtang_Pass.jpg/1920px-Tourist_vehicles_at_Rohtang_Pass.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tourist_vehicles_at_Rohtang_Pass.jpg",
+          "artist": "Aman Gupta",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Tourist Vehicles at Rohtang Pass,Himachal Pradesh on 25 May,2009",
+          "fileTitle": "File:Tourist vehicles at Rohtang Pass.jpg"
+        }
+      ]
+    },
+    "victoria-memorial": {
+      "slug": "victoria-memorial",
+      "article": "Victoria Memorial, Kolkata",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Victoria_Memorial_situated_in_Kolkata.jpg/1920px-Victoria_Memorial_situated_in_Kolkata.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_situated_in_Kolkata.jpg",
+          "artist": "Subhrajyoti07",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The Victoria Memorial is a large marble building in Kolkata (formerly Calcutta), West Bengal, India, which was built between 1906 and 1921. It is dedicated to the memory of Queen Victoria (1819–1901) ",
+          "fileTitle": "File:Victoria Memorial situated in Kolkata.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Victoria_Memorial_Pano_5.jpg/1920px-Victoria_Memorial_Pano_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Pano_5.jpg",
+          "artist": "Rangan Datta Wiki",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Panoramic view of Victoria Memorial",
+          "fileTitle": "File:Victoria Memorial Pano 5.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Victoria_Memorial_Night_5.jpg/1920px-Victoria_Memorial_Night_5.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Night_5.jpg",
+          "artist": "Rangan Datta Wiki",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Victoria Memorial at night",
+          "fileTitle": "File:Victoria Memorial Night 5.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Victoria_Memorial_Kolkata_at_night.jpg/1920px-Victoria_Memorial_Kolkata_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Victoria_Memorial_Kolkata_at_night.jpg",
+          "artist": "DeepanjanGhosh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Kolkata's Victoria Memorial at night, with St. Paul's Cathedral in the foreground in silhouette",
+          "fileTitle": "File:Victoria Memorial Kolkata at night.jpg"
+        }
+      ]
+    },
+    "howrah-bridge": {
+      "slug": "howrah-bridge",
+      "article": "Howrah Bridge",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Howrah_bridge_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Howrah_bridge_at_night.jpg",
+          "artist": "Apoorva Karlekar",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "A panoramic shot of the well lit Howrah bridge, Kolkata, India",
+          "fileTitle": "File:Howrah bridge at night.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/The_Howrah_Bridge_as_seen_from_Howrah_bus_stand_beside_MG_Road.jpg/1920px-The_Howrah_Bridge_as_seen_from_Howrah_bus_stand_beside_MG_Road.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Howrah_Bridge_as_seen_from_Howrah_bus_stand_beside_MG_Road.jpg",
+          "artist": "Billjones94",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The Howrah Bridge as seen from Howrah bus stand beside MG Road, in West Bengal. Photo taken by Yogabrata Chakraborty, on June 8, 2022.",
+          "fileTitle": "File:The Howrah Bridge as seen from Howrah bus stand beside MG Road.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Pedestrians_walking_on_the_Howrah_Bridge_in_morning.jpg/1920px-Pedestrians_walking_on_the_Howrah_Bridge_in_morning.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pedestrians_walking_on_the_Howrah_Bridge_in_morning.jpg",
+          "artist": "Billjones94",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Pedestrians walking on the Howrah Bridge in morning. Photo taken in May 2022.",
+          "fileTitle": "File:Pedestrians walking on the Howrah Bridge in morning.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Howrah_Bus_Terminus_-_Howrah_Bridge_Area_-_Howrah_2012-06-22_01350.jpg/1920px-Howrah_Bus_Terminus_-_Howrah_Bridge_Area_-_Howrah_2012-06-22_01350.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Howrah_Bus_Terminus_-_Howrah_Bridge_Area_-_Howrah_2012-06-22_01350.jpg",
+          "artist": "Biswarup Ganguly",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Howrah railway, bus station area.",
+          "fileTitle": "File:Howrah Bus Terminus - Howrah Bridge Area - Howrah 2012-06-22 01350.jpg"
+        }
+      ]
+    },
+    "dakshineswar-kali-temple": {
+      "slug": "dakshineswar-kali-temple",
+      "article": "Dakshineswar Kali Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG/1920px-Dakhineshwar_Temple_beside_the_Hoogly%2C_West_Bengal.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dakhineshwar_Temple_beside_the_Hoogly,_West_Bengal.JPG",
+          "artist": "Knath",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Dakhineshwar Temple beside the River Hooghly, Kolkata, West Bengal",
+          "fileTitle": "File:Dakhineshwar Temple beside the Hoogly, West Bengal.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/The_twelve_Shiva_temples_at_the_Dakshineswar_Kali_temple_complex%2C_in_West_Bengal%2C_India%2C_photographed_by_Yogabrata_Chakraborty%2C_on_November_5%2C_2022.jpg/1920px-The_twelve_Shiva_temples_at_the_Dakshineswar_Kali_temple_complex%2C_in_West_Bengal%2C_India%2C_photographed_by_Yogabrata_Chakraborty%2C_on_November_5%2C_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_twelve_Shiva_temples_at_the_Dakshineswar_Kali_temple_complex,_in_West_Bengal,_India,_photographed_by_Yogabrata_Chakraborty,_on_November_5,_2022.jpg",
+          "artist": "Billjones94",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "The twelve Shiva temples at the Dakshineswar Kali temple complex, in West Bengal, India, photographed by Yogabrata Chakraborty, on November 5, 2022.",
+          "fileTitle": "File:The twelve Shiva temples at the Dakshineswar Kali temple complex, in West Bengal, India, photographed by Yogabrata Chakraborty, on November 5, 2022.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Dakshineswar_Kali_Temple_on_the_bank_River_Ganges.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Dakshineswar_Kali_Temple_on_the_bank_River_Ganges.jpg",
+          "artist": "Provatkrmukherjee",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Kali is a Hindu Goddess, being the symbol of destruction.",
+          "fileTitle": "File:Dakshineswar Kali Temple on the bank River Ganges.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Main_entrance_%28%22Singha_Dwar%22%3B_%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9_%E0%A6%A6%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%29_of_the_iconic_Dakshineswar_Temple_in_West_Bengal%2C_India.jpg/1920px-Main_entrance_%28%22Singha_Dwar%22%3B_%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9_%E0%A6%A6%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%29_of_the_iconic_Dakshineswar_Temple_in_West_Bengal%2C_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Main_entrance_(%22Singha_Dwar%22;_%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9_%E0%A6%A6%E0%A7%81%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0)_of_the_iconic_Dakshineswar_Temple_in_West_Bengal,_India.jpg",
+          "artist": "Billjones94",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Main entrance (\"Singha Dwar\"; সিংহ দুয়ার) of the iconic Dakshineswar Kali Temple in West Bengal, India. Photo taken by Yogabrata Chakraborty, on November 5, 2022.",
+          "fileTitle": "File:Main entrance (\"Singha Dwar\"; সিংহ দুয়ার) of the iconic Dakshineswar Temple in West Bengal, India.jpg"
+        }
+      ]
+    },
+    "darjeeling-himalayan-railway": {
+      "slug": "darjeeling-himalayan-railway",
+      "article": "Darjeeling Himalayan Railway",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Agony_point_1921.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Agony_point_1921.jpg",
+          "artist": "Unknown author Unknown author",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "A point on the Darjeeling Himalayan Railway .",
+          "fileTitle": "File:Agony point 1921.jpg"
+        }
+      ]
+    },
+    "tiger-hill": {
+      "slug": "tiger-hill",
+      "article": "Tiger Hill, Darjeeling",
+      "resolvedBy": "override",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Tiger_Hill_Darjeeling_West_Bengal_India_%283%29.JPG/1920px-Tiger_Hill_Darjeeling_West_Bengal_India_%283%29.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tiger_Hill_Darjeeling_West_Bengal_India_(3).JPG",
+          "artist": "Shahnoor Habib Munmun",
+          "licence": "CC BY 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+          "description": "Tiger Hill Darjeeling West Bengal India",
+          "fileTitle": "File:Tiger Hill Darjeeling West Bengal India (3).JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Panorama_Kangchenjunga_from_Darjeeling.jpg/1920px-Panorama_Kangchenjunga_from_Darjeeling.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Panorama_Kangchenjunga_from_Darjeeling.jpg",
+          "artist": "Carsten.nebel",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Panorama of Kangchenjunga from Darjeeling's Tiger Hill in the early morning hours of sunrise.",
+          "fileTitle": "File:Panorama Kangchenjunga from Darjeeling.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mountains-17thFeb21-just-before-sun-visible.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Mountains-17thFeb21-just-before-sun-visible.jpg",
+          "artist": "Arunm Blr",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Mountains from Tiger Hill just before sun visible",
+          "fileTitle": "File:Mountains-17thFeb21-just-before-sun-visible.jpg"
+        }
+      ]
+    },
+    "basilica-of-bom-jesus": {
+      "slug": "basilica-of-bom-jesus",
+      "article": "Basilica of Bom Jesus",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Front_Elevation_of_Basilica_of_Bom_Jesus.jpg/1920px-Front_Elevation_of_Basilica_of_Bom_Jesus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Front_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Front Elevation of Basilica of Bom Jesus.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Side_Elevation_of_Basilica_of_Bom_Jesus.jpg/1920px-Side_Elevation_of_Basilica_of_Bom_Jesus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Side_Elevation_of_Basilica_of_Bom_Jesus.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Side Elevation of Basilica of Bom Jesus.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Basilica_of_Bom_Jesus_captured_through_fence.jpg/1920px-Basilica_of_Bom_Jesus_captured_through_fence.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_of_Bom_Jesus_captured_through_fence.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Basilica of Bom Jesus captured through fence.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Basilica_of_Bom_Jesus_and_vehicles_parked_infront.jpg/1920px-Basilica_of_Bom_Jesus_and_vehicles_parked_infront.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Basilica_of_Bom_Jesus_and_vehicles_parked_infront.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Basilica of Bom Jesus and vehicles parked infront.jpg"
+        }
+      ]
+    },
+    "se-cathedral": {
+      "slug": "se-cathedral",
+      "article": "Se Cathedral",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Se_Cathedral_from_Rua_Direita.jpg/1920px-Se_Cathedral_from_Rua_Direita.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Se_Cathedral_from_Rua_Direita.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Se Cathedral from Rua Direita.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Side_Elevation_of_Se_Cathedral.jpg/1920px-Side_Elevation_of_Se_Cathedral.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Side_Elevation_of_Se_Cathedral.jpg",
+          "artist": "iMahesh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of HPIP monument number",
+          "fileTitle": "File:Side Elevation of Se Cathedral.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Se_Cathedral4.JPG/1920px-Se_Cathedral4.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Se_Cathedral4.JPG",
+          "artist": "Pmohite",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Se Cathedral4.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/SeCathedralMillstone.jpg/1920px-SeCathedralMillstone.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:SeCathedralMillstone.jpg",
+          "artist": "Sunnyfunny147",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Mill Stones from the Gun Powder factory preserved at the church.",
+          "fileTitle": "File:SeCathedralMillstone.jpg"
+        }
+      ]
+    },
+    "calangute-beach": {
+      "slug": "calangute-beach",
+      "article": "Calangute",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Sunset_at_Calangute.jpg/1920px-Sunset_at_Calangute.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunset_at_Calangute.jpg",
+          "artist": "Aditya Mandke",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "A dusky sunset at the beautiful Calangute Beach, Goa.",
+          "fileTitle": "File:Sunset at Calangute.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Parasailing_on_the_Calangute_beach%2C_Goa.jpg/1920px-Parasailing_on_the_Calangute_beach%2C_Goa.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Parasailing_on_the_Calangute_beach,_Goa.jpg",
+          "artist": "Praveen from Bangalore, India",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Parasailing",
+          "fileTitle": "File:Parasailing on the Calangute beach, Goa.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Calangute-beach.jpg/1920px-Calangute-beach.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Calangute-beach.jpg",
+          "artist": "Anoop M S",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Crowded Calangute beach on an evening",
+          "fileTitle": "File:Calangute-beach.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Calangute-beach-2.jpg/1920px-Calangute-beach-2.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Calangute-beach-2.jpg",
+          "artist": "Anoop M S",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "People enjoying a sunset at Calangute beach.",
+          "fileTitle": "File:Calangute-beach-2.jpg"
+        }
+      ]
+    },
+    "red-fort": {
+      "slug": "red-fort",
+      "article": "Red Fort",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Delhi_fort.jpg/1920px-Delhi_fort.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Delhi_fort.jpg",
+          "artist": "PerSona77",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Delhi fort.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/The_Prime_Minister%2C_Shri_Narendra_Modi_addressing_the_Nation_on_the_occasion_of_76th_Independence_Day_from_the_ramparts_of_Red_Fort%2C_in_Delhi_on_August_15%2C_2022_%286%29.jpg/1920px-thumbnail.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Prime_Minister,_Shri_Narendra_Modi_addressing_the_Nation_on_the_occasion_of_76th_Independence_Day_from_the_ramparts_of_Red_Fort,_in_Delhi_on_August_15,_2022_(6).jpg",
+          "artist": "Prime Minister's Office",
+          "licence": "GODL-India",
+          "licenceUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf",
+          "description": "The Prime Minister, Shri Narendra Modi addressing the Nation on the occasion of 76th Independence Day from the ramparts of Red Fort, in Delhi on August 15, 2022.",
+          "fileTitle": "File:The Prime Minister, Shri Narendra Modi addressing the Nation on the occasion of 76th Independence Day from the ramparts of Red Fort, in Delhi on August 15, 2022 (6).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Red_Fort_in_Delhi_03-2016_img1.jpg/1920px-Red_Fort_in_Delhi_03-2016_img1.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Red_Fort_in_Delhi_03-2016_img1.jpg",
+          "artist": "A.Savin",
+          "licence": "FAL",
+          "licenceUrl": "http://artlibre.org/licence/lal/en",
+          "description": "Fortifications of the Red Fort in Delhi, India",
+          "fileTitle": "File:Red Fort in Delhi 03-2016 img1.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Red_Fort_courtyard_buildings.jpg/1920px-Red_Fort_courtyard_buildings.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Red_Fort_courtyard_buildings.jpg",
+          "artist": "This Image was created by User:PlaneMad . If you are using the image under the creative commons share alike license please credit the photo CC-by-sa PlaneMad/Wikimedia and include a link to this page. No explicit permission is needed from me, but id appreciate an email if my work has been of help to you. If you dont want to release your work under a creative commons license, please mail me at arun.planemad@gmail.com or catch me at my Website to negotiate a custom license as per your needs.",
+          "licence": "CC BY-SA 2.5",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "description": "The buildings at the main courtyard, w:Red Fort , New Delhi, India.",
+          "fileTitle": "File:Red Fort courtyard buildings.jpg"
+        }
+      ]
+    },
+    "qutub-minar": {
+      "slug": "qutub-minar",
+      "article": "Qutb Minar",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Qutb_Minar_2022.jpg/1920px-Qutb_Minar_2022.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Qutb_Minar_2022.jpg",
+          "artist": "Wasir kasab",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Qutub Minar",
+          "fileTitle": "File:Qutb Minar 2022.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Qutub_minar_and_a_tomb.JPG/1920px-Qutub_minar_and_a_tomb.JPG?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Qutub_minar_and_a_tomb.JPG",
+          "artist": "Shreejit Jadhav",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Qutub minar and a tomb.JPG"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Qutub_Minar_illuminated_at_night.jpg/1920px-Qutub_Minar_illuminated_at_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Qutub_Minar_illuminated_at_night.jpg",
+          "artist": "خوشبو",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Qutub Minar illuminated with soft LED lighting, highlighting its intricate carvings and creating a glowing, almost ablaze appearance.",
+          "fileTitle": "File:Qutub Minar illuminated at night.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Qutub_Minar_932.jpg/1920px-Qutub_Minar_932.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Qutub_Minar_932.jpg",
+          "artist": "Khanshahab06",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Qutub Minar",
+          "fileTitle": "File:Qutub Minar 932.jpg"
+        }
+      ]
+    },
+    "humayuns-tomb": {
+      "slug": "humayuns-tomb",
+      "article": "Humayun's tomb",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Tomb_of_Humayun%2C_Delhi.jpg/1920px-Tomb_of_Humayun%2C_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun,_Delhi.jpg",
+          "artist": "Muhammad Mahdi Karim",
+          "licence": "GFDL 1.2",
+          "licenceUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+          "description": "Tomb of Humayun , Delhi, India. Western façade as viewed from the main entrance",
+          "fileTitle": "File:Tomb of Humayun, Delhi.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Tomb_of_Humayun_Delhi%2C_India_._01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Tomb_of_Humayun_Delhi,_India_._01.jpg",
+          "artist": "Harvinder Chandigarh",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Tomb of Humayun Delhi, India, ASI monument number N-DL-127.",
+          "fileTitle": "File:Tomb of Humayun Delhi, India . 01.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/The_white_marble_dome_and_chhatris_on_the_roof_of_Humayun%27s_tomb.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_white_marble_dome_and_chhatris_on_the_roof_of_Humayun%27s_tomb.jpg",
+          "artist": "https://www.flickr.com/photos/posk/",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "The white marble dome and chhatris on the roof of Humayun's tomb.",
+          "fileTitle": "File:The white marble dome and chhatris on the roof of Humayun's tomb.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Roof_of_entrance_of_Humayun%27s_tomb.jpg/1920px-Roof_of_entrance_of_Humayun%27s_tomb.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Roof_of_entrance_of_Humayun%27s_tomb.jpg",
+          "artist": "Hemant banswal",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "This is a photo of ASI monument number",
+          "fileTitle": "File:Roof of entrance of Humayun's tomb.jpg"
+        }
+      ]
+    },
+    "india-gate": {
+      "slug": "india-gate",
+      "article": "India Gate",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/India_Gate_%28All_India_War_Memorial%29.jpg/1920px-India_Gate_%28All_India_War_Memorial%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:India_Gate_(All_India_War_Memorial).jpg",
+          "artist": "Quintin Soloviev",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "India Gate, a 42-metre war memorial in New Delhi completed in 1931. It commemorates over 70,000 soldiers of the British Indian Army who died in World War I and the Third Anglo-Afghan War",
+          "fileTitle": "File:India Gate (All India War Memorial).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Indian_Armed_Forces_flags.jpg/1920px-Indian_Armed_Forces_flags.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Indian_Armed_Forces_flags.jpg",
+          "artist": "AKS.9955",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Flags of Indian Armed Forces at India Gate. L to R; Indian Air Force, Indian Navy and Indian Army",
+          "fileTitle": "File:Indian Armed Forces flags.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/India_Gate_in_1930s.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:India_Gate_in_1930s.jpg",
+          "artist": "Anonymous Unknown author",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "India Gate with armored cars in 1930s",
+          "fileTitle": "File:India Gate in 1930s.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/India_Gate_from_Rajpath.jpg/1920px-India_Gate_from_Rajpath.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:India_Gate_from_Rajpath.jpg",
+          "artist": "Benison",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "India Gate , a shot from the Rajpath",
+          "fileTitle": "File:India Gate from Rajpath.jpg"
+        }
+      ]
+    },
+    "lotus-temple": {
+      "slug": "lotus-temple",
+      "article": "Lotus Temple",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/LotusDelhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:LotusDelhi.jpg",
+          "artist": "Vandelizer",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Lotus Temple, India",
+          "fileTitle": "File:LotusDelhi.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/New_Delhi_Lotus.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:New_Delhi_Lotus.jpg",
+          "artist": "Kleidan's world",
+          "licence": "CC BY 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+          "description": "Lotus Temple , located in New Delhi, India.",
+          "fileTitle": "File:New Delhi Lotus.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Lovely_Lotus_temple.jpg/1920px-Lovely_Lotus_temple.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lovely_Lotus_temple.jpg",
+          "artist": "Rohan singh rawat",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "the lotus temple",
+          "fileTitle": "File:Lovely Lotus temple.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Lotus_temple_Delhi.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Lotus_temple_Delhi.jpg",
+          "artist": "The original uploader was Nikkul at English Wikipedia .",
+          "licence": "CC BY-SA 2.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "description": "Lotus Temple in New Delhi, India.",
+          "fileTitle": "File:Lotus temple Delhi.jpg"
+        }
+      ]
+    },
+    "pangong-tso": {
+      "slug": "pangong-tso",
+      "article": "Pangong Tso",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/ISS054-E-7809_-_View_of_Earth_%28cropped%29.jpg/1920px-ISS054-E-7809_-_View_of_Earth_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:ISS054-E-7809_-_View_of_Earth_(cropped).jpg",
+          "artist": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "View of Earth taken during ISS Expedition 54.",
+          "fileTitle": "File:ISS054-E-7809 - View of Earth (cropped).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Pangong_Tso_in_eastern_Ladakh%28Changthang%29.jpg/1920px-Pangong_Tso_in_eastern_Ladakh%28Changthang%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Pangong_Tso_in_eastern_Ladakh(Changthang).jpg",
+          "artist": "Stanzin1945",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Pangong Tso (Lake) is an endorheic lake, situated at an elevation of about 4,250 meters.",
+          "fileTitle": "File:Pangong Tso in eastern Ladakh(Changthang).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Brown-headed_gull_birds_in_Pangong_Tso_lake_%282016%29.jpg/1920px-Brown-headed_gull_birds_in_Pangong_Tso_lake_%282016%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Brown-headed_gull_birds_in_Pangong_Tso_lake_(2016).jpg",
+          "artist": "CuriousZil",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Flock of birds at Pangong Lake, Leh",
+          "fileTitle": "File:Brown-headed gull birds in Pangong Tso lake (2016).jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Ladakh-Garhwal-1863.jpg/1920px-Ladakh-Garhwal-1863.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Ladakh-Garhwal-1863.jpg",
+          "artist": "Edward Weller",
+          "licence": "Public domain",
+          "licenceUrl": null,
+          "description": "South of Changchenmo valley, the borders were those documented by the Kashmir Boundary Commission headed by Alexander Cunningham . They may be compared with the hand-drawn maps made by Henry Strachey ",
+          "fileTitle": "File:Ladakh-Garhwal-1863.jpg"
+        }
+      ]
+    },
+    "thiksey-monastery": {
+      "slug": "thiksey-monastery",
+      "article": "Thikse Monastery",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Thikse_Monastery_.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thikse_Monastery_.jpg",
+          "artist": "Aksveer",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Thikse Monastery, Ladakh, India.",
+          "fileTitle": "File:Thikse Monastery .jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Thiksey_Monastery%2C_Ladakh_08.jpg/1920px-Thiksey_Monastery%2C_Ladakh_08.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thiksey_Monastery,_Ladakh_08.jpg",
+          "artist": "Bernard Gagnon Canon EOS REBEL T4i",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Thiksey Monastery, Ladakh, India",
+          "fileTitle": "File:Thiksey Monastery, Ladakh 08.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Thiksey_Monastery%2C_Ladakh_03.jpg/1920px-Thiksey_Monastery%2C_Ladakh_03.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thiksey_Monastery,_Ladakh_03.jpg",
+          "artist": "Bernard Gagnon Canon EOS REBEL T4i",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Entrance of Thiksey Monastery, Ladakh, India",
+          "fileTitle": "File:Thiksey Monastery, Ladakh 03.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Thiksey%2C_Indus_River_Valley%2C_Landscape_of_Ladakh%2C_North_India.jpg/1920px-Thiksey%2C_Indus_River_Valley%2C_Landscape_of_Ladakh%2C_North_India.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Thiksey,_Indus_River_Valley,_Landscape_of_Ladakh,_North_India.jpg",
+          "artist": "Vyacheslav Argenberg",
+          "licence": "CC BY 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+          "description": "Thiksey, Indus River Valley, Landscape of Ladakh, North India.",
+          "fileTitle": "File:Thiksey, Indus River Valley, Landscape of Ladakh, North India.jpg"
+        }
+      ]
+    },
+    "leh-palace": {
+      "slug": "leh-palace",
+      "article": "Leh Palace",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Leh_Palace_2011.jpg/1920px-Leh_Palace_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Leh_Palace_2011.jpg",
+          "artist": "KennyOMG",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Leh Palace",
+          "fileTitle": "File:Leh Palace 2011.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Leh_Palace_in_night.jpg/1920px-Leh_Palace_in_night.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Leh_Palace_in_night.jpg",
+          "artist": "AKS.9955",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Leh Palace (Gompa) lit on Galdan Namchot festival",
+          "fileTitle": "File:Leh Palace in night.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Leh_Palace_Morning_View.jpg/1920px-Leh_Palace_Morning_View.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Leh_Palace_Morning_View.jpg",
+          "artist": "RPSkokie",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Leh Palace",
+          "fileTitle": "File:Leh Palace Morning View.jpg"
+        }
+      ]
+    },
+    "khardung-la": {
+      "slug": "khardung-la",
+      "article": "Khardung La",
+      "resolvedBy": "exact",
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Khardung_La_office_and_shop_01.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Khardung_La_office_and_shop_01.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "I took this photo while crossing the Khardungla into Nubra in 2010",
+          "fileTitle": "File:Khardung La office and shop 01.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Khardung_La_ladakh_001.jpg/1920px-Khardung_La_ladakh_001.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Khardung_La_ladakh_001.jpg",
+          "artist": "Y.Shishido",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "description": "カルドン峠(Khardung La)。インド軍の管理下にある。後ろに18,380ft(=5602m)と書いた看板が見える。",
+          "fileTitle": "File:Khardung La ladakh 001.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Khardung_La_Memorial.jpg/1920px-Khardung_La_Memorial.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Khardung_La_Memorial.jpg",
+          "artist": "Nandanupadhyay",
+          "licence": "CC BY-SA 3.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "description": "Khardung La is claimed to the the highest motor-able road in the world.",
+          "fileTitle": "File:Khardung La Memorial.jpg"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Khardung_La_-_Highest_Souvenir_Shop_in_the_World_sign.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Khardung_La_-_Highest_Souvenir_Shop_in_the_World_sign.jpg",
+          "artist": "John Hill",
+          "licence": "CC BY-SA 4.0",
+          "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "description": "Khardung La - Highest Souvenir Shop in the World sign. OLYMPUS DIGITAL CAMERA",
+          "fileTitle": "File:Khardung La - Highest Souvenir Shop in the World sign.jpg"
+        }
+      ]
+    }
+  }
+}

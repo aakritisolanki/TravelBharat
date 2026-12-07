@@ -9,6 +9,7 @@ const imageInput = z
     alt: z.string().min(1).max(200),
     caption: z.string().max(300).optional(),
     credit: z.string().max(200).optional(),
+    sourceUrl: z.string().url().max(500).optional(),
     isPrimary: z.boolean().optional(),
   })
   .strict();

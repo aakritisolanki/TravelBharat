@@ -184,7 +184,23 @@ Backend-only (run from `backend/`):
 |---|---|
 | `npm run seed` | Populate the database. Idempotent — safe to re-run |
 | `npm run seed:fresh` | Drop content collections and re-seed. Never deletes the admin user |
-| `npm run db:verify` | Data integrity report: referential integrity, counter accuracy, index presence, content-quality invariants. Exits non-zero on failure |
+| `npm run db:verify` | Data integrity report: referential integrity, counter accuracy, index presence, content-quality and image-attribution invariants. Exits non-zero on failure |
+| `npm run images:fetch` | Re-fetch destination photographs from Wikimedia into `seeds/data/images.json` |
+
+### Photography and attribution
+
+Destination photographs come from **Wikimedia**, sourced by resolving each destination to its
+Wikipedia article and taking the images used in that article — so the photo on the Amer Fort
+page is actually Amer Fort, not a keyword-matched stock image. The cache is committed, so
+seeding works offline.
+
+Nearly all of these images are CC BY or CC BY-SA and **require attribution**. Every record
+stores the author, the licence and a link to the source file page, and `npm run db:verify`
+fails if any photograph is missing them. The UI must display the credit wherever an image
+appears.
+
+Before production, re-host the images through the Cloudinary storage driver rather than
+depending on Wikimedia at runtime — see [ARCHITECTURE.md §19](ARCHITECTURE.md).
 
 ### First-run seeding
 

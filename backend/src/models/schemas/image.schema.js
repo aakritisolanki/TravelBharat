@@ -41,8 +41,15 @@ export const imageSchema = new Schema(
 
     caption: { type: String, trim: true, maxlength: 300 },
 
-    /** Attribution, e.g. a Wikimedia Commons author and licence. */
+    /** Attribution line, e.g. "Vyacheslav Argenberg — CC BY 4.0". */
     credit: { type: String, trim: true, maxlength: 200 },
+
+    /**
+     * Link back to the original file page. Required for correct CC BY / BY-SA
+     * attribution, which expects a link to the source alongside the author and
+     * licence — a credit string alone does not satisfy those licences.
+     */
+    sourceUrl: { type: String, trim: true, maxlength: 500 },
 
     isPrimary: { type: Boolean, default: false },
   },

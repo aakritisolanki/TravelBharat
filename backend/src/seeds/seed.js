@@ -34,24 +34,63 @@ async function loadJson(filename) {
 }
 
 /**
- * Builds placeholder gallery entries.
+ * Loads the Wikimedia image cache produced by `npm run images:fetch`.
  *
- * Decision D-2 (image sourcing) is still open, so no real photographs are
- * referenced. These point at locally generated SVG placeholders and carry a
- * `credit` that makes their provenance unambiguous — nothing here should ever
- * be mistaken for a licensed photograph.
+ * Kept as a build-time cache rather than fetched during seeding, so seeding
+ * works offline, is deterministic, and does not hit Wikimedia on every re-run.
  */
-function buildPlaceholderImages(entry, categorySlug, cityName, stateName) {
-  const count = Math.max(1, entry.imageCount ?? 1);
+async function loadImageCache() {
+  try {
+    const raw = JSON.parse(await readFile(join(DATA_DIR, 'images.json'), 'utf8'));
+    return raw.destinations ?? {};
+  } catch {
+    logger.warn(
+      'No images.json found — destinations will be seeded with placeholder graphics. Run `npm run images:fetch` for real photographs.',
+    );
+    return {};
+  }
+}
 
-  return Array.from({ length: count }, (_, index) => ({
-    url: `/placeholders/${categorySlug}-${(index % 3) + 1}.svg`,
+/**
+ * Builds gallery entries from real Wikimedia photographs.
+ *
+ * ATTRIBUTION IS NOT OPTIONAL. Nearly every image is CC BY or CC BY-SA, which
+ * requires naming the author, stating the licence and linking to the source.
+ * All three are written into every record, and any image whose licence could
+ * not be read was already discarded by the fetch script rather than used
+ * unattributed.
+ *
+ * Falls back to the generated SVG placeholders when a destination has no
+ * cached images, so the gallery is never empty.
+ */
+function buildImages(entry, cached, categorySlug, cityName, stateName) {
+  const photos = cached?.images ?? [];
+
+  if (photos.length === 0) {
+    return [
+      {
+        url: `/placeholders/${categorySlug}-1.svg`,
+        alt: `${entry.name} in ${cityName}, ${stateName}`,
+        caption: entry.shortDescription,
+        credit: 'Placeholder graphic — no licensed photograph available yet.',
+        isPrimary: true,
+      },
+    ];
+  }
+
+  return photos.map((photo, index) => ({
+    // Defensive: strip tracking params from any cache written before the
+    // fetch script started doing so, so the URL is stable as an image cache key.
+    url: photo.url.split('?')[0],
+    // Prefer the file's own description, which describes THIS photograph;
+    // fall back to naming the destination, which is always accurate.
     alt:
-      index === 0
-        ? `${entry.name} in ${cityName}, ${stateName}`
-        : `${entry.name} — view ${index + 1}`,
-    caption: index === 0 ? entry.shortDescription : undefined,
-    credit: 'Placeholder graphic — replace with a licensed photograph before launch.',
+      photo.description && photo.description.length > 15
+        ? photo.description.slice(0, 200)
+        : `${entry.name} in ${cityName}, ${stateName}`,
+    caption: index === 0 ? entry.shortDescription : photo.description || undefined,
+    credit: `${photo.artist} — ${photo.licence}, via Wikimedia Commons`.slice(0, 200),
+    sourceUrl: photo.sourcePage,
     isPrimary: index === 0,
   }));
 }
@@ -112,6 +151,7 @@ async function seedCities(statesBySlug) {
 
 async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
   const rows = await loadJson('destinations.json');
+  const imageCache = await loadImageCache();
   const bySlug = new Map();
 
   // Pass 1 — create or update every destination without its nearby links,
@@ -147,7 +187,7 @@ async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
       state: city.state,
       category: category._id,
       coordinates: toGeoPoint(latitude, longitude),
-      images: buildPlaceholderImages(row, row.category, city.name, state?.name ?? ''),
+      images: buildImages(row, imageCache[row.slug], row.category, city.name, state?.name ?? ''),
       entryFee: {
         indian: null,
         foreign: null,
