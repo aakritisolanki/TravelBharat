@@ -6,10 +6,11 @@ A centralized tourism information platform providing state-wise and city-wise in
 tourist destinations across India — heritage sites, natural attractions, religious landmarks and
 adventure destinations, organised as `India → State/UT → City → Destination`.
 
-> **Project status: Phase 3 of 9 complete (Database).**
-> Both applications build and run and are wired together end to end, and the data layer is
-> modelled, indexed, seeded and verified. The REST APIs, content pages and admin dashboard
-> are built in Phases 4–6. This README is expanded into full documentation in Phase 9.
+> **Project status: Phase 4 of 9 complete (Backend).**
+> The data layer and the full REST API are built and tested — public content endpoints,
+> search, composable filtering, JWT authentication and role-based admin CRUD. The content
+> pages and admin dashboard are built in Phases 5–6. This README is expanded into full
+> documentation in Phase 9.
 
 ---
 
@@ -206,21 +207,73 @@ action performed through the admin dashboard — see
 
 ## API Documentation
 
-Currently implemented:
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/api/v1/health` | Liveness and database connectivity. Returns `503` when the database is unreachable |
-
-All responses use a consistent envelope:
+Base path: `/api/v1`. All responses use a consistent envelope:
 
 ```jsonc
-{ "success": true,  "data": { }, "message": "Success" }
+{ "success": true,  "data": { }, "message": "Success", "meta": { "page": 1, "total": 60 } }
 { "success": false, "message": "Destination not found" }
 ```
 
-The full endpoint surface is specified in [ARCHITECTURE.md §5](ARCHITECTURE.md) and built in
-Phase 4.
+### Public (no authentication)
+
+| Method | Endpoint | Notes |
+|---|---|---|
+| `GET` | `/health` | Liveness + database connectivity. `503` when the database is down |
+| `GET` | `/states` | `?type=&region=&featured=&page=&limit=` |
+| `GET` | `/states/:slug` | State with its cities and top destinations |
+| `GET` | `/cities` | `?state=<stateSlug>&featured=&page=&limit=` |
+| `GET` | `/cities/:stateSlug/:citySlug` | Scoped by state — city slugs are unique per state |
+| `GET` | `/categories` | Active categories only |
+| `GET` | `/categories/:slug` | Category with paginated destinations |
+| `GET` | `/destinations` | `?state=&city=&category=&featured=&lesserKnown=&sort=&page=&limit=` — filters compose |
+| `GET` | `/destinations/:stateSlug/:citySlug/:slug` | Full detail with populated references |
+| `GET` | `/destinations/:id/nearby` | Curated → geospatial → same-city fallback; `meta.strategy` says which was used |
+| `GET` | `/search` | `?q=&type=all\|destinations\|cities\|states\|categories` |
+| `GET` | `/stats` | Public counts |
+
+Public endpoints only ever return `published` content. Unpublished records 404 and are
+excluded from listings, search, and other destinations' nearby lists.
+
+### Authentication
+
+| Method | Endpoint | Notes |
+|---|---|---|
+| `POST` | `/auth/login` | Sets an httpOnly cookie and returns a bearer token. Rate limited to 5 failures / 15 min |
+| `POST` | `/auth/logout` | Clears the cookie |
+| `GET` | `/auth/me` | Current user |
+
+There is no registration endpoint. Admin accounts are created by the seed script or by an
+existing admin.
+
+### Admin (authentication required)
+
+Roles: **editor** may create/edit destinations, publish, and manage images. **admin** may do
+all of that plus verify, delete, and manage states, cities and categories.
+
+| Method | Endpoint | Role |
+|---|---|---|
+| `GET` | `/admin/stats` | editor |
+| `GET` `POST` | `/admin/destinations` | editor |
+| `GET` `PUT` | `/admin/destinations/:id` | editor |
+| `DELETE` | `/admin/destinations/:id` | **admin** |
+| `PATCH` | `/admin/destinations/:id/verify` | **admin** |
+| `PATCH` | `/admin/destinations/:id/publish` | editor |
+| `POST` | `/admin/destinations/:id/images` | editor |
+| `DELETE` | `/admin/destinations/:id/images/:imageId` | editor |
+| `GET` `POST` `PUT` `DELETE` | `/admin/states[/:id]` | **admin** |
+| `GET` `POST` `PUT` `DELETE` | `/admin/cities[/:id]` | **admin** |
+| `GET` `POST` `PUT` `DELETE` | `/admin/categories[/:id]` | **admin** |
+| `PATCH` | `/admin/categories/:id/active` | **admin** — disable instead of deleting |
+
+### Status codes
+
+`200` OK · `201` Created · `204` No Content · `400` malformed reference or JSON ·
+`401` missing/invalid session · `403` wrong role · `404` not found ·
+`409` duplicate, or delete blocked by dependent records · `422` validation failure ·
+`429` rate limited · `500` unexpected
+
+Deleting a state, city or category that still has dependent records returns **409** with the
+counts, rather than orphaning them.
 
 ---
 
@@ -241,7 +294,7 @@ and errors are sanitised before reaching a client. The full checklist is in
 | 1 | Analysis & architecture | Complete |
 | 2 | Project initialization | Complete |
 | 3 | Database models, indexes, seed data | Complete |
-| 4 | Backend APIs, auth, search, admin CRUD | Not started |
+| 4 | Backend APIs, auth, search, admin CRUD | Complete |
 | 5 | Public frontend pages | Not started |
 | 6 | Admin dashboard | Not started |
 | 7 | Responsive, accessibility, SEO, performance | Not started |
