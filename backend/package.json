@@ -19,7 +19,8 @@
     "seed": "node src/seeds/seed.js",
     "seed:fresh": "node src/seeds/seed.js --fresh",
     "db:verify": "node src/seeds/verify.js",
-    "images:fetch": "node src/seeds/fetch-images.js"
+    "images:fetch": "node src/seeds/fetch-images.js",
+    "user:create": "node src/seeds/create-user.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

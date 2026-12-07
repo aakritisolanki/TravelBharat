@@ -1,9 +1,17 @@
 import type { Metadata } from 'next';
 import { Fraunces, Inter } from 'next/font/google';
 import env from '@/lib/env';
-import { Header } from '@/components/layout/Header';
-import { Footer } from '@/components/layout/Footer';
 import './globals.css';
+
+/**
+ * Root layout — document shell only.
+ *
+ * The public header and footer deliberately live in `(site)/layout.tsx`, not
+ * here. Putting them at the root rendered the whole public chrome underneath
+ * the admin dashboard, giving admin pages two headers and a site footer. Route
+ * groups let `/admin` and the public site have completely separate shells while
+ * still sharing this document, fonts and stylesheet.
+ */
 
 /**
  * Type pairing (PRD §41): a humanist serif for display gives the editorial
@@ -12,10 +20,10 @@ import './globals.css';
  *
  * `display: 'swap'` renders text immediately in the fallback rather than
  * blocking on the webfont, which protects the §26 load-time budget.
+ *
+ * Fraunces is variable, so weight is left unset to load the full axis —
+ * `weight` and `axes` are mutually exclusive for variable fonts.
  */
-// Fraunces is a variable font, so weight is left unset to load the full axis
-// rather than pinning static instances. `weight` and `axes` are mutually
-// exclusive for variable fonts and setting both fails the build.
 const fraunces = Fraunces({
   variable: '--font-fraunces',
   subsets: ['latin'],
@@ -56,20 +64,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
     <html lang="en-IN" className={`${fraunces.variable} ${inter.variable} h-full`}>
-      <body className="flex min-h-full flex-col antialiased">
-        {/* Lets keyboard users bypass the nav on every page (PRD §25). */}
-        <a href="#main" className="skip-link bg-clay-600 rounded-md px-4 py-2 text-white">
-          Skip to content
-        </a>
-
-        <Header />
-
-        <main id="main" className="flex-1">
-          {children}
-        </main>
-
-        <Footer />
-      </body>
+      <body className="flex min-h-full flex-col antialiased">{children}</body>
     </html>
   );
 }

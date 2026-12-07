@@ -98,6 +98,11 @@ export interface DestinationCard {
   featured: boolean;
   lesserKnown: boolean;
   verified: boolean;
+  /**
+   * Always true on public endpoints, which filter drafts out server-side.
+   * Meaningful only on the admin endpoints, where drafts are returned.
+   */
+  published: boolean;
 }
 
 export interface DestinationDetail extends DestinationCard {

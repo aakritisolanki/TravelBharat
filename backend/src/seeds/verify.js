@@ -204,9 +204,19 @@ async function checkContentQuality() {
     await Destination.countDocuments({ images: { $size: 0 } }),
     0,
   );
+  /**
+   * The real invariant is NOT "nothing is verified" — admins verify records
+   * through the dashboard, and that count is expected to grow. It is that
+   * verification always carries an audit trail: a `verified` record with no
+   * `verifiedBy` could only have come from seeding or a direct database write,
+   * which is exactly the fabricated verification PRD §18 forbids.
+   */
   check(
-    'destinations marked verified (must be 0 — no human has checked)',
-    await Destination.countDocuments({ verified: true }),
+    'destinations verified without an audit trail',
+    await Destination.countDocuments({
+      verified: true,
+      $or: [{ verifiedBy: null }, { verifiedBy: { $exists: false } }],
+    }),
     0,
   );
   check(
@@ -244,6 +254,10 @@ async function checkContentQuality() {
   ]);
 
   report('total destinations', total);
+  report(
+    'verified by an editor',
+    await Destination.countDocuments({ verified: true, verifiedBy: { $ne: null } }),
+  );
   report('with licensed photographs', withPhotos);
   report('falling back to placeholders', onPlaceholders);
   report('total images', imageTotals[0]?.total ?? 0);

@@ -6,11 +6,10 @@ A centralized tourism information platform providing state-wise and city-wise in
 tourist destinations across India — heritage sites, natural attractions, religious landmarks and
 adventure destinations, organised as `India → State/UT → City → Destination`.
 
-> **Project status: Phase 5 of 9 complete (Public frontend).**
-> The data layer, REST API and the entire public site are built and tested — homepage,
-> Explore India, state, city and destination pages, search with composable filters,
-> galleries, maps and SEO. The admin dashboard is Phase 6. This README is expanded into
-> full documentation in Phase 9.
+> **Project status: Phase 6 of 9 complete (Admin dashboard).**
+> The data layer, REST API, public site and admin dashboard are all built and tested.
+> Remaining: a polish pass (Phase 7), full test sweep (Phase 8), and deployment plus
+> final documentation (Phase 9).
 
 ---
 
@@ -293,6 +292,59 @@ counts, rather than orphaning them.
 
 ---
 
+## Admin Dashboard
+
+Sign in at [`/admin`](http://localhost:3000/admin) with the account created by the seed script.
+
+| Section | Purpose |
+|---|---|
+| Dashboard | Catalogue totals, moderation queue, verification progress |
+| Destinations | Filterable table; create, edit, publish, verify, delete, manage images |
+| States / Cities / Categories | Reference data management (**admin** role only) |
+
+### Roles
+
+| | editor | admin |
+|---|---|---|
+| Create and edit destinations | Yes | Yes |
+| Publish / unpublish | Yes | Yes |
+| Manage images | Yes | Yes |
+| **Verify content** | No | Yes |
+| Delete destinations | No | Yes |
+| Manage states, cities, categories | No | Yes |
+
+Verification is deliberately withheld from the role that authors content — the check that
+PRD §31's accuracy target depends on is performed by someone other than the writer.
+
+### Creating additional accounts
+
+There is no sign-up page and no user-management UI; PRD §18 does not scope one, and leaving
+account creation out of the application removes it as an attack surface entirely. Provision
+accounts from the command line instead:
+
+```bash
+node src/seeds/create-user.js --email=someone@example.com --name="Some One" --role=editor
+```
+
+Run it from `backend/`. Omit `--password` to have a strong one generated and printed once.
+An existing account is never modified.
+
+### How the admin session works
+
+The JWT is held in a **same-origin httpOnly cookie** set by the Next.js server, never by
+client JavaScript. Mutations run as Server Actions, which read that cookie server-side and
+forward a Bearer token to the API — so the token never reaches the browser, and Next's
+Origin/Host check on every action makes CSRF structurally impossible.
+
+Three layers guard the admin, and only the last one is a security boundary:
+
+1. `proxy.ts` — redirects when no session cookie is present. Convenience only; a forged
+   cookie passes it.
+2. The dashboard layout — calls `/auth/me`, so an invalid, expired or revoked token and any
+   deactivated account are caught here.
+3. **The Express API** — authenticates and authorises every `/admin` request. This is the
+   boundary that actually enforces access.
+
 ## Security
 
 `.env` files are gitignored and were excluded **before the first dependency was installed**, so
@@ -312,7 +364,7 @@ and errors are sanitised before reaching a client. The full checklist is in
 | 3 | Database models, indexes, seed data | Complete |
 | 4 | Backend APIs, auth, search, admin CRUD | Complete |
 | 5 | Public frontend pages | Complete |
-| 6 | Admin dashboard | Not started |
+| 6 | Admin dashboard | Complete |
 | 7 | Responsive, accessibility, SEO, performance | Not started |
 | 8 | Testing | Not started |
 | 9 | Deployment & documentation | Not started |
