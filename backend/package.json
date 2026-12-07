@@ -28,7 +28,8 @@
     "validate:iconic": "node scripts/validate-iconic.js",
     "import:enrich": "node scripts/enrich-candidates.js",
     "images:licences": "node scripts/resolve-image-licences.js",
-    "import:cities": "node scripts/derive-cities.js"
+    "import:cities": "node scripts/derive-cities.js",
+    "import:run": "node scripts/import-candidates.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

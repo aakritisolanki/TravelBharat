@@ -58,3 +58,10 @@ desktop.ini
 # Claude Code local settings (machine-specific permissions)
 # ---------------------------------------------------------------------------
 .claude/settings.local.json
+
+# ---------------------------------------------------------------------------
+# Database dumps
+# ---------------------------------------------------------------------------
+# mongodump archives contain the users collection, including password hashes.
+# They are operational safety copies and must never enter version control.
+backend/backups/
