@@ -247,8 +247,13 @@ destinationSchema.pre('validate', function deriveSlug(next) {
  * links. Without the first check, an admin could move a destination to a city
  * in another state and leave `state` pointing at the old one — which would
  * corrupt every state-scoped listing and produce a URL that 404s.
+ *
+ * Registered on `pre('validate')`, NOT `pre('save')`: `state` is a required
+ * field, and Mongoose validates before the save hooks. On `save` this hook
+ * would run too late, so a caller supplying only `city` — which is exactly
+ * what the admin form does — would fail validation before `state` was derived.
  */
-destinationSchema.pre('save', async function enforceConsistency(next) {
+destinationSchema.pre('validate', async function enforceConsistency(next) {
   if (this.isModified('city') || this.isNew) {
     const City = mongoose.model('City');
     const city = await City.findById(this.city).select('state').lean();

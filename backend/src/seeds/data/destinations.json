@@ -7,13 +7,21 @@
     "shortDescription": "A hill fort of red sandstone and marble above Maota Lake, and part of the Hill Forts of Rajasthan World Heritage Site.",
     "description": "Amer Fort stands on a ridge above Maota Lake, about 11 kilometres north of central Jaipur. Construction of the present complex began in 1592 under Raja Man Singh I and continued under successive rulers, producing a sequence of courtyards linked by ramps and stairways. The Sheesh Mahal, or mirror palace, and the Ganesh Pol gateway are among its best-known interiors.",
     "historicalSignificance": "Amer served as the capital of the Kachhwaha rulers before the founding of Jaipur in 1727. In 2013 it was inscribed by UNESCO as one of six components of the Hill Forts of Rajasthan.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Cooler months are more comfortable for the walk up to the fort." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Cooler months are more comfortable for the walk up to the fort."
+    },
     "location": "Amer, Jaipur, Rajasthan",
     "latitude": 26.9855,
     "longitude": 75.8513,
     "imageCount": 3,
     "tags": ["fort", "unesco", "rajput architecture", "sheesh mahal"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Hill Forts of Rajasthan", "url": "https://whc.unesco.org/en/list/247" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Hill Forts of Rajasthan",
+        "url": "https://whc.unesco.org/en/list/247"
+      }
+    ],
     "nearbyAttractions": ["hawa-mahal", "jantar-mantar-jaipur", "nahargarh-fort"],
     "featured": true
   },
@@ -25,13 +33,21 @@
     "shortDescription": "A five-storey screen wall of 953 latticed windows, built so royal women could watch the street unobserved.",
     "description": "Hawa Mahal was built in 1799 for Sawai Pratap Singh, to a design attributed to Lal Chand Ustad. Its street facade rises five storeys but is only a single room deep in places, functioning as an elaborate screen rather than a conventional building. The 953 small windows, or jharokhas, admit a constant draught of air, which gives the structure its name.",
     "historicalSignificance": "The building allowed women of the royal household to observe processions on the street below while remaining unseen, in accordance with the purdah conventions of the period.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Early morning light falls directly on the eastern facade." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Early morning light falls directly on the eastern facade."
+    },
     "location": "Badi Choupad, Pink City, Jaipur, Rajasthan",
     "latitude": 26.9239,
     "longitude": 75.8267,
     "imageCount": 2,
     "tags": ["palace", "jharokha", "pink city", "facade"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Jaipur City, Rajasthan", "url": "https://whc.unesco.org/en/list/1605" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Jaipur City, Rajasthan",
+        "url": "https://whc.unesco.org/en/list/1605"
+      }
+    ],
     "nearbyAttractions": ["city-palace-jaipur", "jantar-mantar-jaipur"],
     "featured": true
   },
@@ -43,13 +59,20 @@
     "shortDescription": "The palace complex at the centre of Jaipur's walled city, still partly occupied by the former royal family.",
     "description": "The City Palace occupies a large block at the heart of Jaipur's planned walled city. Building began under Sawai Jai Singh II around 1729, at the same time as the city itself, and continued in stages afterwards. The complex combines courtyards, gardens and pavilions, of which the Mubarak Mahal and Chandra Mahal are the most prominent; part of it houses a museum and part remains a private residence.",
     "historicalSignificance": "The palace was conceived as part of the original layout of Jaipur, a city planned on a grid derived from principles of Indian architectural theory — an unusual approach for its time.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Jaleb Chowk, Pink City, Jaipur, Rajasthan",
     "latitude": 26.9258,
     "longitude": 75.8237,
     "imageCount": 3,
     "tags": ["palace", "museum", "unesco", "pink city"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Jaipur City, Rajasthan", "url": "https://whc.unesco.org/en/list/1605" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Jaipur City, Rajasthan",
+        "url": "https://whc.unesco.org/en/list/1605"
+      }
+    ],
     "nearbyAttractions": ["hawa-mahal", "jantar-mantar-jaipur"],
     "featured": false
   },
@@ -61,13 +84,21 @@
     "shortDescription": "An eighteenth-century observatory of monumental masonry instruments, inscribed by UNESCO in 2010.",
     "description": "Jantar Mantar is a collection of nineteen fixed astronomical instruments built in masonry and stone, completed around 1734 under Sawai Jai Singh II. The instruments were designed to be read with the naked eye and measure time, predict eclipses and track the positions of celestial bodies. The Vrihat Samrat Yantra, a sundial standing roughly 27 metres high, is the largest of them.",
     "historicalSignificance": "Inscribed as a UNESCO World Heritage Site in 2010, it is the most complete surviving example of the five observatories built by Jai Singh II and reflects the astronomical understanding of the late Mughal period.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "A clear sunny day is needed for the sundials to be readable." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "A clear sunny day is needed for the sundials to be readable."
+    },
     "location": "Gangori Bazaar, Pink City, Jaipur, Rajasthan",
     "latitude": 26.9247,
     "longitude": 75.8246,
     "imageCount": 2,
     "tags": ["observatory", "unesco", "astronomy", "sundial"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — The Jantar Mantar, Jaipur", "url": "https://whc.unesco.org/en/list/1338" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — The Jantar Mantar, Jaipur",
+        "url": "https://whc.unesco.org/en/list/1338"
+      }
+    ],
     "nearbyAttractions": ["city-palace-jaipur", "hawa-mahal"],
     "featured": false
   },
@@ -78,13 +109,21 @@
     "category": "heritage",
     "shortDescription": "A hilltop fort on the Aravalli ridge overlooking Jaipur, built as part of the city's defences.",
     "description": "Nahargarh stands on the Aravalli ridge above Jaipur and was built in 1734 under Sawai Jai Singh II, forming part of a defensive line with Amer and Jaigarh. The Madhavendra Bhawan, a later nineteenth-century addition, contains a series of connected suites built for the ruler's consorts. The fort is a common vantage point for views across the city.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Late afternoon for the view across Jaipur." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Late afternoon for the view across Jaipur."
+    },
     "location": "Krishna Nagar, Brahmpuri, Jaipur, Rajasthan",
     "latitude": 26.9374,
     "longitude": 75.8153,
     "imageCount": 2,
     "tags": ["fort", "viewpoint", "aravalli"],
-    "sources": [{ "label": "Rajasthan Tourism — Nahargarh Fort", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      {
+        "label": "Rajasthan Tourism — Nahargarh Fort",
+        "url": "https://www.tourism.rajasthan.gov.in/"
+      }
+    ],
     "nearbyAttractions": ["amer-fort", "city-palace-jaipur"],
     "lesserKnown": true,
     "published": false
@@ -97,13 +136,17 @@
     "shortDescription": "A palace complex built up over four centuries along the eastern shore of Lake Pichola.",
     "description": "The City Palace of Udaipur was begun in 1559 by Maharana Udai Singh II and extended by successive rulers of Mewar, producing a continuous facade of about 240 metres along the lake. Because it grew in stages rather than to a single plan, the interior is a sequence of linked palaces, courtyards and terraces at varying levels. Parts operate as museums and parts as hotels.",
     "historicalSignificance": "The palace was the seat of the Mewar rulers after the capital moved from Chittorgarh, and remains associated with one of the longest-serving dynasties in the region.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["September", "October", "November", "December", "January", "February", "March"]
+    },
     "location": "Old City, Udaipur, Rajasthan",
     "latitude": 24.576,
     "longitude": 73.6832,
     "imageCount": 3,
     "tags": ["palace", "mewar", "lake", "museum"],
-    "sources": [{ "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["lake-pichola", "jagdish-temple"],
     "featured": true
   },
@@ -114,13 +157,18 @@
     "category": "nature",
     "shortDescription": "An artificial freshwater lake created in 1362, around which Udaipur was subsequently built.",
     "description": "Lake Pichola is an artificial freshwater lake created in 1362, before the founding of Udaipur, and later enlarged by Maharana Udai Singh II. It contains several islands, including the ones occupied by Jag Niwas and Jag Mandir. The Aravalli hills rise behind the western shore, and boat services cross the lake from the City Palace jetty.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "February"], "note": "Water levels are highest after the monsoon; the lake can recede in a dry year." },
+    "bestTimeToVisit": {
+      "months": ["September", "October", "November", "December", "January", "February"],
+      "note": "Water levels are highest after the monsoon; the lake can recede in a dry year."
+    },
     "location": "Udaipur, Rajasthan",
     "latitude": 24.5715,
     "longitude": 73.68,
     "imageCount": 2,
     "tags": ["lake", "boating", "sunset", "aravalli"],
-    "sources": [{ "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["city-palace-udaipur", "jagdish-temple"],
     "featured": false
   },
@@ -131,13 +179,18 @@
     "category": "religious",
     "shortDescription": "An Indo-Aryan style temple to Vishnu, built in 1651 and in continuous worship since.",
     "description": "Jagdish Temple was built in 1651 under Maharana Jagat Singh I and stands a short distance from the City Palace. It is dedicated to Vishnu in the form of Jagannath, and its main shrine holds a black stone image of the deity. The temple sits on a raised plinth reached by a flight of steps flanked by carved elephants, with a tiered spire above the sanctum.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "February"], "note": "Aarti is performed daily; times vary by season." },
+    "bestTimeToVisit": {
+      "months": ["September", "October", "November", "December", "January", "February"],
+      "note": "Aarti is performed daily; times vary by season."
+    },
     "location": "Jagdish Chowk, Udaipur, Rajasthan",
     "latitude": 24.5793,
     "longitude": 73.6836,
     "imageCount": 2,
     "tags": ["temple", "vishnu", "indo-aryan architecture"],
-    "sources": [{ "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Udaipur", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["city-palace-udaipur", "lake-pichola"],
     "lesserKnown": true
   },
@@ -149,13 +202,17 @@
     "shortDescription": "A fort on a 120-metre escarpment above Jodhpur, founded in 1459 and holding an extensive museum collection.",
     "description": "Mehrangarh was founded in 1459 by Rao Jodha, when the capital of Marwar moved to the present site. The walls rise directly from a rock escarpment roughly 120 metres above the surrounding plain, and are reached through a sequence of gates. Inside, palace apartments including the Phool Mahal and Moti Mahal now house a museum of arms, textiles, paintings and palanquins.",
     "historicalSignificance": "The fort was the seat of the rulers of Marwar and remained largely unbreached; it is regarded as one of the best-preserved fort complexes in Rajasthan.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Jodhpur, Rajasthan",
     "latitude": 26.2978,
     "longitude": 73.0186,
     "imageCount": 3,
     "tags": ["fort", "marwar", "museum", "blue city"],
-    "sources": [{ "label": "Rajasthan Tourism — Jodhpur", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Jodhpur", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["umaid-bhawan-palace"],
     "featured": true
   },
@@ -172,7 +229,9 @@
     "longitude": 73.0475,
     "imageCount": 2,
     "tags": ["palace", "art deco", "museum"],
-    "sources": [{ "label": "Rajasthan Tourism — Jodhpur", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Jodhpur", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["mehrangarh-fort"],
     "lesserKnown": true
   },
@@ -184,13 +243,21 @@
     "shortDescription": "A twelfth-century desert fort of yellow sandstone that remains inhabited, and part of the Hill Forts of Rajasthan.",
     "description": "Jaisalmer Fort was built in 1156 by Rawal Jaisal on Trikuta Hill, above the surrounding desert. It is constructed from local yellow sandstone, which takes on a distinctly golden tone in low sun. Unlike most Indian forts it is still lived in, with a substantial resident population, shops and temples inside the walls.",
     "historicalSignificance": "Inscribed by UNESCO in 2013 as part of the Hill Forts of Rajasthan. Its continued occupation places measurable strain on the structure and drainage, and it is the subject of ongoing conservation work.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Desert daytime temperatures are extreme outside the winter months." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Desert daytime temperatures are extreme outside the winter months."
+    },
     "location": "Trikuta Hill, Jaisalmer, Rajasthan",
     "latitude": 26.9124,
     "longitude": 70.9124,
     "imageCount": 3,
     "tags": ["fort", "unesco", "thar desert", "living fort"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Hill Forts of Rajasthan", "url": "https://whc.unesco.org/en/list/247" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Hill Forts of Rajasthan",
+        "url": "https://whc.unesco.org/en/list/247"
+      }
+    ],
     "nearbyAttractions": ["sam-sand-dunes"],
     "featured": false
   },
@@ -201,13 +268,18 @@
     "category": "adventure",
     "shortDescription": "A stretch of shifting dunes in the Thar Desert, roughly 40 kilometres west of Jaisalmer.",
     "description": "The Sam dunes lie about 40 kilometres west of Jaisalmer and form one of the more accessible areas of true sand dune in the Thar Desert. The dunes shift with the wind and are used for camel and jeep excursions, with seasonal tented camps operating nearby. The area is at its most striking around sunrise and sunset.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Visit near sunrise or sunset; midday heat is severe for much of the year." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Visit near sunrise or sunset; midday heat is severe for much of the year."
+    },
     "location": "Sam, near Jaisalmer, Rajasthan",
     "latitude": 26.8833,
     "longitude": 70.5,
     "imageCount": 2,
     "tags": ["desert", "dunes", "camel safari", "thar"],
-    "sources": [{ "label": "Rajasthan Tourism — Jaisalmer", "url": "https://www.tourism.rajasthan.gov.in/" }],
+    "sources": [
+      { "label": "Rajasthan Tourism — Jaisalmer", "url": "https://www.tourism.rajasthan.gov.in/" }
+    ],
     "nearbyAttractions": ["jaisalmer-fort"],
     "lesserKnown": true
   },
@@ -219,14 +291,25 @@
     "shortDescription": "A white marble mausoleum built by Shah Jahan for Mumtaz Mahal, and a UNESCO World Heritage Site since 1983.",
     "description": "The Taj Mahal was commissioned by the Mughal emperor Shah Jahan as a mausoleum for his wife Mumtaz Mahal, who died in 1631. Construction of the main structure ran from 1632 to around 1653, using white marble inlaid with semi-precious stone. The tomb stands at the northern end of a formal charbagh garden, flanked by a mosque and a matching guest building, with the Yamuna river behind it.",
     "historicalSignificance": "Inscribed by UNESCO in 1983 and widely regarded as the high point of Mughal architecture, combining Persian, Islamic and Indian design traditions in a single symmetrical composition.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Sunrise gives the clearest light and the smallest crowds." },
-    "timings": { "closedOn": ["Friday"], "note": "Closed to general visitors on Fridays, when the mosque within the complex is used for prayer." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Sunrise gives the clearest light and the smallest crowds."
+    },
+    "timings": {
+      "closedOn": ["Friday"],
+      "note": "Closed to general visitors on Fridays, when the mosque within the complex is used for prayer."
+    },
     "location": "Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh",
     "latitude": 27.1751,
     "longitude": 78.0421,
     "imageCount": 4,
     "tags": ["mausoleum", "unesco", "mughal", "marble", "yamuna"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Taj Mahal", "url": "https://whc.unesco.org/en/list/252" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Taj Mahal",
+        "url": "https://whc.unesco.org/en/list/252"
+      }
+    ],
     "nearbyAttractions": ["agra-fort", "itmad-ud-daulahs-tomb", "fatehpur-sikri"],
     "featured": true
   },
@@ -238,13 +321,20 @@
     "shortDescription": "A walled red sandstone fortress and Mughal imperial residence, inscribed by UNESCO in 1983.",
     "description": "Agra Fort was rebuilt in red sandstone from 1565 under Akbar, replacing an earlier structure on the same site beside the Yamuna. Later emperors added marble buildings within the walls, including the Khas Mahal and Diwan-i-Khas under Shah Jahan. The walls run for roughly 2.4 kilometres and enclose what functioned as both a fortress and an imperial residence.",
     "historicalSignificance": "The fort served as the main residence of the Mughal emperors until the capital moved to Delhi in 1638. Shah Jahan was held here by his son Aurangzeb in his final years.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Rakabganj, Agra, Uttar Pradesh",
     "latitude": 27.1795,
     "longitude": 78.0211,
     "imageCount": 3,
     "tags": ["fort", "unesco", "mughal", "red sandstone"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Agra Fort", "url": "https://whc.unesco.org/en/list/251" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Agra Fort",
+        "url": "https://whc.unesco.org/en/list/251"
+      }
+    ],
     "nearbyAttractions": ["taj-mahal", "itmad-ud-daulahs-tomb"],
     "featured": false
   },
@@ -256,13 +346,20 @@
     "shortDescription": "A Mughal capital founded in 1571 and abandoned within about fifteen years, preserved largely intact.",
     "description": "Fatehpur Sikri was founded by Akbar in 1571 and served as the Mughal capital for roughly fifteen years before being abandoned. Built almost entirely in red sandstone on a ridge, it includes the Diwan-i-Khas, the Panch Mahal and the Jama Masjid, entered through the Buland Darwaza. Because it was occupied so briefly, the complex survives as an unusually coherent record of Mughal planning at a single moment.",
     "historicalSignificance": "Inscribed by UNESCO in 1986. The reasons for its abandonment are debated, with water supply commonly cited among them.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Fatehpur Sikri, about 37 km west of Agra, Uttar Pradesh",
     "latitude": 27.0937,
     "longitude": 77.661,
     "imageCount": 3,
     "tags": ["unesco", "mughal", "abandoned city", "buland darwaza"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Fatehpur Sikri", "url": "https://whc.unesco.org/en/list/255" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Fatehpur Sikri",
+        "url": "https://whc.unesco.org/en/list/255"
+      }
+    ],
     "nearbyAttractions": ["taj-mahal", "agra-fort"],
     "featured": false
   },
@@ -279,7 +376,9 @@
     "longitude": 78.0308,
     "imageCount": 2,
     "tags": ["tomb", "mughal", "pietra dura", "marble"],
-    "sources": [{ "label": "Archaeological Survey of India — Agra Circle", "url": "https://asi.nic.in/" }],
+    "sources": [
+      { "label": "Archaeological Survey of India — Agra Circle", "url": "https://asi.nic.in/" }
+    ],
     "nearbyAttractions": ["taj-mahal", "agra-fort"],
     "lesserKnown": true
   },
@@ -291,13 +390,18 @@
     "shortDescription": "One of the twelve Jyotirlinga shrines of Shiva, and the principal temple of Varanasi.",
     "description": "Kashi Vishwanath is dedicated to Shiva and is counted among the twelve Jyotirlinga shrines. The temple has been destroyed and rebuilt several times over its history; the present structure was built in 1780 by Ahilyabai Holkar of Indore. It stands close to the Ganges within the dense lanes of the old city, and was connected to the river by a broad corridor completed in 2021.",
     "historicalSignificance": "The site is among the most significant pilgrimage destinations in Shaivism, and its repeated destruction and rebuilding traces much of the contested history of the city.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Queues are long on festival days, particularly Mahashivratri." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Queues are long on festival days, particularly Mahashivratri."
+    },
     "location": "Lahori Tola, Varanasi, Uttar Pradesh",
     "latitude": 25.3109,
     "longitude": 83.0107,
     "imageCount": 2,
     "tags": ["temple", "jyotirlinga", "shiva", "pilgrimage"],
-    "sources": [{ "label": "Uttar Pradesh Tourism — Varanasi", "url": "https://uptourism.gov.in/" }],
+    "sources": [
+      { "label": "Uttar Pradesh Tourism — Varanasi", "url": "https://uptourism.gov.in/" }
+    ],
     "nearbyAttractions": ["dashashwamedh-ghat", "sarnath"],
     "featured": true
   },
@@ -308,13 +412,18 @@
     "category": "religious",
     "shortDescription": "The principal ghat of Varanasi, where the Ganga Aarti is performed each evening.",
     "description": "Dashashwamedh is the main and busiest of Varanasi's riverfront ghats, close to Kashi Vishwanath Temple. A formal Ganga Aarti is performed here every evening by a group of priests using tiered oil lamps, drawing large numbers of both pilgrims and onlookers. Boats gather offshore during the ceremony, and the ghat is also used for ritual bathing throughout the day.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Arrive well before sunset for the evening aarti; sunrise boat rides are the quieter alternative." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Arrive well before sunset for the evening aarti; sunrise boat rides are the quieter alternative."
+    },
     "location": "Dashashwamedh Ghat Road, Varanasi, Uttar Pradesh",
     "latitude": 25.307,
     "longitude": 83.0104,
     "imageCount": 3,
     "tags": ["ghat", "ganga aarti", "ganges", "ritual"],
-    "sources": [{ "label": "Uttar Pradesh Tourism — Varanasi", "url": "https://uptourism.gov.in/" }],
+    "sources": [
+      { "label": "Uttar Pradesh Tourism — Varanasi", "url": "https://uptourism.gov.in/" }
+    ],
     "nearbyAttractions": ["kashi-vishwanath-temple"],
     "featured": false
   },
@@ -326,13 +435,17 @@
     "shortDescription": "The site where the Buddha is held to have delivered his first sermon, with the Dhamek Stupa at its centre.",
     "description": "Sarnath lies about 10 kilometres north-east of Varanasi and is one of the four principal Buddhist pilgrimage sites, marking where the Buddha is traditionally held to have delivered his first sermon after attaining enlightenment. The Dhamek Stupa, a cylindrical brick and stone structure rising roughly 40 metres, is the most prominent surviving monument. The Ashokan pillar found here carried the lion capital now used as India's state emblem.",
     "historicalSignificance": "The site records Buddhist patronage from the Mauryan period onward, and the excavated remains include monasteries, stupas and the archaeological museum housing the lion capital.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Sarnath, near Varanasi, Uttar Pradesh",
     "latitude": 25.3811,
     "longitude": 83.0244,
     "imageCount": 2,
     "tags": ["buddhist", "stupa", "archaeology", "ashoka", "pilgrimage"],
-    "sources": [{ "label": "Archaeological Survey of India — Sarnath", "url": "https://asi.nic.in/" }],
+    "sources": [
+      { "label": "Archaeological Survey of India — Sarnath", "url": "https://asi.nic.in/" }
+    ],
     "nearbyAttractions": ["kashi-vishwanath-temple", "dashashwamedh-ghat"],
     "featured": false
   },
@@ -344,13 +457,17 @@
     "shortDescription": "A harbourside quarter recording Portuguese, Dutch and British occupation, known for its cantilevered fishing nets.",
     "description": "Fort Kochi occupies the seaward end of the Kochi peninsula and preserves streets of colonial-era housing from successive Portuguese, Dutch and British periods. Along the shore stand the cantilevered fishing nets, large shore-operated lift nets whose introduction is commonly attributed to contact with Chinese traders. The quarter is compact enough to cover on foot.",
     "historicalSignificance": "Kochi was the first European settlement in India, established by the Portuguese in 1503, and changed hands to the Dutch and then the British over the following centuries.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Fort Kochi, Ernakulam district, Kerala",
     "latitude": 9.9658,
     "longitude": 76.2422,
     "imageCount": 3,
     "tags": ["colonial", "fishing nets", "harbour", "walkable"],
-    "sources": [{ "label": "Kerala Tourism — Fort Kochi", "url": "https://www.keralatourism.org/" }],
+    "sources": [
+      { "label": "Kerala Tourism — Fort Kochi", "url": "https://www.keralatourism.org/" }
+    ],
     "nearbyAttractions": ["mattancherry-palace", "st-francis-church"],
     "featured": true
   },
@@ -361,13 +478,17 @@
     "category": "heritage",
     "shortDescription": "A sixteenth-century palace holding some of the most extensive surviving Kerala mural painting.",
     "description": "Mattancherry Palace was built by the Portuguese around 1555 and presented to the Raja of Kochi, and was later renovated by the Dutch — which is why it is also known as the Dutch Palace. The building follows the traditional Kerala nalukettu plan, arranged around a central courtyard. Its principal interest is the sequence of murals covering the walls of several rooms, depicting scenes from the Ramayana and other Hindu narratives.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Palace Road, Mattancherry, Kochi, Kerala",
     "latitude": 9.958,
     "longitude": 76.2593,
     "imageCount": 2,
     "tags": ["palace", "murals", "dutch palace", "museum"],
-    "sources": [{ "label": "Archaeological Survey of India — Thrissur Circle", "url": "https://asi.nic.in/" }],
+    "sources": [
+      { "label": "Archaeological Survey of India — Thrissur Circle", "url": "https://asi.nic.in/" }
+    ],
     "nearbyAttractions": ["fort-kochi", "st-francis-church"],
     "lesserKnown": true
   },
@@ -378,13 +499,17 @@
     "category": "heritage",
     "shortDescription": "Built in 1503, the oldest European church in India and the original burial place of Vasco da Gama.",
     "description": "St Francis Church was originally built in wood in 1503 by Portuguese Franciscan friars and rebuilt in stone later that century, making it the oldest European church in India. It passed to Dutch and then British control, and its use changed with each. Vasco da Gama died in Kochi in 1524 and was buried here; his remains were moved to Lisbon some years later, but the grave site is still marked.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Church Road, Fort Kochi, Kerala",
     "latitude": 9.9654,
     "longitude": 76.2424,
     "imageCount": 2,
     "tags": ["church", "portuguese", "vasco da gama", "colonial"],
-    "sources": [{ "label": "Archaeological Survey of India — Thrissur Circle", "url": "https://asi.nic.in/" }],
+    "sources": [
+      { "label": "Archaeological Survey of India — Thrissur Circle", "url": "https://asi.nic.in/" }
+    ],
     "nearbyAttractions": ["fort-kochi", "mattancherry-palace"],
     "lesserKnown": true
   },
@@ -396,13 +521,27 @@
     "shortDescription": "A high-altitude national park in the Western Ghats protecting the endangered Nilgiri tahr.",
     "description": "Eravikulam National Park lies in the Western Ghats above Munnar and protects a landscape of rolling high-altitude grassland broken by pockets of shola forest. It holds the largest surviving population of the Nilgiri tahr, a mountain goat endemic to the southern Western Ghats. Anamudi, the highest peak in India south of the Himalayas at 2,695 metres, stands within the park.",
     "historicalSignificance": "The park is part of the Western Ghats, recognised by UNESCO as a World Heritage Site and one of the world's biodiversity hotspots.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "March", "April", "May"], "note": "The core area normally closes for part of the tahr calving season, usually around February to March." },
+    "bestTimeToVisit": {
+      "months": [
+        "September",
+        "October",
+        "November",
+        "December",
+        "January",
+        "March",
+        "April",
+        "May"
+      ],
+      "note": "The core area normally closes for part of the tahr calving season, usually around February to March."
+    },
     "location": "Devikulam, Idukki district, Kerala",
     "latitude": 10.1833,
     "longitude": 77.05,
     "imageCount": 2,
     "tags": ["national park", "nilgiri tahr", "western ghats", "wildlife", "anamudi"],
-    "sources": [{ "label": "Kerala Forest and Wildlife Department", "url": "https://forest.kerala.gov.in/" }],
+    "sources": [
+      { "label": "Kerala Forest and Wildlife Department", "url": "https://forest.kerala.gov.in/" }
+    ],
     "nearbyAttractions": ["munnar-tea-gardens"],
     "featured": false
   },
@@ -413,7 +552,10 @@
     "category": "nature",
     "shortDescription": "Terraced tea estates covering the hills around Munnar at roughly 1,600 metres.",
     "description": "The slopes around Munnar have been under tea cultivation since commercial planting began in the late nineteenth century, and the terraced estates now define the landscape for many kilometres in every direction. The altitude of roughly 1,600 metres gives the area a consistently cool climate and frequent low cloud. Several estates operate tea museums and factory visits explaining processing.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "February", "March"], "note": "Mist is common in the early morning; the monsoon months bring heavy rain." },
+    "bestTimeToVisit": {
+      "months": ["September", "October", "November", "December", "January", "February", "March"],
+      "note": "Mist is common in the early morning; the monsoon months bring heavy rain."
+    },
     "location": "Munnar, Idukki district, Kerala",
     "latitude": 10.0889,
     "longitude": 77.0595,
@@ -430,7 +572,10 @@
     "category": "nature",
     "shortDescription": "A network of canals, lagoons and lakes on the Vembanad system, travelled by converted rice barges.",
     "description": "The backwaters around Alappuzha form part of an interconnected system of canals, rivers and lagoons running parallel to the Kerala coast, centred on Vembanad lake. Much of the surrounding farmland at Kuttanad lies below sea level and is worked behind bunds, an unusual arrangement in India. Journeys are typically made by kettuvallam, converted rice barges now fitted out for passengers.",
-    "bestTimeToVisit": { "months": ["September", "October", "November", "December", "January", "February"], "note": "The Nehru Trophy snake boat race is normally held in August." },
+    "bestTimeToVisit": {
+      "months": ["September", "October", "November", "December", "January", "February"],
+      "note": "The Nehru Trophy snake boat race is normally held in August."
+    },
     "location": "Alappuzha, Kerala",
     "latitude": 9.4981,
     "longitude": 76.3388,
@@ -448,13 +593,18 @@
     "shortDescription": "A basalt ceremonial arch on Mumbai's waterfront, completed in 1924.",
     "description": "The Gateway of India stands on the Apollo Bunder waterfront facing the harbour, and was completed in 1924 to a design by George Wittet. It was built to commemorate the 1911 visit of George V and Queen Mary, combining Indo-Saracenic detail with a triumphal arch form in yellow basalt. Ferries to Elephanta Island leave from the jetties immediately alongside.",
     "historicalSignificance": "The last British troops to leave India passed through the arch in 1948, giving the monument a second and quite different association from the one it was built for.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Early morning is markedly quieter than the evening." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Early morning is markedly quieter than the evening."
+    },
     "location": "Apollo Bunder, Colaba, Mumbai, Maharashtra",
     "latitude": 18.922,
     "longitude": 72.8347,
     "imageCount": 2,
     "tags": ["monument", "arch", "waterfront", "indo-saracenic"],
-    "sources": [{ "label": "Maharashtra Tourism — Mumbai", "url": "https://www.maharashtratourism.gov.in/" }],
+    "sources": [
+      { "label": "Maharashtra Tourism — Mumbai", "url": "https://www.maharashtratourism.gov.in/" }
+    ],
     "nearbyAttractions": ["elephanta-caves", "chhatrapati-shivaji-maharaj-terminus"],
     "featured": false
   },
@@ -466,14 +616,25 @@
     "shortDescription": "Rock-cut cave temples on an island in Mumbai harbour, inscribed by UNESCO in 1987.",
     "description": "The Elephanta Caves are cut into the basalt of Gharapuri island, about 10 kilometres by boat from the Gateway of India. The principal cave is a large Shaiva temple whose plan is organised around a series of monumental relief panels, the best known being the three-headed Trimurti standing roughly six metres high. The excavations are generally dated between the fifth and eighth centuries.",
     "historicalSignificance": "Inscribed by UNESCO in 1987. Substantial damage to several sculptures is usually attributed to the Portuguese period, when the island was under their control.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Ferries do not normally run during the monsoon; the caves are usually closed on Mondays." },
-    "timings": { "closedOn": ["Monday"], "note": "Reached only by ferry from the Gateway of India; check sailing times before travelling." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Ferries do not normally run during the monsoon; the caves are usually closed on Mondays."
+    },
+    "timings": {
+      "closedOn": ["Monday"],
+      "note": "Reached only by ferry from the Gateway of India; check sailing times before travelling."
+    },
     "location": "Gharapuri Island, Mumbai Harbour, Maharashtra",
     "latitude": 18.9633,
     "longitude": 72.9315,
     "imageCount": 2,
     "tags": ["unesco", "rock-cut", "shaiva", "trimurti", "island"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Elephanta Caves", "url": "https://whc.unesco.org/en/list/244" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Elephanta Caves",
+        "url": "https://whc.unesco.org/en/list/244"
+      }
+    ],
     "nearbyAttractions": ["gateway-of-india"],
     "featured": false
   },
@@ -485,13 +646,21 @@
     "shortDescription": "A working railway terminus of 1888 and a UNESCO World Heritage Site, blending Victorian Gothic with Indian detail.",
     "description": "The terminus was designed by Frederick William Stevens and completed in 1888, originally as Victoria Terminus. It combines Victorian Gothic Revival massing with ornament drawn from Indian architectural traditions, worked in stone by craftsmen from the local art school. It remains one of the busiest railway stations in India, functioning as intended more than a century later.",
     "historicalSignificance": "Inscribed by UNESCO in 2004 as an outstanding example of the meeting of Victorian Gothic and Indian design, and a working monument rather than a preserved one.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "The exterior is best seen outside peak commuting hours." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "The exterior is best seen outside peak commuting hours."
+    },
     "location": "Fort, Mumbai, Maharashtra",
     "latitude": 18.9398,
     "longitude": 72.8355,
     "imageCount": 2,
     "tags": ["unesco", "railway", "victorian gothic", "working monument"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Chhatrapati Shivaji Terminus", "url": "https://whc.unesco.org/en/list/945" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Chhatrapati Shivaji Terminus",
+        "url": "https://whc.unesco.org/en/list/945"
+      }
+    ],
     "nearbyAttractions": ["gateway-of-india"],
     "lesserKnown": true
   },
@@ -503,14 +672,22 @@
     "shortDescription": "Around thirty Buddhist rock-cut caves in a river gorge, holding the most significant surviving ancient Indian painting.",
     "description": "The Ajanta Caves are cut into a horseshoe-shaped basalt gorge above the Waghora river. Excavation took place in two distinct phases, the first from around the second century BCE and the second in the fifth century CE. Their importance rests largely on the wall paintings, which survive in several caves and constitute the most substantial body of ancient painting known from India.",
     "historicalSignificance": "Inscribed by UNESCO in 1983. The site was abandoned and largely forgotten before being brought to wider attention by a British hunting party in 1819.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Usually closed on Mondays. Photography inside the painted caves is restricted to protect the pigments." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Usually closed on Mondays. Photography inside the painted caves is restricted to protect the pigments."
+    },
     "timings": { "closedOn": ["Monday"] },
     "location": "Ajanta, about 100 km from Aurangabad, Maharashtra",
     "latitude": 20.5519,
     "longitude": 75.7033,
     "imageCount": 3,
     "tags": ["unesco", "rock-cut", "buddhist", "murals", "painting"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Ajanta Caves", "url": "https://whc.unesco.org/en/list/242" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Ajanta Caves",
+        "url": "https://whc.unesco.org/en/list/242"
+      }
+    ],
     "nearbyAttractions": ["ellora-caves"],
     "featured": true
   },
@@ -522,14 +699,22 @@
     "shortDescription": "Thirty-four Buddhist, Hindu and Jain rock-cut monuments, including the monolithic Kailasa temple.",
     "description": "Ellora consists of thirty-four caves cut into a basalt escarpment between roughly the sixth and tenth centuries, comprising Buddhist, Hindu and Jain monuments side by side. Cave 16, the Kailasa temple, is the largest of them: rather than being built, it was carved downward from the living rock as a single free-standing structure. The scale of that excavation is what the site is chiefly known for.",
     "historicalSignificance": "Inscribed by UNESCO in 1983. The coexistence of three religious traditions in one complex is often cited as evidence of the region's religious plurality in the period.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Usually closed on Tuesdays." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Usually closed on Tuesdays."
+    },
     "timings": { "closedOn": ["Tuesday"] },
     "location": "Ellora, about 30 km from Aurangabad, Maharashtra",
     "latitude": 20.0269,
     "longitude": 75.179,
     "imageCount": 3,
     "tags": ["unesco", "rock-cut", "kailasa", "jain", "hindu", "buddhist"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Ellora Caves", "url": "https://whc.unesco.org/en/list/243" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Ellora Caves",
+        "url": "https://whc.unesco.org/en/list/243"
+      }
+    ],
     "nearbyAttractions": ["ajanta-caves"],
     "featured": true
   },
@@ -540,13 +725,18 @@
     "category": "nature",
     "shortDescription": "A long urban beach running along Chennai's Bay of Bengal shore.",
     "description": "Marina Beach runs for roughly 13 kilometres along the Coromandel Coast in Chennai, making it one of the longest urban beaches in the world. The sand is unusually wide, and the promenade behind it carries a series of memorials and colonial-era buildings. Swimming is unsafe here because of strong undercurrents, and the beach functions mainly as a public open space.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "Early morning and evening; the midday sun is severe and swimming is not advised at any time." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "Early morning and evening; the midday sun is severe and swimming is not advised at any time."
+    },
     "location": "Marina Beach Road, Chennai, Tamil Nadu",
     "latitude": 13.05,
     "longitude": 80.2824,
     "imageCount": 2,
     "tags": ["beach", "promenade", "bay of bengal", "urban"],
-    "sources": [{ "label": "Tamil Nadu Tourism — Chennai", "url": "https://www.tamilnadutourism.tn.gov.in/" }],
+    "sources": [
+      { "label": "Tamil Nadu Tourism — Chennai", "url": "https://www.tamilnadutourism.tn.gov.in/" }
+    ],
     "nearbyAttractions": ["kapaleeshwarar-temple"],
     "featured": false
   },
@@ -557,13 +747,18 @@
     "category": "religious",
     "shortDescription": "A Dravidian-style Shiva temple in Mylapore, with a gopuram rising around 37 metres.",
     "description": "Kapaleeshwarar Temple stands in Mylapore, one of the oldest quarters of Chennai, and is dedicated to Shiva. The present structure dates largely from the sixteenth century, rebuilt after an earlier temple nearer the shore was destroyed. Its eastern gopuram, a tiered gateway tower covered in painted stucco figures, rises to roughly 37 metres and is visible across the surrounding streets.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "The Arupathimoovar festival, usually in March, is the temple's largest." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "The Arupathimoovar festival, usually in March, is the temple's largest."
+    },
     "location": "Mylapore, Chennai, Tamil Nadu",
     "latitude": 13.0337,
     "longitude": 80.2698,
     "imageCount": 2,
     "tags": ["temple", "dravidian", "gopuram", "shiva", "mylapore"],
-    "sources": [{ "label": "Tamil Nadu Tourism — Chennai", "url": "https://www.tamilnadutourism.tn.gov.in/" }],
+    "sources": [
+      { "label": "Tamil Nadu Tourism — Chennai", "url": "https://www.tamilnadutourism.tn.gov.in/" }
+    ],
     "nearbyAttractions": ["marina-beach"],
     "lesserKnown": true
   },
@@ -575,13 +770,18 @@
     "shortDescription": "A large Dravidian temple complex with fourteen gopurams, at the centre of Madurai's concentric street plan.",
     "description": "The Meenakshi Amman Temple is dedicated to Meenakshi, a form of Parvati, and to Sundareswarar, a form of Shiva — an unusual dedication in which the goddess takes precedence. The present complex dates largely from the sixteenth and seventeenth centuries under Nayaka rule, though the site is far older. Fourteen gopurams rise above the walls, the tallest around 52 metres, and the interior includes a hall of some nine hundred carved pillars.",
     "historicalSignificance": "The temple determines the plan of Madurai itself, with the city's streets laid out in concentric rectangles around it — a layout that has governed the settlement for centuries.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "The Chithirai festival, usually in April or May, draws very large numbers." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "The Chithirai festival, usually in April or May, draws very large numbers."
+    },
     "location": "Madurai Main, Madurai, Tamil Nadu",
     "latitude": 9.9195,
     "longitude": 78.1193,
     "imageCount": 3,
     "tags": ["temple", "dravidian", "gopuram", "nayaka", "pilgrimage"],
-    "sources": [{ "label": "Tamil Nadu Tourism — Madurai", "url": "https://www.tamilnadutourism.tn.gov.in/" }],
+    "sources": [
+      { "label": "Tamil Nadu Tourism — Madurai", "url": "https://www.tamilnadutourism.tn.gov.in/" }
+    ],
     "nearbyAttractions": [],
     "featured": true
   },
@@ -599,7 +799,12 @@
     "longitude": 80.1994,
     "imageCount": 2,
     "tags": ["unesco", "pallava", "temple", "coastal", "granite"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Group of Monuments at Mahabalipuram", "url": "https://whc.unesco.org/en/list/249" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Group of Monuments at Mahabalipuram",
+        "url": "https://whc.unesco.org/en/list/249"
+      }
+    ],
     "nearbyAttractions": ["pancha-rathas"],
     "featured": false
   },
@@ -617,7 +822,12 @@
     "longitude": 80.1925,
     "imageCount": 2,
     "tags": ["unesco", "monolithic", "pallava", "rock-cut"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Group of Monuments at Mahabalipuram", "url": "https://whc.unesco.org/en/list/249" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Group of Monuments at Mahabalipuram",
+        "url": "https://whc.unesco.org/en/list/249"
+      }
+    ],
     "nearbyAttractions": ["shore-temple"],
     "lesserKnown": true
   },
@@ -629,13 +839,21 @@
     "shortDescription": "The principal working temple at Hampi, in continuous worship since well before the Vijayanagara period.",
     "description": "Virupaksha Temple stands on the south bank of the Tungabhadra at the western end of the Hampi ruins and is dedicated to Shiva in the form of Virupaksha. Unlike most of the surrounding monuments it has remained in continuous worship, and functions as an active temple rather than an archaeological site. Its eastern gopuram rises about 50 metres and dominates the approach along the old bazaar street.",
     "historicalSignificance": "Part of the Group of Monuments at Hampi, inscribed by UNESCO in 1986. The shrine predates the Vijayanagara empire and was expanded substantially under its patronage.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Hampi is very hot from March onward." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Hampi is very hot from March onward."
+    },
     "location": "Hampi, Vijayanagara district, Karnataka",
     "latitude": 15.335,
     "longitude": 76.46,
     "imageCount": 2,
     "tags": ["unesco", "temple", "vijayanagara", "gopuram", "shiva"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Group of Monuments at Hampi",
+        "url": "https://whc.unesco.org/en/list/241"
+      }
+    ],
     "nearbyAttractions": ["vittala-temple"],
     "featured": false
   },
@@ -653,7 +871,12 @@
     "longitude": 76.4755,
     "imageCount": 3,
     "tags": ["unesco", "vijayanagara", "stone chariot", "musical pillars"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Group of Monuments at Hampi", "url": "https://whc.unesco.org/en/list/241" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Group of Monuments at Hampi",
+        "url": "https://whc.unesco.org/en/list/241"
+      }
+    ],
     "nearbyAttractions": ["virupaksha-temple"],
     "featured": true
   },
@@ -665,7 +888,10 @@
     "shortDescription": "The seat of the Wadiyar dynasty, rebuilt between 1897 and 1912 in Indo-Saracenic style.",
     "description": "The present Mysore Palace was built between 1897 and 1912 to a design by the British architect Henry Irwin, replacing an earlier wooden palace destroyed by fire. It is worked in grey granite with domes of pink marble, in the Indo-Saracenic manner that combines Hindu, Islamic and Gothic elements. The interior includes the Durbar Hall and the Kalyana Mantapa, roofed with a stained-glass dome.",
     "historicalSignificance": "The palace was the official residence of the Wadiyar rulers of Mysore, and remains the focus of the Mysuru Dasara festival.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "The palace facade is illuminated on Sunday evenings and during Dasara." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "The palace facade is illuminated on Sunday evenings and during Dasara."
+    },
     "location": "Sayyaji Rao Road, Mysuru, Karnataka",
     "latitude": 12.3052,
     "longitude": 76.6552,
@@ -682,7 +908,10 @@
     "category": "religious",
     "shortDescription": "A hilltop temple to the goddess Chamundeshwari, reached by road or by around a thousand steps.",
     "description": "The Chamundeshwari Temple stands on Chamundi Hill, roughly 13 kilometres from Mysuru and about 1,000 metres above sea level. It is dedicated to Chamundeshwari, the tutelary deity of the Wadiyar rulers, and the present structure has been extended by successive patrons. A monolithic stone Nandi, carved in the seventeenth century, stands on the stepped path partway up the hill.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "The stepped route is best attempted early in the day." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "The stepped route is best attempted early in the day."
+    },
     "location": "Chamundi Hill, Mysuru, Karnataka",
     "latitude": 12.2724,
     "longitude": 76.6704,
@@ -699,13 +928,18 @@
     "category": "nature",
     "shortDescription": "A botanical garden begun in the 1760s, containing a Victorian glass house and a Peninsular Gneiss outcrop.",
     "description": "Lalbagh was commissioned by Hyder Ali in the 1760s and extended under Tipu Sultan, later becoming a botanical garden under British administration. It covers roughly 240 acres and holds a large collection of tropical and subtropical species. Within the grounds stand a glass house modelled on London's Crystal Palace and an outcrop of Peninsular Gneiss, among the oldest rock formations in India.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Flower shows are normally held around Republic Day and Independence Day." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Flower shows are normally held around Republic Day and Independence Day."
+    },
     "location": "Mavalli, Bengaluru, Karnataka",
     "latitude": 12.9507,
     "longitude": 77.5848,
     "imageCount": 2,
     "tags": ["botanical garden", "glass house", "urban park", "geology"],
-    "sources": [{ "label": "Karnataka Tourism — Bengaluru", "url": "https://karnatakatourism.org/" }],
+    "sources": [
+      { "label": "Karnataka Tourism — Bengaluru", "url": "https://karnatakatourism.org/" }
+    ],
     "nearbyAttractions": [],
     "lesserKnown": true
   },
@@ -716,13 +950,18 @@
     "category": "heritage",
     "shortDescription": "The open space at the centre of Shimla, lined with colonial-era buildings and open to the mountains.",
     "description": "The Ridge is a broad open space running along the crest of Shimla's central hill, connecting to the pedestrian Mall Road. Colonial-era public buildings stand along it, including Christ Church, consecrated in 1857 and the second-oldest church in northern India. The space opens northward to views of the surrounding ranges and functions as the town's principal gathering point.",
-    "bestTimeToVisit": { "months": ["March", "April", "May", "June", "September", "October", "November"], "note": "Snow is likely between December and February." },
+    "bestTimeToVisit": {
+      "months": ["March", "April", "May", "June", "September", "October", "November"],
+      "note": "Snow is likely between December and February."
+    },
     "location": "The Ridge, Shimla, Himachal Pradesh",
     "latitude": 31.1048,
     "longitude": 77.1734,
     "imageCount": 2,
     "tags": ["colonial", "promenade", "christ church", "hill station"],
-    "sources": [{ "label": "Himachal Pradesh Tourism — Shimla", "url": "https://himachaltourism.gov.in/" }],
+    "sources": [
+      { "label": "Himachal Pradesh Tourism — Shimla", "url": "https://himachaltourism.gov.in/" }
+    ],
     "nearbyAttractions": ["jakhu-temple"],
     "featured": false
   },
@@ -733,13 +972,18 @@
     "category": "religious",
     "shortDescription": "A Hanuman temple on Shimla's highest point, marked by a statue standing about 33 metres tall.",
     "description": "Jakhu Temple sits on Jakhu Hill, the highest point in Shimla at roughly 2,455 metres, about two kilometres uphill from the Ridge. It is dedicated to Hanuman, and a statue of the deity around 33 metres high was installed in 2010, visible from much of the town. The walk up is steep, and troops of rhesus macaques are present along the path.",
-    "bestTimeToVisit": { "months": ["March", "April", "May", "June", "September", "October", "November"], "note": "Keep food and loose belongings secured because of the monkeys." },
+    "bestTimeToVisit": {
+      "months": ["March", "April", "May", "June", "September", "October", "November"],
+      "note": "Keep food and loose belongings secured because of the monkeys."
+    },
     "location": "Jakhu Hill, Shimla, Himachal Pradesh",
     "latitude": 31.098,
     "longitude": 77.183,
     "imageCount": 2,
     "tags": ["temple", "hanuman", "viewpoint", "hilltop"],
-    "sources": [{ "label": "Himachal Pradesh Tourism — Shimla", "url": "https://himachaltourism.gov.in/" }],
+    "sources": [
+      { "label": "Himachal Pradesh Tourism — Shimla", "url": "https://himachaltourism.gov.in/" }
+    ],
     "nearbyAttractions": ["the-ridge-shimla"],
     "lesserKnown": true
   },
@@ -750,13 +994,18 @@
     "category": "adventure",
     "shortDescription": "A side valley north of Manali used for skiing in winter and paragliding in summer.",
     "description": "Solang Valley lies about 14 kilometres north of Manali on the road towards the Rohtang Pass, between the Solang village and the Beas Kund glacier. Its open slopes are used for skiing and snowboarding during the winter months, and for paragliding, zorbing and similar activities once the snow clears. The valley is overlooked by glaciers and high peaks on the approach to the main Himalayan range.",
-    "bestTimeToVisit": { "months": ["December", "January", "February", "May", "June", "September", "October"], "note": "Snow sports in winter; paragliding and hiking in summer. Conditions vary sharply by season." },
+    "bestTimeToVisit": {
+      "months": ["December", "January", "February", "May", "June", "September", "October"],
+      "note": "Snow sports in winter; paragliding and hiking in summer. Conditions vary sharply by season."
+    },
     "location": "Solang, about 14 km from Manali, Himachal Pradesh",
     "latitude": 32.3167,
     "longitude": 77.158,
     "imageCount": 2,
     "tags": ["skiing", "paragliding", "snow", "valley", "himalaya"],
-    "sources": [{ "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }],
+    "sources": [
+      { "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }
+    ],
     "nearbyAttractions": ["rohtang-pass", "hadimba-devi-temple"],
     "featured": false
   },
@@ -767,13 +1016,17 @@
     "category": "religious",
     "shortDescription": "A 1553 timber temple with a four-tiered roof, standing in a cedar forest above Manali.",
     "description": "The Hadimba Devi Temple was built in 1553 under Maharaja Bahadur Singh and stands in a grove of deodar cedar above old Manali. It is dedicated to Hadimba, a figure from the Mahabharata, and is built in the local wooden pagoda idiom with a four-tiered roof rising over a stone base. The doorway and surrounding timber carry dense relief carving.",
-    "bestTimeToVisit": { "months": ["March", "April", "May", "June", "September", "October", "November"] },
+    "bestTimeToVisit": {
+      "months": ["March", "April", "May", "June", "September", "October", "November"]
+    },
     "location": "Hadimba Road, Manali, Himachal Pradesh",
     "latitude": 32.2496,
     "longitude": 77.1795,
     "imageCount": 2,
     "tags": ["temple", "wooden architecture", "pagoda", "deodar"],
-    "sources": [{ "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }],
+    "sources": [
+      { "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }
+    ],
     "nearbyAttractions": ["solang-valley"],
     "lesserKnown": true
   },
@@ -784,13 +1037,18 @@
     "category": "adventure",
     "shortDescription": "A high pass at about 3,978 metres linking the Kullu valley to Lahaul and Spiti.",
     "description": "The Rohtang Pass crosses the Pir Panjal range at approximately 3,978 metres, about 51 kilometres from Manali, and forms the traditional route between the Kullu valley and the Lahaul and Spiti districts. It is normally snowbound and closed for much of the year, opening around May and closing again in late autumn. Access is regulated by permit, and vehicle numbers are capped for environmental reasons.",
-    "bestTimeToVisit": { "months": ["June", "July", "August", "September"], "note": "The pass is closed by snow for much of the year. A permit is required and daily vehicle numbers are limited; check current conditions before travelling." },
+    "bestTimeToVisit": {
+      "months": ["June", "July", "August", "September"],
+      "note": "The pass is closed by snow for much of the year. A permit is required and daily vehicle numbers are limited; check current conditions before travelling."
+    },
     "location": "Pir Panjal range, about 51 km from Manali, Himachal Pradesh",
     "latitude": 32.3667,
     "longitude": 77.2467,
     "imageCount": 2,
     "tags": ["high pass", "himalaya", "snow", "permit required", "pir panjal"],
-    "sources": [{ "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }],
+    "sources": [
+      { "label": "Himachal Pradesh Tourism — Manali", "url": "https://himachaltourism.gov.in/" }
+    ],
     "nearbyAttractions": ["solang-valley"],
     "featured": false
   },
@@ -801,14 +1059,25 @@
     "category": "heritage",
     "shortDescription": "A white marble hall built between 1906 and 1921, now a museum set in extensive gardens.",
     "description": "The Victoria Memorial was built between 1906 and 1921 to a design by William Emerson, in white Makrana marble on a plan that draws on both classical European and Mughal precedent. It stands in some 64 acres of gardens beside the Maidan. The building now functions as a museum, holding paintings, manuscripts and objects relating principally to the colonial period in Bengal.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "The gardens and the galleries keep different hours; galleries are usually closed on Mondays." },
-    "timings": { "closedOn": ["Monday"], "note": "Gallery closure; the surrounding gardens generally keep separate hours." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "The gardens and the galleries keep different hours; galleries are usually closed on Mondays."
+    },
+    "timings": {
+      "closedOn": ["Monday"],
+      "note": "Gallery closure; the surrounding gardens generally keep separate hours."
+    },
     "location": "Maidan, Kolkata, West Bengal",
     "latitude": 22.5448,
     "longitude": 88.3426,
     "imageCount": 3,
     "tags": ["museum", "marble", "colonial", "gardens"],
-    "sources": [{ "label": "Victoria Memorial Hall, Ministry of Culture", "url": "https://www.victoriamemorial-cal.org/" }],
+    "sources": [
+      {
+        "label": "Victoria Memorial Hall, Ministry of Culture",
+        "url": "https://www.victoriamemorial-cal.org/"
+      }
+    ],
     "nearbyAttractions": ["howrah-bridge", "dakshineswar-kali-temple"],
     "featured": true
   },
@@ -819,7 +1088,10 @@
     "category": "heritage",
     "shortDescription": "A cantilever bridge over the Hooghly, opened in 1943 and built without nuts or bolts in the main span.",
     "description": "Howrah Bridge carries road and pedestrian traffic across the Hooghly between Kolkata and Howrah, and was opened to traffic in 1943. It is a suspension-type balanced cantilever with a main span of roughly 457 metres, assembled by riveting rather than bolting. It was renamed Rabindra Setu in 1965, though the original name remains in general use.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Photography of the bridge is restricted in places; the Mallick Ghat flower market below is busiest at dawn." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Photography of the bridge is restricted in places; the Mallick Ghat flower market below is busiest at dawn."
+    },
     "location": "Over the Hooghly river, Kolkata, West Bengal",
     "latitude": 22.5851,
     "longitude": 88.3468,
@@ -836,7 +1108,10 @@
     "category": "religious",
     "shortDescription": "A riverside Kali temple of 1855, closely associated with the mystic Ramakrishna.",
     "description": "The Dakshineswar Kali Temple was founded in 1855 by Rani Rashmoni on the east bank of the Hooghly, north of central Kolkata. The main shrine is dedicated to Kali in the form of Bhavatarini and is built in the nine-spired Bengali navaratna style, surrounded by a courtyard of twelve smaller Shiva shrines. The temple is closely associated with Ramakrishna, who served as a priest here for much of his life.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Kali Puja, usually in October or November, is the busiest period." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Kali Puja, usually in October or November, is the busiest period."
+    },
     "location": "Dakshineswar, Kolkata, West Bengal",
     "latitude": 22.6551,
     "longitude": 88.3576,
@@ -854,13 +1129,21 @@
     "shortDescription": "A two-foot gauge mountain railway opened in 1881, and a UNESCO World Heritage Site.",
     "description": "The Darjeeling Himalayan Railway runs on two-foot gauge track between New Jalpaiguri and Darjeeling, climbing roughly 2,000 metres over about 78 kilometres. It was completed in 1881 and negotiates the gradient using a series of loops and zigzag reverses, of which the Batasia Loop is the best known. Ghum, at around 2,258 metres, is among the highest railway stations in India.",
     "historicalSignificance": "Inscribed by UNESCO in 1999 as the first of the Mountain Railways of India, recognised as a still-functioning example of nineteenth-century hill railway engineering.",
-    "bestTimeToVisit": { "months": ["March", "April", "May", "October", "November"], "note": "Services are affected by landslides during the monsoon; steam and diesel services differ." },
+    "bestTimeToVisit": {
+      "months": ["March", "April", "May", "October", "November"],
+      "note": "Services are affected by landslides during the monsoon; steam and diesel services differ."
+    },
     "location": "Darjeeling, West Bengal",
     "latitude": 27.041,
     "longitude": 88.2663,
     "imageCount": 2,
     "tags": ["unesco", "railway", "narrow gauge", "batasia loop", "steam"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Mountain Railways of India", "url": "https://whc.unesco.org/en/list/944" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Mountain Railways of India",
+        "url": "https://whc.unesco.org/en/list/944"
+      }
+    ],
     "nearbyAttractions": ["tiger-hill"],
     "featured": false
   },
@@ -871,13 +1154,18 @@
     "category": "nature",
     "shortDescription": "A viewpoint at about 2,590 metres, known for sunrise views towards Kangchenjunga.",
     "description": "Tiger Hill lies about 11 kilometres from Darjeeling town at roughly 2,590 metres, and is the standard vantage point for sunrise over the eastern Himalayas. On clear mornings Kangchenjunga is visible to the north-west, and in exceptional conditions Everest can be seen far to the west. Visitors normally leave Darjeeling well before dawn to reach the summit in time.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "March", "April", "May"], "note": "Visibility is poor during the monsoon. Arrive around an hour before sunrise." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "March", "April", "May"],
+      "note": "Visibility is poor during the monsoon. Arrive around an hour before sunrise."
+    },
     "location": "Tiger Hill, about 11 km from Darjeeling, West Bengal",
     "latitude": 27.0,
     "longitude": 88.2667,
     "imageCount": 2,
     "tags": ["viewpoint", "sunrise", "kangchenjunga", "himalaya"],
-    "sources": [{ "label": "West Bengal Tourism — Darjeeling", "url": "https://wbtourism.gov.in/" }],
+    "sources": [
+      { "label": "West Bengal Tourism — Darjeeling", "url": "https://wbtourism.gov.in/" }
+    ],
     "nearbyAttractions": ["darjeeling-himalayan-railway"],
     "featured": false
   },
@@ -889,13 +1177,21 @@
     "shortDescription": "A baroque basilica of 1605 in Old Goa, holding the remains of St Francis Xavier.",
     "description": "The Basilica of Bom Jesus was completed in 1605 in Old Goa, the former Portuguese capital upriver from Panaji. Built in laterite with a facade of black granite, it is among the earliest baroque churches in India. It holds the remains of St Francis Xavier in a silver casket set within a marble tomb, which are brought down for public veneration at intervals of several years.",
     "historicalSignificance": "Part of the Churches and Convents of Goa, inscribed by UNESCO in 1986 for their role in transmitting European artistic forms across Asia.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February"], "note": "The exposition of the relics occurs only once every ten years." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February"],
+      "note": "The exposition of the relics occurs only once every ten years."
+    },
     "location": "Old Goa, about 10 km from Panaji, Goa",
     "latitude": 15.5009,
     "longitude": 73.9116,
     "imageCount": 2,
     "tags": ["unesco", "baroque", "church", "portuguese", "st francis xavier"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Churches and Convents of Goa", "url": "https://whc.unesco.org/en/list/234" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Churches and Convents of Goa",
+        "url": "https://whc.unesco.org/en/list/234"
+      }
+    ],
     "nearbyAttractions": ["se-cathedral"],
     "featured": true
   },
@@ -912,7 +1208,12 @@
     "longitude": 73.912,
     "imageCount": 2,
     "tags": ["unesco", "cathedral", "portuguese", "old goa"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Churches and Convents of Goa", "url": "https://whc.unesco.org/en/list/234" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Churches and Convents of Goa",
+        "url": "https://whc.unesco.org/en/list/234"
+      }
+    ],
     "nearbyAttractions": ["basilica-of-bom-jesus"],
     "lesserKnown": true
   },
@@ -923,7 +1224,10 @@
     "category": "nature",
     "shortDescription": "A wide beach on Goa's northern coast, part of a continuous stretch of sand running from Candolim to Baga.",
     "description": "Calangute is among the largest and most visited beaches in Goa, on the northern coastline in Bardez taluka. The sand is wide and gently shelving, and forms part of a near-continuous stretch running north from Candolim through to Baga. Water sports operate along the shore during the dry season, and the beach is backed by a dense concentration of shops and places to eat.",
-    "bestTimeToVisit": { "months": ["November", "December", "January", "February", "March"], "note": "Swimming is unsafe during the monsoon; follow the flag system and lifeguard instructions." },
+    "bestTimeToVisit": {
+      "months": ["November", "December", "January", "February", "March"],
+      "note": "Swimming is unsafe during the monsoon; follow the flag system and lifeguard instructions."
+    },
     "location": "Calangute, Bardez, North Goa",
     "latitude": 15.5439,
     "longitude": 73.7553,
@@ -942,14 +1246,22 @@
     "shortDescription": "The Mughal imperial residence at Shahjahanabad, built 1639-1648 and inscribed by UNESCO in 2007.",
     "description": "The Red Fort was built between 1639 and 1648 as the palace fort of Shahjahanabad, Shah Jahan's new capital at Delhi. Its red sandstone walls enclose a planned sequence of pavilions, gardens and water channels, including the Diwan-i-Aam and Diwan-i-Khas. Much of the original interior was lost after 1857, but the surviving buildings retain their marble inlay and pietra dura work.",
     "historicalSignificance": "Inscribed by UNESCO in 2007. The Prime Minister of India addresses the nation from its ramparts each Independence Day, making it a working site of state ceremony as well as a monument.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Usually closed on Mondays." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Usually closed on Mondays."
+    },
     "timings": { "closedOn": ["Monday"] },
     "location": "Netaji Subhash Marg, Chandni Chowk, Delhi",
     "latitude": 28.6562,
     "longitude": 77.241,
     "imageCount": 3,
     "tags": ["unesco", "mughal", "fort", "shahjahanabad", "independence day"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Red Fort Complex", "url": "https://whc.unesco.org/en/list/231" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Red Fort Complex",
+        "url": "https://whc.unesco.org/en/list/231"
+      }
+    ],
     "nearbyAttractions": ["qutub-minar", "humayuns-tomb", "india-gate"],
     "featured": true
   },
@@ -961,13 +1273,20 @@
     "shortDescription": "A brick minaret of 72.5 metres begun in 1199, at the centre of an archaeological complex.",
     "description": "The Qutub Minar is a tapering minaret of red sandstone and marble standing 72.5 metres, begun in 1199 under Qutb-ud-din Aibak and completed by his successors. Its five storeys are separated by projecting balconies and carry bands of Quranic inscription. The surrounding complex includes the Quwwat-ul-Islam mosque and the fourth-century Iron Pillar, notable for its resistance to corrosion.",
     "historicalSignificance": "Inscribed by UNESCO in 1993. The complex records the earliest phase of Islamic building in northern India, much of it constructed with material reused from earlier temples on the site.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"] },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"]
+    },
     "location": "Mehrauli, Delhi",
     "latitude": 28.5245,
     "longitude": 77.1855,
     "imageCount": 3,
     "tags": ["unesco", "minaret", "mehrauli", "iron pillar", "delhi sultanate"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Qutb Minar and its Monuments", "url": "https://whc.unesco.org/en/list/233" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Qutb Minar and its Monuments",
+        "url": "https://whc.unesco.org/en/list/233"
+      }
+    ],
     "nearbyAttractions": ["humayuns-tomb", "red-fort"],
     "featured": true
   },
@@ -979,13 +1298,21 @@
     "shortDescription": "The first substantial garden tomb of the Indian subcontinent, completed in 1572.",
     "description": "Humayun's Tomb was commissioned by the emperor's widow Bega Begum and built between 1565 and 1572, to a design by the Persian architect Mirak Mirza Ghiyas. It stands at the centre of a formal charbagh garden divided by water channels, and is built in red sandstone with marble inlay beneath a double dome. Several later Mughal burials were made within the complex.",
     "historicalSignificance": "Inscribed by UNESCO in 1993. As the first monumental garden tomb in the subcontinent it established the model that culminated, some eighty years later, in the Taj Mahal.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Late afternoon light suits the red sandstone." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Late afternoon light suits the red sandstone."
+    },
     "location": "Nizamuddin East, Delhi",
     "latitude": 28.5933,
     "longitude": 77.2507,
     "imageCount": 3,
     "tags": ["unesco", "mughal", "garden tomb", "charbagh"],
-    "sources": [{ "label": "UNESCO World Heritage Centre — Humayun's Tomb", "url": "https://whc.unesco.org/en/list/232" }],
+    "sources": [
+      {
+        "label": "UNESCO World Heritage Centre — Humayun's Tomb",
+        "url": "https://whc.unesco.org/en/list/232"
+      }
+    ],
     "nearbyAttractions": ["qutub-minar", "red-fort", "lotus-temple"],
     "featured": false
   },
@@ -996,7 +1323,10 @@
     "category": "heritage",
     "shortDescription": "A war memorial arch on Kartavya Path, built between 1921 and 1931.",
     "description": "India Gate is a memorial arch standing 42 metres high at the eastern end of Kartavya Path, designed by Edwin Lutyens and completed in 1931. It commemorates Indian soldiers who died in the First World War and the Third Anglo-Afghan War, and the names of more than 13,000 are inscribed on its surfaces. The surrounding lawns are among central Delhi's most used public spaces.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February"], "note": "Evenings, when the arch is lit. The area is closed to the public around Republic Day rehearsals." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February"],
+      "note": "Evenings, when the arch is lit. The area is closed to the public around Republic Day rehearsals."
+    },
     "location": "Kartavya Path, New Delhi",
     "latitude": 28.6129,
     "longitude": 77.2295,
@@ -1013,7 +1343,10 @@
     "category": "religious",
     "shortDescription": "A Bahai House of Worship completed in 1986, built as twenty-seven marble-clad petals.",
     "description": "The Lotus Temple is a Bahai House of Worship completed in 1986, designed by the Iranian-Canadian architect Fariborz Sahba. Its form consists of twenty-seven free-standing marble-clad segments arranged in three ranks to suggest an opening lotus, surrounded by nine pools. Like all Bahai houses of worship it is open to people of every religion, and no sermons or ritual are performed inside.",
-    "bestTimeToVisit": { "months": ["October", "November", "December", "January", "February", "March"], "note": "Usually closed on Mondays. Silence is observed inside the prayer hall." },
+    "bestTimeToVisit": {
+      "months": ["October", "November", "December", "January", "February", "March"],
+      "note": "Usually closed on Mondays. Silence is observed inside the prayer hall."
+    },
     "timings": { "closedOn": ["Monday"] },
     "location": "Kalkaji, New Delhi",
     "latitude": 28.5535,
@@ -1031,13 +1364,18 @@
     "category": "nature",
     "shortDescription": "A high-altitude endorheic lake at about 4,350 metres, extending from Ladakh into Tibet.",
     "description": "Pangong Tso lies at roughly 4,350 metres and stretches around 134 kilometres from east to west, with approximately two-thirds of its length in Chinese-administered Tibet. It is an endorheic saline lake, with no outflow, and freezes entirely in winter despite the salinity. The water shifts through a wide range of blues over the course of a day as the light changes.",
-    "bestTimeToVisit": { "months": ["May", "June", "July", "August", "September"], "note": "Reached over Chang La pass. An inner line permit is required, and the altitude demands prior acclimatisation in Leh." },
+    "bestTimeToVisit": {
+      "months": ["May", "June", "July", "August", "September"],
+      "note": "Reached over Chang La pass. An inner line permit is required, and the altitude demands prior acclimatisation in Leh."
+    },
     "location": "Pangong Tso, Leh district, Ladakh",
     "latitude": 33.75,
     "longitude": 78.9,
     "imageCount": 3,
     "tags": ["lake", "high altitude", "endorheic", "permit required", "chang la"],
-    "sources": [{ "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }],
+    "sources": [
+      { "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }
+    ],
     "nearbyAttractions": ["thiksey-monastery", "khardung-la"],
     "featured": true
   },
@@ -1048,13 +1386,18 @@
     "category": "religious",
     "shortDescription": "A twelve-storey Gelug monastery above the Indus valley, holding a large seated Maitreya figure.",
     "description": "Thiksey Monastery stands on a hill above the Indus valley about 19 kilometres from Leh, and belongs to the Gelug school of Tibetan Buddhism. Its whitewashed buildings rise in twelve storeys up the slope, an arrangement often compared to the Potala Palace in Lhasa. The Maitreya temple, added in 1970, houses a seated figure roughly 15 metres high occupying two storeys.",
-    "bestTimeToVisit": { "months": ["May", "June", "July", "August", "September"], "note": "Morning prayers are open to visitors; arrive early and observe quietly." },
+    "bestTimeToVisit": {
+      "months": ["May", "June", "July", "August", "September"],
+      "note": "Morning prayers are open to visitors; arrive early and observe quietly."
+    },
     "location": "Thiksey, about 19 km from Leh, Ladakh",
     "latitude": 34.0556,
     "longitude": 77.6667,
     "imageCount": 2,
     "tags": ["monastery", "gelug", "buddhist", "maitreya", "indus valley"],
-    "sources": [{ "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }],
+    "sources": [
+      { "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }
+    ],
     "nearbyAttractions": ["leh-palace", "pangong-tso"],
     "featured": false
   },
@@ -1065,7 +1408,10 @@
     "category": "heritage",
     "shortDescription": "A nine-storey seventeenth-century royal palace overlooking the town of Leh.",
     "description": "Leh Palace was built in the seventeenth century under Sengge Namgyal as the residence of the Ladakhi royal family, and rises nine storeys above the old town. It is constructed in the Tibetan manner from stone, mud brick and timber, with walls that batter inward as they rise. The royal family left for Stok in the nineteenth century, and the building is now conserved by the Archaeological Survey of India.",
-    "bestTimeToVisit": { "months": ["May", "June", "July", "August", "September"], "note": "The upper terraces give wide views over Leh and the Stok range." },
+    "bestTimeToVisit": {
+      "months": ["May", "June", "July", "August", "September"],
+      "note": "The upper terraces give wide views over Leh and the Stok range."
+    },
     "location": "Old Town, Leh, Ladakh",
     "latitude": 34.1658,
     "longitude": 77.585,
@@ -1082,13 +1428,18 @@
     "category": "adventure",
     "shortDescription": "A high pass at about 5,359 metres on the road from Leh into the Nubra valley.",
     "description": "Khardung La crosses the Ladakh range at approximately 5,359 metres and carries the road from Leh north into the Shyok and Nubra valleys. It is often described locally as among the highest motorable passes in the world, although the exact ranking and the elevation figures posted at the site are disputed. The pass is maintained by the Border Roads Organisation and can close at short notice in bad weather.",
-    "bestTimeToVisit": { "months": ["June", "July", "August", "September"], "note": "An inner line permit is required. Altitude sickness is a genuine risk; do not attempt the crossing without acclimatising in Leh first, and do not linger at the top." },
+    "bestTimeToVisit": {
+      "months": ["June", "July", "August", "September"],
+      "note": "An inner line permit is required. Altitude sickness is a genuine risk; do not attempt the crossing without acclimatising in Leh first, and do not linger at the top."
+    },
     "location": "Ladakh range, about 39 km from Leh, Ladakh",
     "latitude": 34.2786,
     "longitude": 77.6046,
     "imageCount": 2,
     "tags": ["high pass", "nubra", "permit required", "altitude", "road trip"],
-    "sources": [{ "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }],
+    "sources": [
+      { "label": "Ladakh Tourism, UT Administration of Ladakh", "url": "https://leh.nic.in/" }
+    ],
     "nearbyAttractions": ["pangong-tso", "leh-palace"],
     "featured": false
   }

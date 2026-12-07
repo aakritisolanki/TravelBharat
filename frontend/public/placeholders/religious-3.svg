@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-labelledby="t">
+  <title id="t">Placeholder graphic for a religious destination</title>
+  <rect width="1200" height="800" fill="#F6EFE1"/>
+  <g>
+    <circle cx="600" cy="400" r="320" fill="none" stroke="#9C6B1F" stroke-width="2" opacity="0.16"/>
+    <circle cx="600" cy="400" r="250" fill="none" stroke="#9C6B1F" stroke-width="2" opacity="0.24"/>
+    <circle cx="600" cy="400" r="180" fill="none" stroke="#9C6B1F" stroke-width="2" opacity="0.32"/>
+    <circle cx="600" cy="400" r="110" fill="none" stroke="#9C6B1F" stroke-width="2" opacity="0.4"/>
+    <circle cx="600" cy="400" r="50" fill="none" stroke="#9C6B1F" stroke-width="3" opacity="0.48"/>
+    <line x1="710.0" y1="400.0" x2="920.0" y2="400.0" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="701.6" y1="442.1" x2="895.6" y2="522.5" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="677.8" y1="477.8" x2="826.3" y2="626.3" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="642.1" y1="501.6" x2="722.5" y2="695.6" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="600.0" y1="510.0" x2="600.0" y2="720.0" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="557.9" y1="501.6" x2="477.5" y2="695.6" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="522.2" y1="477.8" x2="373.7" y2="626.3" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="498.4" y1="442.1" x2="304.4" y2="522.5" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="490.0" y1="400.0" x2="280.0" y2="400.0" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="498.4" y1="357.9" x2="304.4" y2="277.5" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="522.2" y1="322.2" x2="373.7" y2="173.7" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="557.9" y1="298.4" x2="477.5" y2="104.4" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="600.0" y1="290.0" x2="600.0" y2="80.0" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="642.1" y1="298.4" x2="722.5" y2="104.4" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="677.8" y1="322.2" x2="826.3" y2="173.7" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+    <line x1="701.6" y1="357.9" x2="895.6" y2="277.5" stroke="#9C6B1F" stroke-width="1.5" opacity="0.2"/>
+  </g>
+  <rect x="0" y="0" width="1200" height="800" fill="none" stroke="#9C6B1F" stroke-width="1" opacity="0.25"/>
+</svg>

@@ -91,7 +91,14 @@ userSchema
     return undefined;
   });
 
-userSchema.pre('save', async function hashPassword(next) {
+/**
+ * Hashes on `pre('validate')`, NOT `pre('save')`.
+ *
+ * Mongoose runs validation before the save hooks, so hashing on save would
+ * mean `passwordHash` is still empty when its `required` validator runs and a
+ * new user could never be created. Hashing here populates the field first.
+ */
+userSchema.pre('validate', async function hashPassword(next) {
   if (!this._plainPassword) return next();
 
   if (this._plainPassword.length < 8) {

@@ -6,10 +6,10 @@ A centralized tourism information platform providing state-wise and city-wise in
 tourist destinations across India — heritage sites, natural attractions, religious landmarks and
 adventure destinations, organised as `India → State/UT → City → Destination`.
 
-> **Project status: Phase 2 of 9 complete (Project Initialization).**
-> Both applications build and run, and are wired together end to end. The database models,
-> APIs, content pages and admin dashboard are built in Phases 3–6. This README is expanded
-> into full documentation in Phase 9.
+> **Project status: Phase 3 of 9 complete (Database).**
+> Both applications build and run and are wired together end to end, and the data layer is
+> modelled, indexed, seeded and verified. The REST APIs, content pages and admin dashboard
+> are built in Phases 4–6. This README is expanded into full documentation in Phase 9.
 
 ---
 
@@ -177,6 +177,31 @@ To run them separately, use `npm run dev:api` and `npm run dev:web`.
 | `npm test` | Backend test suite |
 | `npm run db:up` / `db:down` | Start / stop the MongoDB container |
 
+Backend-only (run from `backend/`):
+
+| Command | Description |
+|---|---|
+| `npm run seed` | Populate the database. Idempotent — safe to re-run |
+| `npm run seed:fresh` | Drop content collections and re-seed. Never deletes the admin user |
+| `npm run db:verify` | Data integrity report: referential integrity, counter accuracy, index presence, content-quality invariants. Exits non-zero on failure |
+
+### First-run seeding
+
+```bash
+npm --prefix backend run seed
+```
+
+This creates 11 states/UTs, 25 cities, 4 categories and 62 destinations, plus
+the initial admin account. The admin password comes from `SEED_ADMIN_PASSWORD`
+in `backend/.env`; if that is blank, a strong random password is generated and
+printed **once**. Re-seeding never modifies an existing admin account.
+
+**Seeded content is deliberately unverified.** Every destination is stored with
+`verified: false` and a `sources` array, and volatile values (entry fees,
+opening hours) are stored as `null` rather than guessed. Verification is a human
+action performed through the admin dashboard — see
+[ARCHITECTURE.md R-2](ARCHITECTURE.md).
+
 ---
 
 ## API Documentation
@@ -215,7 +240,7 @@ and errors are sanitised before reaching a client. The full checklist is in
 |---|---|---|
 | 1 | Analysis & architecture | Complete |
 | 2 | Project initialization | Complete |
-| 3 | Database models, indexes, seed data | Not started |
+| 3 | Database models, indexes, seed data | Complete |
 | 4 | Backend APIs, auth, search, admin CRUD | Not started |
 | 5 | Public frontend pages | Not started |
 | 6 | Admin dashboard | Not started |

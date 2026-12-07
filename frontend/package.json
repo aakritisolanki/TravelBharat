@@ -10,7 +10,8 @@
     "lint:fix": "eslint --fix",
     "format": "prettier --write \"src/**/*.{ts,tsx,css,json}\"",
     "format:check": "prettier --check \"src/**/*.{ts,tsx,css,json}\"",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "generate:placeholders": "node scripts/generate-placeholders.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

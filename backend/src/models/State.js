@@ -10,14 +10,7 @@ export const STATE_TYPES = Object.freeze({
 });
 
 /** Groupings used by the "Explore India" page. */
-export const REGIONS = Object.freeze([
-  'north',
-  'south',
-  'east',
-  'west',
-  'northeast',
-  'central',
-]);
+export const REGIONS = Object.freeze(['north', 'south', 'east', 'west', 'northeast', 'central']);
 
 /**
  * States and Union Territories share one collection.

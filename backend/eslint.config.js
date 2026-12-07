@@ -23,4 +23,9 @@ export default [
     files: ['tests/**/*.js', '**/*.test.js'],
     languageOptions: { globals: { ...globals.node } },
   },
+  {
+    // CLI scripts: stdout is their user interface, not stray debug output.
+    files: ['src/seeds/**/*.js'],
+    rules: { 'no-console': 'off' },
+  },
 ];

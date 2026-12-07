@@ -12,8 +12,4 @@ export { City } from './City.js';
 export { Category } from './Category.js';
 export { Destination, MONTHS, WEEKDAYS } from './Destination.js';
 export { default as imageSchema } from './schemas/image.schema.js';
-export {
-  default as geoPointSchema,
-  toGeoPoint,
-  fromGeoPoint,
-} from './schemas/geoPoint.schema.js';
+export { default as geoPointSchema, toGeoPoint, fromGeoPoint } from './schemas/geoPoint.schema.js';

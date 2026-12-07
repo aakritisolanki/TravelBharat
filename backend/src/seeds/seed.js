@@ -137,12 +137,13 @@ async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
       ...rest
     } = row;
 
-    const doc = (await Destination.findOne({ slug: row.slug, city: city._id })) ?? new Destination();
+    const doc =
+      (await Destination.findOne({ slug: row.slug, city: city._id })) ?? new Destination();
 
     Object.assign(doc, rest, {
       city: city._id,
-      // The pre-save hook derives `state` from the city, but setting it here
-      // keeps a brand-new document valid before that hook runs.
+      // The model's pre-validate hook re-derives `state` from the city and is
+      // the authority; this is set only so the intent is explicit here.
       state: city.state,
       category: category._id,
       coordinates: toGeoPoint(latitude, longitude),
@@ -189,7 +190,7 @@ async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
     }
 
     doc.nearbyAttractions = ids;
-    await doc.save(); // The pre-save hook strips any self-reference.
+    await doc.save(); // The pre-validate hook strips any self-reference.
     linkCount += ids.length;
   }
 
