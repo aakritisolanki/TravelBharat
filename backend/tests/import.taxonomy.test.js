@@ -152,12 +152,65 @@ describe('precedence when an item has several tourism classes', () => {
   });
 });
 
+describe('official designation overrides a useless class', () => {
+  // Found by the iconic sanity check: Sanchi Stupa is typed only as
+  // "compound" (Q5156823) yet carries UNESCO and ASI designations. Classifying
+  // on P31 alone dropped a World Heritage Site.
+  it('admits a UNESCO site whose class means nothing', () => {
+    const result = classify(['Q5156823'], ['World Heritage Site']);
+    expect(result.included).toBe(true);
+    expect(result.viaDesignation).toBe(true);
+  });
+
+  it('admits an ASI Monument of National Importance on the same basis', () => {
+    expect(classify(['Q5156823'], ['Monument of National Importance']).included).toBe(true);
+  });
+
+  it('flags a designation-admitted record for category review', () => {
+    // The category is a default, not a judgement, so a human must confirm it.
+    const result = classify(['Q5156823'], ['World Heritage Site']);
+    expect(result.needsCategoryReview).toBe(true);
+  });
+
+  it('still rejects a designated item that is hard-excluded', () => {
+    // A listed railway station is still a railway station.
+    expect(classify(['Q55488'], ['Monument of National Importance']).included).toBe(false);
+  });
+
+  it('promotes a designated settlement that has no strong tourism class', () => {
+    expect(classify(['Q3957'], ['World Heritage Site']).included).toBe(true);
+  });
+
+  it('does not admit an undesignated item with a useless class', () => {
+    expect(classify(['Q5156823']).included).toBe(false);
+  });
+});
+
+describe('classes recovered by the iconic sanity check', () => {
+  const recovered = [
+    ['triumphal arch — Gateway of India', 'Q143912', 'heritage'],
+    ['temple complex — Khajuraho', 'Q58621988', 'heritage'],
+    ['defunct prison — Cellular Jail', 'Q113150763', 'heritage'],
+    ['prison museum — Cellular Jail', 'Q10500763', 'museum'],
+    ['sun temple — Konark', 'Q1922704', 'religious'],
+    ['nature reserve — Gir', 'Q179049', 'wildlife'],
+    ['biosphere reserve — Valley of Flowers', 'Q158454', 'wildlife'],
+  ];
+
+  it.each(recovered)('includes %s', (_label, qid, expected) => {
+    const result = classify([qid]);
+    expect(result.included).toBe(true);
+    expect(result.category).toBe(expected);
+  });
+});
+
 describe('reporting', () => {
   it('separates an unrecognised class from a deliberately excluded one', () => {
     // "Unrecognised" is a signal the allowlist may need widening; "excluded"
     // is a decision already taken. Conflating them hides real gaps.
     expect(classify(['Q99999999']).reason).toBe('unrecognised class');
-    expect(classify(['Q55488']).reason).toBe('excluded class');
+    expect(classify(['Q55488']).reason).toMatch(/excluded type/);
+    expect(classify(['Q56436498']).reason).toBe('excluded class');
   });
 
   it('reports unrecognised qids so the allowlist can be reviewed', () => {

@@ -174,6 +174,7 @@ export const CLASS_TO_CATEGORY = {
   // ---------------------------------------------------------------- Religious
   Q842402: 'religious', // Hindu temple (1050)
   Q44539: 'religious', // temple (301)
+  Q1922704: 'religious', // sun temple — Konark
   Q16970: 'religious', // church building (244)
   Q32815: 'religious', // mosque (139)
   Q2613100: 'religious', // Jain temple (72)
@@ -199,6 +200,12 @@ export const CLASS_TO_CATEGORY = {
   Q23413: 'heritage', // castle
   Q4989906: 'heritage', // monument
   Q109607: 'heritage', // ruins
+  // Found by the iconic sanity check — each of these was silently missing a
+  // headline destination:
+  Q143912: 'heritage', // triumphal arch — Gateway of India
+  Q58621988: 'heritage', // temple complex — Khajuraho
+  Q113150763: 'heritage', // defunct prison — Cellular Jail
+  Q10500763: 'museum', // prison museum — Cellular Jail's second class
 
   // ------------------------------------------------------------------- Museum
   Q33506: 'museum', // museum (131)
@@ -211,6 +218,8 @@ export const CLASS_TO_CATEGORY = {
   Q473972: 'wildlife', // protected area (115)
   Q46169: 'wildlife', // national park (92)
   Q1377575: 'wildlife', // wildlife refuge (39)
+  Q179049: 'wildlife', // nature reserve — Gir
+  Q158454: 'wildlife', // biosphere reserve — Valley of Flowers
 
   // ------------------------------------------------------------------- Nature
   Q8502: 'nature', // mountain (105)
@@ -262,34 +271,59 @@ export const CATEGORY_PRECEDENCE = [
  * @param {string[]} classQids every P31 value on the item
  * @returns {{included: boolean, category?: string, reason: string, ambiguous?: string[]}}
  */
-export function classify(classQids) {
+export function classify(classQids, designations = []) {
   const qids = [...new Set(classQids ?? [])];
-  if (qids.length === 0) {
+  if (qids.length === 0 && designations.length === 0) {
     return { included: false, reason: 'no P31 class' };
   }
 
+  /**
+   * An official designation outranks the class.
+   *
+   * Wikidata classes are often useless for well-known sites: Sanchi Stupa is
+   * typed only as "compound", yet carries both a UNESCO World Heritage and an
+   * ASI Monument of National Importance designation. Classifying on P31 alone
+   * dropped it. A government or UNESCO listing IS the tourism-relevance
+   * signal — stronger than any class — so it admits the record even when the
+   * class means nothing.
+   *
+   * Hard exclusions still win: a designated building that is also a railway
+   * station is a railway station.
+   */
+  const officiallyDesignated = hasOfficialDesignation(designations);
+
   const matched = qids.map((q) => CLASS_TO_CATEGORY[q]).filter(Boolean);
 
-  if (matched.length === 0) {
-    // Distinguish "actively excluded" from "simply unknown": the second is a
-    // signal that the allowlist may need widening, and is worth reporting.
-    const excluded = qids.filter((q) => EXCLUDED_CLASSES.has(q) || SETTLEMENT_CLASSES.has(q));
-    return {
-      included: false,
-      reason: excluded.length > 0 ? 'excluded class' : 'unrecognised class',
-      unrecognised: excluded.length === 0 ? qids : undefined,
-    };
-  }
-
   /**
-   * Hard exclusions always win. A railway station named after a fort, or a
-   * school inside a palace compound, is not a destination.
+   * Hard exclusions always win, checked before anything else so that not even
+   * a designation can admit a railway station.
    */
   const hardExcluded = qids.filter((q) => EXCLUDED_CLASSES.has(q));
   if (hardExcluded.length > 0) {
     return {
       included: false,
       reason: `also classed as an excluded type (${hardExcluded.join(', ')})`,
+    };
+  }
+
+  if (matched.length === 0) {
+    if (officiallyDesignated) {
+      return {
+        included: true,
+        category: 'heritage',
+        reason: 'no usable class, admitted on official heritage designation',
+        viaDesignation: true,
+        needsCategoryReview: true,
+      };
+    }
+
+    // Distinguish "actively excluded" from "simply unknown": the second is a
+    // signal that the allowlist may need widening, and is worth reporting.
+    const excluded = qids.filter((q) => SETTLEMENT_CLASSES.has(q));
+    return {
+      included: false,
+      reason: excluded.length > 0 ? 'excluded class' : 'unrecognised class',
+      unrecognised: excluded.length === 0 ? qids : undefined,
     };
   }
 
@@ -305,7 +339,7 @@ export function classify(classQids) {
   const settlementClasses = qids.filter((q) => SETTLEMENT_CLASSES.has(q));
   if (settlementClasses.length > 0) {
     const strong = qids.filter((q) => STRONG_TOURISM_CLASSES.has(q));
-    if (strong.length === 0) {
+    if (strong.length === 0 && !officiallyDesignated) {
       return {
         included: false,
         reason: `settlement with no strong tourism class (${settlementClasses.join(', ')})`,

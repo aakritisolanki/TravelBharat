@@ -60,7 +60,7 @@ export function curateCandidate(raw, region) {
   if (!raw.imageUrl) return { accepted: false, reason: RejectionReason.NO_IMAGE };
   if (!raw.articleUrl) return { accepted: false, reason: RejectionReason.NO_ARTICLE };
 
-  const verdict = classify(raw.types);
+  const verdict = classify(raw.types, raw.designations);
   if (!verdict.included) {
     return {
       accepted: false,
@@ -109,14 +109,22 @@ export function curateCandidate(raw, region) {
       city: null,
       images: raw.imageUrl ? [{ commonsUrl: raw.imageUrl }] : [],
 
+      /**
+       * Discovered and curated — NOT verified. These stay distinct: curation
+       * says "this looks like a real destination", verification says "a human
+       * checked it against the sources". Nothing the pipeline produces is
+       * published or verified on its own.
+       */
       verified: false,
       published: false,
-      needsReview: Boolean(verdict.ambiguous),
-      reviewNotes: verdict.ambiguous
-        ? [
-            `matched several categories (${verdict.ambiguous.join(', ')}); chose ${verdict.category}`,
-          ]
-        : [],
+
+      needsReview: Boolean(verdict.ambiguous) || Boolean(verdict.needsCategoryReview),
+      reviewNotes: [
+        verdict.ambiguous &&
+          `matched several categories (${verdict.ambiguous.join(', ')}); chose ${verdict.category}`,
+        verdict.needsCategoryReview &&
+          'admitted on official designation with no usable class; category defaulted to heritage',
+      ].filter(Boolean),
     },
   };
 }
