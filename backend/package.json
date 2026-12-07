@@ -15,7 +15,9 @@
     "format": "prettier --write \"src/**/*.{js,json}\"",
     "format:check": "prettier --check \"src/**/*.{js,json}\"",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "seed": "node src/seeds/seed.js",
+    "seed:fresh": "node src/seeds/seed.js --fresh"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

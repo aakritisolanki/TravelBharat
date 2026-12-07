@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Heritage",
+    "slug": "heritage",
+    "description": "Forts, palaces, monuments and archaeological sites that record India's built history.",
+    "icon": "landmark",
+    "colorAccent": "#8C5A2B",
+    "sortOrder": 1
+  },
+  {
+    "name": "Nature",
+    "slug": "nature",
+    "description": "Landscapes, lakes, beaches, hills and protected areas.",
+    "icon": "trees",
+    "colorAccent": "#2F6B4F",
+    "sortOrder": 2
+  },
+  {
+    "name": "Religious",
+    "slug": "religious",
+    "description": "Temples, mosques, churches, monasteries and pilgrimage sites.",
+    "icon": "sparkles",
+    "colorAccent": "#9C6B1F",
+    "sortOrder": 3
+  },
+  {
+    "name": "Adventure",
+    "slug": "adventure",
+    "description": "High passes, deserts, valleys and terrain suited to active travel.",
+    "icon": "mountain",
+    "colorAccent": "#2C4F73",
+    "sortOrder": 4
+  }
+]

@@ -1,0 +1,252 @@
+[
+  {
+    "name": "Jaipur",
+    "slug": "jaipur",
+    "state": "rajasthan",
+    "shortDescription": "Rajasthan's capital, a planned eighteenth-century city whose walled centre is a UNESCO World Heritage Site.",
+    "description": "Jaipur was founded in 1727 by Sawai Jai Singh II and laid out on a grid derived from principles of Indian architectural theory — an unusual departure from the organic growth of most contemporary Indian cities. The walled city was inscribed as a UNESCO World Heritage Site in 2019. It serves as the usual entry point to Rajasthan.",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "featured": true
+  },
+  {
+    "name": "Udaipur",
+    "slug": "udaipur",
+    "state": "rajasthan",
+    "shortDescription": "A city built around a series of artificial lakes, formerly the capital of Mewar.",
+    "description": "Udaipur was founded in 1559 by Maharana Udai Singh II as the new capital of Mewar after Chittorgarh fell. The city is arranged around a chain of connected artificial lakes, of which Lake Pichola is the best known, with the Aravalli hills rising behind them.",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "featured": true
+  },
+  {
+    "name": "Jodhpur",
+    "slug": "jodhpur",
+    "state": "rajasthan",
+    "shortDescription": "The former Marwar capital, set below Mehrangarh Fort on the edge of the Thar Desert.",
+    "description": "Jodhpur was founded in 1459 by Rao Jodha and served as the capital of the kingdom of Marwar. The old city sits beneath the escarpment carrying Mehrangarh Fort, and many of its houses are painted in the blue wash that gives the city its common epithet.",
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "featured": false
+  },
+  {
+    "name": "Jaisalmer",
+    "slug": "jaisalmer",
+    "state": "rajasthan",
+    "shortDescription": "A yellow sandstone desert town built around a still-inhabited fort.",
+    "description": "Jaisalmer lies deep in the Thar Desert near India's western border. Founded in the twelfth century, it grew as a staging point on caravan routes. Its buildings are constructed from local yellow sandstone, and its fort remains inhabited rather than preserved solely as a monument.",
+    "latitude": 26.9157,
+    "longitude": 70.9083,
+    "featured": false
+  },
+  {
+    "name": "Agra",
+    "slug": "agra",
+    "state": "uttar-pradesh",
+    "shortDescription": "A Mughal capital on the Yamuna, holding three UNESCO World Heritage Sites.",
+    "description": "Agra served as the principal Mughal capital for much of the sixteenth and seventeenth centuries. Three UNESCO World Heritage Sites lie in or near the city: the Taj Mahal, Agra Fort and the abandoned capital of Fatehpur Sikri.",
+    "latitude": 27.1767,
+    "longitude": 78.0081,
+    "featured": true
+  },
+  {
+    "name": "Varanasi",
+    "slug": "varanasi",
+    "state": "uttar-pradesh",
+    "shortDescription": "A principal Hindu pilgrimage city on the west bank of the Ganges.",
+    "description": "Varanasi stands on the west bank of the Ganges, where the river curves north. It is among the most significant pilgrimage destinations in Hinduism, and its riverfront consists of a continuous sequence of ghats — stepped embankments running down to the water. Sarnath, a major Buddhist site, lies a short distance north-east.",
+    "latitude": 25.3176,
+    "longitude": 82.9739,
+    "featured": true
+  },
+  {
+    "name": "Kochi",
+    "slug": "kochi",
+    "state": "kerala",
+    "shortDescription": "A natural harbour city recording Portuguese, Dutch and British presence.",
+    "description": "Kochi grew around one of the finest natural harbours on India's west coast. Its older quarters — Fort Kochi and Mattancherry — preserve buildings from successive Portuguese, Dutch and British periods, alongside a synagogue and the cantilevered Chinese fishing nets along the shore.",
+    "latitude": 9.9312,
+    "longitude": 76.2673,
+    "featured": true
+  },
+  {
+    "name": "Munnar",
+    "slug": "munnar",
+    "state": "kerala",
+    "shortDescription": "A highland tea-growing town in the Western Ghats.",
+    "description": "Munnar sits at around 1,600 metres in the Western Ghats, at the confluence of three mountain streams. Commercial tea planting began here in the late nineteenth century, and the surrounding slopes remain under tea cultivation. Eravikulam National Park, immediately north, protects habitat for the endangered Nilgiri tahr.",
+    "latitude": 10.0889,
+    "longitude": 77.0595,
+    "featured": false
+  },
+  {
+    "name": "Alappuzha",
+    "slug": "alappuzha",
+    "state": "kerala",
+    "shortDescription": "The main access point to Kerala's backwater network.",
+    "description": "Alappuzha, also written Alleppey, lies on the coast between the Arabian Sea and the Vembanad lake system. Its grid of canals and its position on the backwaters make it the usual starting point for houseboat journeys through the waterways.",
+    "latitude": 9.4981,
+    "longitude": 76.3388,
+    "featured": false
+  },
+  {
+    "name": "Mumbai",
+    "slug": "mumbai",
+    "state": "maharashtra",
+    "shortDescription": "India's financial capital, built across a group of reclaimed islands.",
+    "description": "Mumbai occupies a peninsula formed by the reclamation and joining of several islands. It is India's financial centre and its most populous city. Its colonial-era core includes Chhatrapati Shivaji Maharaj Terminus, a UNESCO World Heritage Site, and the harbour gives access to the rock-cut Elephanta Caves.",
+    "latitude": 19.076,
+    "longitude": 72.8777,
+    "featured": true
+  },
+  {
+    "name": "Aurangabad",
+    "slug": "aurangabad",
+    "state": "maharashtra",
+    "shortDescription": "The base for visiting the Ajanta and Ellora cave complexes. Officially renamed Chhatrapati Sambhajinagar in 2023.",
+    "description": "The city serves as the access point for two UNESCO World Heritage Sites: the Buddhist painted caves at Ajanta and the multi-faith rock-cut complex at Ellora. It was officially renamed Chhatrapati Sambhajinagar in 2023; both names remain in common use.",
+    "latitude": 19.8762,
+    "longitude": 75.3433,
+    "featured": false
+  },
+  {
+    "name": "Chennai",
+    "slug": "chennai",
+    "state": "tamil-nadu",
+    "shortDescription": "Tamil Nadu's coastal capital, with one of the longest urban beaches in the world.",
+    "description": "Chennai lies on the Coromandel Coast and is the capital of Tamil Nadu. It grew from the British settlement at Fort St George alongside older Tamil quarters such as Mylapore, whose Kapaleeshwarar Temple remains an active centre of worship.",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "featured": false
+  },
+  {
+    "name": "Madurai",
+    "slug": "madurai",
+    "state": "tamil-nadu",
+    "shortDescription": "An ancient temple city arranged in concentric streets around the Meenakshi Amman Temple.",
+    "description": "Madurai is among the oldest continuously inhabited cities in India, on the banks of the Vaigai. Its street plan radiates in concentric rectangles from the Meenakshi Amman Temple at the centre, a layout that has shaped the city for centuries.",
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "featured": false
+  },
+  {
+    "name": "Mahabalipuram",
+    "slug": "mahabalipuram",
+    "state": "tamil-nadu",
+    "shortDescription": "A coastal town whose seventh- and eighth-century monuments form a UNESCO World Heritage Site.",
+    "description": "Mahabalipuram, also called Mamallapuram, was a port of the Pallava dynasty. Its group of monuments — rock-cut temples, monolithic shrines and open-air reliefs carved in the seventh and eighth centuries — was inscribed as a UNESCO World Heritage Site in 1984.",
+    "latitude": 12.6269,
+    "longitude": 80.1927,
+    "featured": false
+  },
+  {
+    "name": "Hampi",
+    "slug": "hampi",
+    "state": "karnataka",
+    "shortDescription": "The ruins of Vijayanagara, spread across a boulder landscape on the Tungabhadra.",
+    "description": "Hampi occupies the site of Vijayanagara, capital of the empire of the same name, which flourished from the fourteenth to the sixteenth century. The ruins extend over a wide area of granite boulders and terraced valleys beside the Tungabhadra river, and were inscribed as a UNESCO World Heritage Site in 1986.",
+    "latitude": 15.335,
+    "longitude": 76.462,
+    "featured": true
+  },
+  {
+    "name": "Mysuru",
+    "slug": "mysuru",
+    "state": "karnataka",
+    "shortDescription": "The former seat of the Wadiyar dynasty, known for its palace and the Dasara festival.",
+    "description": "Mysuru was the capital of the Kingdom of Mysore under the Wadiyar dynasty. The present Mysore Palace was completed in the early twentieth century after fire destroyed its predecessor. Chamundi Hill rises to the south-east of the city.",
+    "latitude": 12.2958,
+    "longitude": 76.6394,
+    "featured": false
+  },
+  {
+    "name": "Bengaluru",
+    "slug": "bengaluru",
+    "state": "karnataka",
+    "shortDescription": "Karnataka's capital, sitting on the Deccan plateau at around 900 metres.",
+    "description": "Bengaluru is the capital of Karnataka and India's principal technology centre. Its elevation of roughly 900 metres gives it a milder climate than most of peninsular India. The city retains substantial planned green space, including the Lalbagh Botanical Garden.",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "featured": false
+  },
+  {
+    "name": "Shimla",
+    "slug": "shimla",
+    "state": "himachal-pradesh",
+    "shortDescription": "The summer capital of British India, spread along a Himalayan ridge.",
+    "description": "Shimla lies along a ridge in the lower Himalayas at around 2,200 metres. It served as the summer capital of British India from the 1860s until independence, and is reached by the Kalka–Shimla Railway, part of the Mountain Railways of India UNESCO World Heritage Site.",
+    "latitude": 31.1048,
+    "longitude": 77.1734,
+    "featured": false
+  },
+  {
+    "name": "Manali",
+    "slug": "manali",
+    "state": "himachal-pradesh",
+    "shortDescription": "A high valley town at the head of the Kullu Valley, and the gateway to Lahaul and Ladakh.",
+    "description": "Manali sits at the northern end of the Kullu Valley on the Beas river, at around 2,000 metres. It is the last major town before the Rohtang Pass, and functions as a base for travel into Lahaul, Spiti and onward to Ladakh.",
+    "latitude": 32.2432,
+    "longitude": 77.1892,
+    "featured": false
+  },
+  {
+    "name": "Kolkata",
+    "slug": "kolkata",
+    "state": "west-bengal",
+    "shortDescription": "The capital of British India until 1911, on the east bank of the Hooghly.",
+    "description": "Kolkata stands on the east bank of the Hooghly, a distributary of the Ganges. It served as the capital of British India until the seat of government moved to Delhi in 1911, and retains a large body of colonial-era public architecture alongside major Bengali cultural institutions.",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "featured": false
+  },
+  {
+    "name": "Darjeeling",
+    "slug": "darjeeling",
+    "state": "west-bengal",
+    "shortDescription": "A Himalayan tea town below Kangchenjunga, served by a UNESCO-listed mountain railway.",
+    "description": "Darjeeling lies at around 2,000 metres in the eastern Himalayas, with views north to Kangchenjunga in clear weather. Tea cultivation was established here in the mid-nineteenth century. The Darjeeling Himalayan Railway, which serves the town, was inscribed by UNESCO in 1999.",
+    "latitude": 27.041,
+    "longitude": 88.2663,
+    "featured": false
+  },
+  {
+    "name": "Panaji",
+    "slug": "panaji",
+    "state": "goa",
+    "shortDescription": "Goa's capital on the Mandovi estuary, near the churches of Old Goa.",
+    "description": "Panaji is the capital of Goa, on the left bank of the Mandovi estuary. Its Fontainhas quarter preserves Portuguese-era domestic architecture. Old Goa, the former colonial capital and site of the UNESCO-listed churches and convents, lies a short distance upriver.",
+    "latitude": 15.4909,
+    "longitude": 73.8278,
+    "featured": false
+  },
+  {
+    "name": "Calangute",
+    "slug": "calangute",
+    "state": "goa",
+    "shortDescription": "One of the largest and busiest beaches on Goa's northern coast.",
+    "description": "Calangute lies on Goa's northern coastline in Bardez taluka. Its wide beach is among the most visited in the state and forms part of a near-continuous stretch of sand running north from Candolim to Baga.",
+    "latitude": 15.5439,
+    "longitude": 73.7553,
+    "featured": false
+  },
+  {
+    "name": "New Delhi",
+    "slug": "new-delhi",
+    "state": "delhi",
+    "shortDescription": "India's seat of national government, within the National Capital Territory.",
+    "description": "New Delhi is the seat of the Government of India, laid out in the early twentieth century to designs by Edwin Lutyens and Herbert Baker. It sits within the wider National Capital Territory alongside the older settlements of Shahjahanabad and Mehrauli, each with substantial surviving monuments.",
+    "latitude": 28.6139,
+    "longitude": 77.209,
+    "featured": true
+  },
+  {
+    "name": "Leh",
+    "slug": "leh",
+    "state": "ladakh",
+    "shortDescription": "Ladakh's principal town, at around 3,500 metres in the Indus valley.",
+    "description": "Leh is the largest town in Ladakh and its administrative centre, at roughly 3,500 metres in the Indus valley. It was the capital of the former kingdom of Ladakh, and remains the base from which the region's monasteries, high passes and lakes are reached. Visitors typically need several days to acclimatise to the altitude.",
+    "latitude": 34.1526,
+    "longitude": 77.5771,
+    "featured": false
+  }
+]
