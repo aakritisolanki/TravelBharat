@@ -1,28 +1,4565 @@
 {
-  "generatedAt": "2026-08-09T12:08:35.851Z",
+  "generatedAt": "2026-08-13T20:07:58.620Z",
   "dryRun": true,
-  "regionsCovered": 2,
+  "regionsCovered": 36,
   "summary": {
-    "raw": 382,
-    "kept": 163,
+    "raw": 13350,
+    "kept": 2199,
     "byCategory": {
-      "heritage": 33,
-      "nature": 14,
-      "religious": 65,
-      "adventure": 0,
-      "wildlife": 26,
-      "beach": 20,
-      "hill-station": 1,
-      "museum": 4
+      "heritage": 675,
+      "nature": 390,
+      "religious": 588,
+      "adventure": 24,
+      "wildlife": 227,
+      "beach": 86,
+      "hill-station": 32,
+      "museum": 177
     },
-    "tier1": 53,
-    "newRecords": 162,
-    "enrich": 0,
-    "review": 1,
-    "collapsedDuplicates": 0,
+    "tier1": 818,
+    "newRecords": 2096,
+    "enrich": 38,
+    "review": 36,
+    "collapsedDuplicates": 29,
     "incompleteRegions": []
   },
   "perRegion": [
+    {
+      "region": {
+        "qid": "Q66743",
+        "name": "Puducherry",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 50,
+        "accepted": 10,
+        "rejected": 40,
+        "byReason": {
+          "below the tourism-significance threshold for its category": 12,
+          "excluded class (settlement, infrastructure, institution)": 22,
+          "class not in the tourism allowlist": 5,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 4,
+          "beach": 1,
+          "heritage": 3,
+          "museum": 1,
+          "nature": 1
+        },
+        "tier1": 2,
+        "needsReview": 4,
+        "significance": {
+          "religious": {
+            "retain": 2,
+            "review": 2,
+            "exclude": 10,
+            "excludedExamples": [
+              {
+                "name": "Vadukeeswarar temple",
+                "score": 8
+              },
+              {
+                "name": "Our Lady of Angels Church",
+                "score": 6
+              },
+              {
+                "name": "St. Andrew's Church, Puducherry",
+                "score": 2
+              },
+              {
+                "name": "Vedapureeswarar Temple, Puducherry",
+                "score": 6
+              },
+              {
+                "name": "Our Lady of Angels Church, Karaikal",
+                "score": 2
+              }
+            ]
+          },
+          "nature": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Bahour Lake",
+                "score": 6
+              }
+            ]
+          },
+          "beach": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Pondicherry lighthouse",
+                "score": 4
+              }
+            ]
+          },
+          "museum": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 2
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q3351682",
+          "count": 1
+        },
+        {
+          "qid": "Q2511322",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q200667",
+        "name": "Ladakh",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 137,
+        "accepted": 42,
+        "rejected": 95,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 65,
+          "below the tourism-significance threshold for its category": 20,
+          "class not in the tourism allowlist": 8,
+          "the region entity itself": 1,
+          "coordinates outside India": 1
+        },
+        "byCategory": {
+          "nature": 17,
+          "adventure": 7,
+          "wildlife": 1,
+          "religious": 13,
+          "heritage": 4
+        },
+        "tier1": 14,
+        "needsReview": 9,
+        "significance": {
+          "nature": {
+            "retain": 15,
+            "review": 2,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Parkachik Glacier",
+                "score": 6
+              },
+              {
+                "name": "Kiāgar Tso",
+                "score": 6
+              }
+            ]
+          },
+          "adventure": {
+            "retain": 6,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 9,
+            "review": 4,
+            "exclude": 17,
+            "excludedExamples": [
+              {
+                "name": "Mangyu temple complex",
+                "score": 4
+              },
+              {
+                "name": "Stok Monastery",
+                "score": 6
+              },
+              {
+                "name": "Rizong Monastery",
+                "score": 10
+              },
+              {
+                "name": "Stongdey Monastery",
+                "score": 12
+              },
+              {
+                "name": "Korzok Monastery",
+                "score": 10
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 2,
+            "review": 2,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Munshi Aziz Bhat Museum of Central Asian and Kargil Trade Artifacts",
+                "score": 0
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q15239622",
+          "count": 2
+        },
+        {
+          "qid": "Q180987",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q75520",
+          "count": 1
+        },
+        {
+          "qid": "Q3113008",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q677037",
+        "name": "Telangana",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 653,
+        "accepted": 51,
+        "rejected": 602,
+        "byReason": {
+          "class not in the tourism allowlist": 79,
+          "below the tourism-significance threshold for its category": 55,
+          "excluded class (settlement, infrastructure, institution)": 468
+        },
+        "byCategory": {
+          "nature": 12,
+          "heritage": 14,
+          "museum": 6,
+          "religious": 14,
+          "wildlife": 5
+        },
+        "tier1": 6,
+        "needsReview": 12,
+        "significance": {
+          "religious": {
+            "retain": 8,
+            "review": 6,
+            "exclude": 42,
+            "excludedExamples": [
+              {
+                "name": "Alampur Jogulamba Temple",
+                "score": 6
+              },
+              {
+                "name": "Hyderabad Kalibari",
+                "score": 10
+              },
+              {
+                "name": "Erakeswara Temple, Pillalamarri",
+                "score": 6
+              },
+              {
+                "name": "Nameswara Temple, Pillalamarri",
+                "score": 4
+              },
+              {
+                "name": "Afzal Gunj Masjid",
+                "score": 12
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 12,
+            "review": 2,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Phanigiri",
+                "score": 2
+              },
+              {
+                "name": "Bansilalpet Stepwell",
+                "score": 4
+              },
+              {
+                "name": "Dr. B.R. Ambedkar statue",
+                "score": 4
+              },
+              {
+                "name": "Sultan Nagar Fort",
+                "score": 2
+              },
+              {
+                "name": "Ramagiri Fort",
+                "score": 4
+              }
+            ]
+          },
+          "nature": {
+            "retain": 8,
+            "review": 4,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Biodiversity park, Hyderabad",
+                "score": 6
+              },
+              {
+                "name": "Khajaguda Lake",
+                "score": 6
+              },
+              {
+                "name": "Kotla Vijayabhaskara Reddy Botanical Gardens",
+                "score": 6
+              },
+              {
+                "name": "Sanjeevaiah Park",
+                "score": 6
+              }
+            ]
+          },
+          "museum": {
+            "retain": 6,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987738",
+          "count": 11
+        },
+        {
+          "qid": "Q5739200",
+          "count": 11
+        },
+        {
+          "qid": "Q41176",
+          "count": 9
+        },
+        {
+          "qid": "Q811979",
+          "count": 7
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q330284",
+          "count": 2
+        },
+        {
+          "qid": "Q655686",
+          "count": 2
+        },
+        {
+          "qid": "Q494829",
+          "count": 2
+        },
+        {
+          "qid": "Q2416723",
+          "count": 2
+        },
+        {
+          "qid": "Q1143635",
+          "count": 2
+        },
+        {
+          "qid": "Q4858146",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        },
+        {
+          "qid": "Q131572376",
+          "count": 2
+        },
+        {
+          "qid": "Q537127",
+          "count": 2
+        },
+        {
+          "qid": "Q1378975",
+          "count": 2
+        },
+        {
+          "qid": "Q112791080",
+          "count": 1
+        },
+        {
+          "qid": "Q350495",
+          "count": 1
+        },
+        {
+          "qid": "Q1081138",
+          "count": 1
+        },
+        {
+          "qid": "Q9232",
+          "count": 1
+        },
+        {
+          "qid": "Q2880255",
+          "count": 1
+        },
+        {
+          "qid": "Q85833489",
+          "count": 1
+        },
+        {
+          "qid": "Q926439",
+          "count": 1
+        },
+        {
+          "qid": "Q2319498",
+          "count": 1
+        },
+        {
+          "qid": "Q3351682",
+          "count": 1
+        },
+        {
+          "qid": "Q24398318",
+          "count": 1
+        },
+        {
+          "qid": "Q1195942",
+          "count": 1
+        },
+        {
+          "qid": "Q958822",
+          "count": 1
+        },
+        {
+          "qid": "Q35112127",
+          "count": 1
+        },
+        {
+          "qid": "Q683992",
+          "count": 1
+        },
+        {
+          "qid": "Q56061",
+          "count": 1
+        },
+        {
+          "qid": "Q375336",
+          "count": 1
+        },
+        {
+          "qid": "Q4698330",
+          "count": 1
+        },
+        {
+          "qid": "Q4287745",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q338313",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q1322402",
+          "count": 1
+        },
+        {
+          "qid": "Q1497375",
+          "count": 1
+        },
+        {
+          "qid": "Q107685861",
+          "count": 1
+        },
+        {
+          "qid": "Q1656682",
+          "count": 1
+        },
+        {
+          "qid": "Q2223653",
+          "count": 1
+        },
+        {
+          "qid": "Q481289",
+          "count": 1
+        },
+        {
+          "qid": "Q11822917",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q2190251",
+          "count": 1
+        },
+        {
+          "qid": "Q2887554",
+          "count": 1
+        },
+        {
+          "qid": "Q1454583",
+          "count": 1
+        },
+        {
+          "qid": "Q1454597",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q219760",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q19844914",
+          "count": 1
+        },
+        {
+          "qid": "Q42034610",
+          "count": 1
+        },
+        {
+          "qid": "Q41253",
+          "count": 1
+        },
+        {
+          "qid": "Q8719053",
+          "count": 1
+        },
+        {
+          "qid": "Q1103285",
+          "count": 1
+        },
+        {
+          "qid": "Q1236680",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q186347",
+          "count": 1
+        },
+        {
+          "qid": "Q160645",
+          "count": 1
+        },
+        {
+          "qid": "Q2519340",
+          "count": 1
+        },
+        {
+          "qid": "Q11271835",
+          "count": 1
+        },
+        {
+          "qid": "Q131384521",
+          "count": 1
+        },
+        {
+          "qid": "Q174844",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q9357528",
+        "name": "National Capital Territory of Delhi",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 339,
+        "accepted": 91,
+        "rejected": 248,
+        "byReason": {
+          "class not in the tourism allowlist": 74,
+          "excluded class (settlement, infrastructure, institution)": 150,
+          "below the tourism-significance threshold for its category": 24
+        },
+        "byCategory": {
+          "heritage": 47,
+          "religious": 20,
+          "museum": 19,
+          "nature": 5
+        },
+        "tier1": 48,
+        "needsReview": 26,
+        "significance": {
+          "heritage": {
+            "retain": 31,
+            "review": 16,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Statue of Subhas Chandra Bose",
+                "score": 4
+              },
+              {
+                "name": "Jaipur Column",
+                "score": 4
+              },
+              {
+                "name": "Tomb of Imam Zamin",
+                "score": 4
+              },
+              {
+                "name": "Ludlow Castle, Delhi",
+                "score": 4
+              }
+            ]
+          },
+          "religious": {
+            "retain": 14,
+            "review": 6,
+            "exclude": 14,
+            "excludedExamples": [
+              {
+                "name": "Sunehri Bagh Mosque",
+                "score": 12
+              },
+              {
+                "name": "Begumpur Mosque",
+                "score": 4
+              },
+              {
+                "name": "Dargah Mai Sahiba",
+                "score": 6
+              },
+              {
+                "name": "Chittaranjan Park Kali Mandir",
+                "score": 10
+              },
+              {
+                "name": "Qila-i-Kuhna Mosque",
+                "score": 12
+              }
+            ]
+          },
+          "museum": {
+            "retain": 16,
+            "review": 3,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Rashtrapati Bhavan Museum",
+                "score": 4
+              }
+            ]
+          },
+          "nature": {
+            "retain": 4,
+            "review": 1,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Amrit Udyan",
+                "score": 6
+              },
+              {
+                "name": "Sunder Nursery",
+                "score": 6
+              },
+              {
+                "name": "Deer Park",
+                "score": 6
+              },
+              {
+                "name": "Garden of Five Senses",
+                "score": 6
+              },
+              {
+                "name": "Kalindi Kunj",
+                "score": 6
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 13
+        },
+        {
+          "qid": "Q3351682",
+          "count": 3
+        },
+        {
+          "qid": "Q6988184",
+          "count": 3
+        },
+        {
+          "qid": "Q811979",
+          "count": 3
+        },
+        {
+          "qid": "Q7138926",
+          "count": 2
+        },
+        {
+          "qid": "Q79007",
+          "count": 2
+        },
+        {
+          "qid": "Q1143635",
+          "count": 2
+        },
+        {
+          "qid": "Q1378975",
+          "count": 2
+        },
+        {
+          "qid": "Q1076486",
+          "count": 2
+        },
+        {
+          "qid": "Q219760",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q179057",
+          "count": 1
+        },
+        {
+          "qid": "Q2223653",
+          "count": 1
+        },
+        {
+          "qid": "Q25917154",
+          "count": 1
+        },
+        {
+          "qid": "Q1329623",
+          "count": 1
+        },
+        {
+          "qid": "Q79913",
+          "count": 1
+        },
+        {
+          "qid": "Q330284",
+          "count": 1
+        },
+        {
+          "qid": "Q53060",
+          "count": 1
+        },
+        {
+          "qid": "Q276173",
+          "count": 1
+        },
+        {
+          "qid": "Q1426112",
+          "count": 1
+        },
+        {
+          "qid": "Q1497364",
+          "count": 1
+        },
+        {
+          "qid": "Q2785355",
+          "count": 1
+        },
+        {
+          "qid": "Q190752",
+          "count": 1
+        },
+        {
+          "qid": "Q738570",
+          "count": 1
+        },
+        {
+          "qid": "Q13380226",
+          "count": 1
+        },
+        {
+          "qid": "Q16963757",
+          "count": 1
+        },
+        {
+          "qid": "Q494829",
+          "count": 1
+        },
+        {
+          "qid": "Q83620",
+          "count": 1
+        },
+        {
+          "qid": "Q12143816",
+          "count": 1
+        },
+        {
+          "qid": "Q7294229",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q41253",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q676050",
+          "count": 1
+        },
+        {
+          "qid": "Q677678",
+          "count": 1
+        },
+        {
+          "qid": "Q2385804",
+          "count": 1
+        },
+        {
+          "qid": "Q7248049",
+          "count": 1
+        },
+        {
+          "qid": "Q1049757",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q47466336",
+          "count": 1
+        },
+        {
+          "qid": "Q11340750",
+          "count": 1
+        },
+        {
+          "qid": "Q62079009",
+          "count": 1
+        },
+        {
+          "qid": "Q3520135",
+          "count": 1
+        },
+        {
+          "qid": "Q35112127",
+          "count": 1
+        },
+        {
+          "qid": "Q3660535",
+          "count": 1
+        },
+        {
+          "qid": "Q152810",
+          "count": 1
+        },
+        {
+          "qid": "Q481289",
+          "count": 1
+        },
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q2122214",
+          "count": 1
+        },
+        {
+          "qid": "Q1321960",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q174844",
+          "count": 1
+        },
+        {
+          "qid": "Q200250",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        },
+        {
+          "qid": "Q112684326",
+          "count": 1
+        },
+        {
+          "qid": "Q257391",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q66278313",
+        "name": "Jammu and Kashmir",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 222,
+        "accepted": 68,
+        "rejected": 154,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 121,
+          "class not in the tourism allowlist": 19,
+          "below the tourism-significance threshold for its category": 13,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 6,
+          "heritage": 11,
+          "nature": 28,
+          "religious": 16,
+          "adventure": 3,
+          "museum": 2,
+          "hill-station": 2
+        },
+        "tier1": 16,
+        "needsReview": 12,
+        "significance": {
+          "wildlife": {
+            "retain": 6,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 8,
+            "review": 3,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Kalaroos Caves",
+                "score": 0
+              },
+              {
+                "name": "Hiranagar Fort",
+                "score": 0
+              }
+            ]
+          },
+          "nature": {
+            "retain": 24,
+            "review": 4,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "K. K. Birla Park",
+                "score": 2
+              },
+              {
+                "name": "Siar Baba Waterfall",
+                "score": 4
+              },
+              {
+                "name": "Tulail Valley",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 13,
+            "review": 3,
+            "exclude": 8,
+            "excludedExamples": [
+              {
+                "name": "St Mary's Church",
+                "score": 4
+              },
+              {
+                "name": "Jamia Masjid, Sopore",
+                "score": 10
+              },
+              {
+                "name": "Jamia Masjid Trehgam",
+                "score": 8
+              },
+              {
+                "name": "Holy Family Catholic Church",
+                "score": 4
+              },
+              {
+                "name": "St. Joseph's Catholic Church",
+                "score": 6
+              }
+            ]
+          },
+          "adventure": {
+            "retain": 1,
+            "review": 2,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1200957",
+          "count": 2
+        },
+        {
+          "qid": "Q1497364",
+          "count": 2
+        },
+        {
+          "qid": "Q5588790",
+          "count": 2
+        },
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q832778",
+          "count": 2
+        },
+        {
+          "qid": "Q19610511",
+          "count": 1
+        },
+        {
+          "qid": "Q7777019",
+          "count": 1
+        },
+        {
+          "qid": "Q125971696",
+          "count": 1
+        },
+        {
+          "qid": "Q423208",
+          "count": 1
+        },
+        {
+          "qid": "Q167346",
+          "count": 1
+        },
+        {
+          "qid": "Q1244922",
+          "count": 1
+        },
+        {
+          "qid": "Q4316623",
+          "count": 1
+        },
+        {
+          "qid": "Q122987721",
+          "count": 1
+        },
+        {
+          "qid": "Q125907352",
+          "count": 1
+        },
+        {
+          "qid": "Q2097994",
+          "count": 1
+        },
+        {
+          "qid": "Q1210334",
+          "count": 1
+        },
+        {
+          "qid": "Q14276458",
+          "count": 1
+        },
+        {
+          "qid": "Q158438",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q15135589",
+          "count": 1
+        },
+        {
+          "qid": "Q532",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q77997266",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 13,
+        "accepted": 4,
+        "rejected": 9,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 7,
+          "class not in the tourism allowlist": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "beach": 1,
+          "heritage": 2,
+          "religious": 1
+        },
+        "tier1": 2,
+        "needsReview": 0,
+        "significance": {
+          "beach": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987739",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q120971341",
+        "name": "Chandigarh",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 28,
+        "accepted": 8,
+        "rejected": 20,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 16,
+          "below the tourism-significance threshold for its category": 1,
+          "class not in the tourism allowlist": 3
+        },
+        "byCategory": {
+          "heritage": 4,
+          "wildlife": 1,
+          "nature": 2,
+          "museum": 1
+        },
+        "tier1": 2,
+        "needsReview": 2,
+        "significance": {
+          "heritage": {
+            "retain": 2,
+            "review": 2,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Manimajra Fort",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q811979",
+          "count": 1
+        },
+        {
+          "qid": "Q230752",
+          "count": 1
+        },
+        {
+          "qid": "Q41176",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1061",
+        "name": "Gujarat",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 506,
+        "accepted": 157,
+        "rejected": 349,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 245,
+          "class not in the tourism allowlist": 58,
+          "below the tourism-significance threshold for its category": 44,
+          "coordinates outside India": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 49,
+          "beach": 5,
+          "nature": 21,
+          "religious": 53,
+          "museum": 13,
+          "wildlife": 13,
+          "hill-station": 3
+        },
+        "tier1": 74,
+        "needsReview": 30,
+        "significance": {
+          "heritage": {
+            "retain": 38,
+            "review": 11,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Rajmahal, Mehsana",
+                "score": 4
+              },
+              {
+                "name": "Mohamedally Tower",
+                "score": 4
+              },
+              {
+                "name": "Vanarashi Vav",
+                "score": 4
+              },
+              {
+                "name": "Khanderao Market",
+                "score": 4
+              },
+              {
+                "name": "Vijaya Vilas Palace",
+                "score": 4
+              }
+            ]
+          },
+          "beach": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 42,
+            "review": 11,
+            "exclude": 33,
+            "excludedExamples": [
+              {
+                "name": "Jain temples, Abhapur",
+                "score": 4
+              },
+              {
+                "name": "Brahma Temple, Khedbrahma",
+                "score": 6
+              },
+              {
+                "name": "Ahmedabad Kali Bari",
+                "score": 4
+              },
+              {
+                "name": "Jain temples, Pavagadh",
+                "score": 4
+              },
+              {
+                "name": "Kalupur Swaminarayan Mandir",
+                "score": 10
+              }
+            ]
+          },
+          "nature": {
+            "retain": 18,
+            "review": 3,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Chharodi Lake",
+                "score": 2
+              },
+              {
+                "name": "Biladi Baug",
+                "score": 2
+              },
+              {
+                "name": "Parnera Hill",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 10,
+            "review": 3,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Vaacha: Museum of Voice",
+                "score": 2
+              },
+              {
+                "name": "Swaminarayan Museum",
+                "score": 2
+              },
+              {
+                "name": "Shristhal Sangrahalay",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 11,
+            "review": 2,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q811979",
+          "count": 4
+        },
+        {
+          "qid": "Q41176",
+          "count": 4
+        },
+        {
+          "qid": "Q13409250",
+          "count": 3
+        },
+        {
+          "qid": "Q1068842",
+          "count": 3
+        },
+        {
+          "qid": "Q1021645",
+          "count": 2
+        },
+        {
+          "qid": "Q240854",
+          "count": 2
+        },
+        {
+          "qid": "Q3497167",
+          "count": 2
+        },
+        {
+          "qid": "Q6617741",
+          "count": 2
+        },
+        {
+          "qid": "Q498002",
+          "count": 1
+        },
+        {
+          "qid": "Q925352",
+          "count": 1
+        },
+        {
+          "qid": "Q557685",
+          "count": 1
+        },
+        {
+          "qid": "Q1049757",
+          "count": 1
+        },
+        {
+          "qid": "Q7579839",
+          "count": 1
+        },
+        {
+          "qid": "Q11620651",
+          "count": 1
+        },
+        {
+          "qid": "Q2385804",
+          "count": 1
+        },
+        {
+          "qid": "Q2298412",
+          "count": 1
+        },
+        {
+          "qid": "Q1411287",
+          "count": 1
+        },
+        {
+          "qid": "Q26975538",
+          "count": 1
+        },
+        {
+          "qid": "Q744913",
+          "count": 1
+        },
+        {
+          "qid": "Q34763",
+          "count": 1
+        },
+        {
+          "qid": "Q3520135",
+          "count": 1
+        },
+        {
+          "qid": "Q4833769",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q3498533",
+          "count": 1
+        },
+        {
+          "qid": "Q7882520",
+          "count": 1
+        },
+        {
+          "qid": "Q81851",
+          "count": 1
+        },
+        {
+          "qid": "Q12570",
+          "count": 1
+        },
+        {
+          "qid": "Q494829",
+          "count": 1
+        },
+        {
+          "qid": "Q4421",
+          "count": 1
+        },
+        {
+          "qid": "Q339353",
+          "count": 1
+        },
+        {
+          "qid": "Q66443867",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q1307276",
+          "count": 1
+        },
+        {
+          "qid": "Q1081138",
+          "count": 1
+        },
+        {
+          "qid": "Q695850",
+          "count": 1
+        },
+        {
+          "qid": "Q79007",
+          "count": 1
+        },
+        {
+          "qid": "Q850107",
+          "count": 1
+        },
+        {
+          "qid": "Q1231558",
+          "count": 1
+        },
+        {
+          "qid": "Q738570",
+          "count": 1
+        },
+        {
+          "qid": "Q7698769",
+          "count": 1
+        },
+        {
+          "qid": "Q321053",
+          "count": 1
+        },
+        {
+          "qid": "Q17334923",
+          "count": 1
+        },
+        {
+          "qid": "Q27096213",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q1589009",
+          "count": 1
+        },
+        {
+          "qid": "Q44665966",
+          "count": 1
+        },
+        {
+          "qid": "Q105758208",
+          "count": 1
+        },
+        {
+          "qid": "Q4439311",
+          "count": 1
+        },
+        {
+          "qid": "Q15310171",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        },
+        {
+          "qid": "Q20992031",
+          "count": 1
+        },
+        {
+          "qid": "Q7400500",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q1851368",
+          "count": 1
+        },
+        {
+          "qid": "Q3840711",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1159",
+        "name": "Andhra Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 977,
+        "accepted": 70,
+        "rejected": 907,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 828,
+          "below the tourism-significance threshold for its category": 40,
+          "class not in the tourism allowlist": 38,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 20,
+          "beach": 5,
+          "museum": 5,
+          "wildlife": 9,
+          "nature": 14,
+          "religious": 17
+        },
+        "tier1": 21,
+        "needsReview": 12,
+        "significance": {
+          "heritage": {
+            "retain": 17,
+            "review": 3,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Anantapur clock tower",
+                "score": 4
+              },
+              {
+                "name": "Machilipatnam Lighthouse",
+                "score": 0
+              },
+              {
+                "name": "Ramayapatnam Lighthouse",
+                "score": 0
+              }
+            ]
+          },
+          "beach": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 8,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 13,
+            "review": 4,
+            "exclude": 32,
+            "excludedExamples": [
+              {
+                "name": "Kumararama",
+                "score": 10
+              },
+              {
+                "name": "Mounagiri Hanuman Temple",
+                "score": 8
+              },
+              {
+                "name": "Kotappakonda",
+                "score": 6
+              },
+              {
+                "name": "Gunadala Mary Matha Shrine",
+                "score": 2
+              },
+              {
+                "name": "Vedanarayana Temple, Nagalapuram",
+                "score": 6
+              }
+            ]
+          },
+          "nature": {
+            "retain": 10,
+            "review": 4,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Orvakal Rock Garden, Kurnool",
+                "score": 2
+              },
+              {
+                "name": "Pavurallakonda",
+                "score": 6
+              },
+              {
+                "name": "VUDA Park",
+                "score": 6
+              },
+              {
+                "name": "Satyanarayana UDA Lake Park",
+                "score": 0
+              },
+              {
+                "name": "Erramala",
+                "score": 6
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q494829",
+          "count": 6
+        },
+        {
+          "qid": "Q350495",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        },
+        {
+          "qid": "Q41176",
+          "count": 2
+        },
+        {
+          "qid": "Q21550442",
+          "count": 1
+        },
+        {
+          "qid": "Q9089",
+          "count": 1
+        },
+        {
+          "qid": "Q11271835",
+          "count": 1
+        },
+        {
+          "qid": "Q1901835",
+          "count": 1
+        },
+        {
+          "qid": "Q56061",
+          "count": 1
+        },
+        {
+          "qid": "Q1907114",
+          "count": 1
+        },
+        {
+          "qid": "Q200250",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q44665966",
+          "count": 1
+        },
+        {
+          "qid": "Q55612991",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q10273077",
+          "count": 1
+        },
+        {
+          "qid": "Q180958",
+          "count": 1
+        },
+        {
+          "qid": "Q209465",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q6981985",
+          "count": 1
+        },
+        {
+          "qid": "Q245016",
+          "count": 1
+        },
+        {
+          "qid": "Q494978",
+          "count": 1
+        },
+        {
+          "qid": "Q2935978",
+          "count": 1
+        },
+        {
+          "qid": "Q474",
+          "count": 1
+        },
+        {
+          "qid": "Q2672112",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q4588528",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q54375413",
+          "count": 1
+        },
+        {
+          "qid": "Q954501",
+          "count": 1
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q7400500",
+          "count": 1
+        },
+        {
+          "qid": "Q1353183",
+          "count": 1
+        },
+        {
+          "qid": "Q329683",
+          "count": 1
+        },
+        {
+          "qid": "Q860861",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1162",
+        "name": "Arunachal Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 49,
+        "accepted": 12,
+        "rejected": 37,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 32,
+          "class not in the tourism allowlist": 3,
+          "below the tourism-significance threshold for its category": 2
+        },
+        "byCategory": {
+          "wildlife": 4,
+          "heritage": 1,
+          "adventure": 2,
+          "religious": 1,
+          "museum": 1,
+          "nature": 3
+        },
+        "tier1": 2,
+        "needsReview": 2,
+        "significance": {
+          "wildlife": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "adventure": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Urgelling Monastery",
+                "score": 6
+              }
+            ]
+          },
+          "nature": {
+            "retain": 1,
+            "review": 2,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Ganga Lake",
+                "score": 6
+              }
+            ]
+          },
+          "museum": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q695850",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        },
+        {
+          "qid": "Q2354973",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1164",
+        "name": "Assam",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 204,
+        "accepted": 39,
+        "rejected": 165,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 128,
+          "class not in the tourism allowlist": 19,
+          "below the tourism-significance threshold for its category": 16,
+          "the region entity itself": 1,
+          "no usable name": 1
+        },
+        "byCategory": {
+          "wildlife": 11,
+          "heritage": 9,
+          "religious": 12,
+          "nature": 3,
+          "beach": 2,
+          "museum": 2
+        },
+        "tier1": 16,
+        "needsReview": 5,
+        "significance": {
+          "religious": {
+            "retain": 11,
+            "review": 1,
+            "exclude": 15,
+            "excludedExamples": [
+              {
+                "name": "Burhi Gosani Devalaya Jorhat",
+                "score": 8
+              },
+              {
+                "name": "Deopani Durga Mandir",
+                "score": 8
+              },
+              {
+                "name": "Maha Mrityunjay Temple",
+                "score": 10
+              },
+              {
+                "name": "Jagannath Temple",
+                "score": 4
+              },
+              {
+                "name": "Puranigudam Jame Mosque",
+                "score": 2
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 11,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 5,
+            "review": 4,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "beach": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Guwahati Planetarium",
+                "score": 2
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q7426457",
+          "count": 3
+        },
+        {
+          "qid": "Q811979",
+          "count": 2
+        },
+        {
+          "qid": "Q41176",
+          "count": 2
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q7400500",
+          "count": 1
+        },
+        {
+          "qid": "Q498002",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q10855424",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q178561",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q12353044",
+          "count": 1
+        },
+        {
+          "qid": "Q3253281",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q6089307",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1165",
+        "name": "Bihar",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 264,
+        "accepted": 33,
+        "rejected": 231,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 199,
+          "below the tourism-significance threshold for its category": 12,
+          "class not in the tourism allowlist": 19,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 18,
+          "nature": 9,
+          "museum": 1,
+          "wildlife": 2,
+          "religious": 3
+        },
+        "tier1": 11,
+        "needsReview": 13,
+        "significance": {
+          "religious": {
+            "retain": 1,
+            "review": 2,
+            "exclude": 7,
+            "excludedExamples": [
+              {
+                "name": "Kamaldah Jain temple",
+                "score": 2
+              },
+              {
+                "name": "Jain temple, Kundalpur (Bihar)",
+                "score": 2
+              },
+              {
+                "name": "Vishwamitra Ashram, Bisaul",
+                "score": 0
+              },
+              {
+                "name": "Aranya Devi Temple, Arrah",
+                "score": 8
+              },
+              {
+                "name": "Ashokdham Temple",
+                "score": 10
+              }
+            ]
+          },
+          "museum": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Archaeological Museum of Bodhgaya",
+                "score": 2
+              },
+              {
+                "name": "Shrikrishna Science Centre",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 10,
+            "review": 8,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Statue of Vasupujya",
+                "score": 2
+              }
+            ]
+          },
+          "nature": {
+            "retain": 6,
+            "review": 3,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Eco Park, Patna",
+                "score": 0
+              },
+              {
+                "name": "Kauwadol hill",
+                "score": 0
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q811979",
+          "count": 3
+        },
+        {
+          "qid": "Q180987",
+          "count": 1
+        },
+        {
+          "qid": "Q122987713",
+          "count": 1
+        },
+        {
+          "qid": "Q9842",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q860861",
+          "count": 1
+        },
+        {
+          "qid": "Q1456873",
+          "count": 1
+        },
+        {
+          "qid": "Q1385169",
+          "count": 1
+        },
+        {
+          "qid": "Q17399019",
+          "count": 1
+        },
+        {
+          "qid": "Q968159",
+          "count": 1
+        },
+        {
+          "qid": "Q811534",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q15661340",
+          "count": 1
+        },
+        {
+          "qid": "Q43483",
+          "count": 1
+        },
+        {
+          "qid": "Q41176",
+          "count": 1
+        },
+        {
+          "qid": "Q3253281",
+          "count": 1
+        },
+        {
+          "qid": "Q1210334",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1171",
+        "name": "Goa",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 139,
+        "accepted": 38,
+        "rejected": 101,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 78,
+          "below the tourism-significance threshold for its category": 17,
+          "class not in the tourism allowlist": 5,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 12,
+          "museum": 6,
+          "religious": 11,
+          "beach": 4,
+          "wildlife": 3,
+          "nature": 2
+        },
+        "tier1": 13,
+        "needsReview": 6,
+        "significance": {
+          "heritage": {
+            "retain": 9,
+            "review": 3,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Fort Santo Estevão",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 4,
+            "review": 2,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Sunaparanta, Goa Centre for the Arts",
+                "score": 2
+              }
+            ]
+          },
+          "nature": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Mermaid Garden",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 10,
+            "review": 1,
+            "exclude": 14,
+            "excludedExamples": [
+              {
+                "name": "Church of Our Lady of the Snows",
+                "score": 8
+              },
+              {
+                "name": "Mahalasa Narayani Temple",
+                "score": 4
+              },
+              {
+                "name": "Our Lady of Grace Church",
+                "score": 2
+              },
+              {
+                "name": "St Bartholomew's Church",
+                "score": 0
+              },
+              {
+                "name": "Capela de Nossa Senhora da Saúde",
+                "score": 0
+              }
+            ]
+          },
+          "beach": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q6981985",
+          "count": 1
+        },
+        {
+          "qid": "Q2983893",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q178885",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1168",
+        "name": "Chhattisgarh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 93,
+        "accepted": 27,
+        "rejected": 66,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 49,
+          "below the tourism-significance threshold for its category": 12,
+          "class not in the tourism allowlist": 4,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 8,
+          "religious": 9,
+          "heritage": 5,
+          "hill-station": 1,
+          "wildlife": 4
+        },
+        "tier1": 10,
+        "needsReview": 3,
+        "significance": {
+          "religious": {
+            "retain": 9,
+            "review": 0,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Bhooteshwarnath",
+                "score": 2
+              },
+              {
+                "name": "Indal Deul temple, Kharod",
+                "score": 4
+              },
+              {
+                "name": "Madwa Mahal, Chaura Kabirdham",
+                "score": 2
+              },
+              {
+                "name": "Ramachandra Temple, Rajim",
+                "score": 4
+              },
+              {
+                "name": "Siddheshwar Mandir, Palari",
+                "score": 2
+              }
+            ]
+          },
+          "nature": {
+            "retain": 6,
+            "review": 2,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Nandanvan Jungle Safari",
+                "score": 2
+              },
+              {
+                "name": "Purkhouti Muktangan, Atal Nagar-Nava Raipur",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 4,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Mahant Ghasidas Museum Raipur",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q98929991",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q2887554",
+          "count": 1
+        },
+        {
+          "qid": "Q83405",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1174",
+        "name": "Haryana",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 150,
+        "accepted": 24,
+        "rejected": 126,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 106,
+          "below the tourism-significance threshold for its category": 10,
+          "class not in the tourism allowlist": 9,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 3,
+          "nature": 6,
+          "heritage": 12,
+          "wildlife": 2,
+          "museum": 1
+        },
+        "tier1": 10,
+        "needsReview": 2,
+        "significance": {
+          "religious": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Gurdwara Sri Guru Tegh Bahadur Sahib",
+                "score": 4
+              },
+              {
+                "name": "Cantonment Church Tower",
+                "score": 4
+              },
+              {
+                "name": "Ranila",
+                "score": 2
+              },
+              {
+                "name": "Nada Sahib",
+                "score": 8
+              },
+              {
+                "name": "St. Thomas Church, Hisar",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Museo Camera",
+                "score": 0
+              },
+              {
+                "name": "Rakhigarhi Indus Valley Civilisation Museum",
+                "score": 4
+              },
+              {
+                "name": "Kurukshetra Panorama and Science Centre",
+                "score": 2
+              },
+              {
+                "name": "Shrikrishna Museum",
+                "score": 0
+              }
+            ]
+          },
+          "nature": {
+            "retain": 5,
+            "review": 1,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Aravali Biodiversity Park, Gurgaon",
+                "score": 4
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 12,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q380093",
+          "count": 1
+        },
+        {
+          "qid": "Q170321",
+          "count": 1
+        },
+        {
+          "qid": "Q740326",
+          "count": 1
+        },
+        {
+          "qid": "Q350495",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q57178953",
+          "count": 1
+        },
+        {
+          "qid": "Q41176",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1177",
+        "name": "Himachal Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 220,
+        "accepted": 39,
+        "rejected": 181,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 140,
+          "below the tourism-significance threshold for its category": 25,
+          "class not in the tourism allowlist": 15,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 6,
+          "nature": 14,
+          "wildlife": 5,
+          "hill-station": 3,
+          "museum": 2,
+          "heritage": 4,
+          "adventure": 5
+        },
+        "tier1": 13,
+        "needsReview": 5,
+        "significance": {
+          "heritage": {
+            "retain": 2,
+            "review": 2,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Shri Hanuman Jakhu",
+                "score": 0
+              },
+              {
+                "name": "Jaitak Fort",
+                "score": 4
+              }
+            ]
+          },
+          "religious": {
+            "retain": 6,
+            "review": 0,
+            "exclude": 19,
+            "excludedExamples": [
+              {
+                "name": "Shri Chamunda Devi Mandir",
+                "score": 6
+              },
+              {
+                "name": "Kamaksha",
+                "score": 6
+              },
+              {
+                "name": "Jwala Ji Kangra",
+                "score": 4
+              },
+              {
+                "name": "Chehni Kothi",
+                "score": 0
+              },
+              {
+                "name": "Gurdwara Paonta Sahib",
+                "score": 10
+              }
+            ]
+          },
+          "nature": {
+            "retain": 11,
+            "review": 3,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Chachi Mug",
+                "score": 2
+              },
+              {
+                "name": "Sissu Falls",
+                "score": 6
+              },
+              {
+                "name": "Chau Chau Kang Nilda",
+                "score": 6
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Himachal Pradesh state museum",
+                "score": 4
+              }
+            ]
+          },
+          "adventure": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q57178953",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q811979",
+          "count": 2
+        },
+        {
+          "qid": "Q7944",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q2354973",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q481289",
+          "count": 1
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q24354",
+          "count": 1
+        },
+        {
+          "qid": "Q532",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1186",
+        "name": "Kerala",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1737,
+        "accepted": 159,
+        "rejected": 1578,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 1170,
+          "below the tourism-significance threshold for its category": 320,
+          "class not in the tourism allowlist": 87,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "hill-station": 6,
+          "religious": 26,
+          "beach": 18,
+          "wildlife": 18,
+          "heritage": 37,
+          "museum": 18,
+          "nature": 36
+        },
+        "tier1": 31,
+        "needsReview": 33,
+        "significance": {
+          "hill-station": {
+            "retain": 6,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 18,
+            "review": 8,
+            "exclude": 302,
+            "excludedExamples": [
+              {
+                "name": "St. Joseph’s Parish Shrine, Pavaratty",
+                "score": 2
+              },
+              {
+                "name": "St. Ignatius Orthodox Syrian Church, Kanjiramattom",
+                "score": 0
+              },
+              {
+                "name": "St. Mary's Church, Angamaly",
+                "score": 0
+              },
+              {
+                "name": "Mangala Devi Temple",
+                "score": 10
+              },
+              {
+                "name": "Thriprayar Ramaswamy Temple",
+                "score": 8
+              }
+            ]
+          },
+          "nature": {
+            "retain": 24,
+            "review": 12,
+            "exclude": 12,
+            "excludedExamples": [
+              {
+                "name": "Kattikkayam Falls",
+                "score": 4
+              },
+              {
+                "name": "Areekkal Waterfalls",
+                "score": 6
+              },
+              {
+                "name": "Kanthanpara Waterfalls",
+                "score": 4
+              },
+              {
+                "name": "Arimbra Hills, Malappuram",
+                "score": 2
+              },
+              {
+                "name": "Cantonment Maidan",
+                "score": 4
+              }
+            ]
+          },
+          "beach": {
+            "retain": 18,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 18,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 29,
+            "review": 8,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Sri Moolam Thirunal Palace",
+                "score": 4
+              },
+              {
+                "name": "Statue of Parashurama",
+                "score": 4
+              },
+              {
+                "name": "Cheraman Parambu",
+                "score": 4
+              },
+              {
+                "name": "Lakshmipuram Palace",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 13,
+            "review": 5,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Kulathupuzha Forest Museum",
+                "score": 4
+              },
+              {
+                "name": "Indo-Portuguese Museum",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 11
+        },
+        {
+          "qid": "Q1244922",
+          "count": 4
+        },
+        {
+          "qid": "Q3497167",
+          "count": 4
+        },
+        {
+          "qid": "Q7680362",
+          "count": 4
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q28564",
+          "count": 2
+        },
+        {
+          "qid": "Q6621940",
+          "count": 2
+        },
+        {
+          "qid": "Q6958514",
+          "count": 2
+        },
+        {
+          "qid": "Q15284",
+          "count": 2
+        },
+        {
+          "qid": "Q1664720",
+          "count": 2
+        },
+        {
+          "qid": "Q98929991",
+          "count": 2
+        },
+        {
+          "qid": "Q79007",
+          "count": 2
+        },
+        {
+          "qid": "Q167346",
+          "count": 2
+        },
+        {
+          "qid": "Q47089",
+          "count": 1
+        },
+        {
+          "qid": "Q15275719",
+          "count": 1
+        },
+        {
+          "qid": "Q15324",
+          "count": 1
+        },
+        {
+          "qid": "Q4260475",
+          "count": 1
+        },
+        {
+          "qid": "Q3660535",
+          "count": 1
+        },
+        {
+          "qid": "Q890545",
+          "count": 1
+        },
+        {
+          "qid": "Q64063386",
+          "count": 1
+        },
+        {
+          "qid": "Q570116",
+          "count": 1
+        },
+        {
+          "qid": "Q10300169",
+          "count": 1
+        },
+        {
+          "qid": "Q738570",
+          "count": 1
+        },
+        {
+          "qid": "Q245016",
+          "count": 1
+        },
+        {
+          "qid": "Q56697283",
+          "count": 1
+        },
+        {
+          "qid": "Q57178953",
+          "count": 1
+        },
+        {
+          "qid": "Q179057",
+          "count": 1
+        },
+        {
+          "qid": "Q3196",
+          "count": 1
+        },
+        {
+          "qid": "Q17029374",
+          "count": 1
+        },
+        {
+          "qid": "Q158626",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q164950",
+          "count": 1
+        },
+        {
+          "qid": "Q56296786",
+          "count": 1
+        },
+        {
+          "qid": "Q1907114",
+          "count": 1
+        },
+        {
+          "qid": "Q12570",
+          "count": 1
+        },
+        {
+          "qid": "Q91325574",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q2235325",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q188040",
+          "count": 1
+        },
+        {
+          "qid": "Q1200957",
+          "count": 1
+        },
+        {
+          "qid": "Q105390172",
+          "count": 1
+        },
+        {
+          "qid": "Q40357",
+          "count": 1
+        },
+        {
+          "qid": "Q4927168",
+          "count": 1
+        },
+        {
+          "qid": "Q811600",
+          "count": 1
+        },
+        {
+          "qid": "Q1321960",
+          "count": 1
+        },
+        {
+          "qid": "Q200250",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q163740",
+          "count": 1
+        },
+        {
+          "qid": "Q811979",
+          "count": 1
+        },
+        {
+          "qid": "Q1402592",
+          "count": 1
+        },
+        {
+          "qid": "Q3398676",
+          "count": 1
+        },
+        {
+          "qid": "Q44377",
+          "count": 1
+        },
+        {
+          "qid": "Q1378975",
+          "count": 1
+        },
+        {
+          "qid": "Q30124446",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q10594991",
+          "count": 1
+        },
+        {
+          "qid": "Q109106151",
+          "count": 1
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q1788582",
+          "count": 1
+        },
+        {
+          "qid": "Q6936225",
+          "count": 1
+        },
+        {
+          "qid": "Q15310171",
+          "count": 1
+        },
+        {
+          "qid": "Q2298537",
+          "count": 1
+        },
+        {
+          "qid": "Q194195",
+          "count": 1
+        },
+        {
+          "qid": "Q1956672",
+          "count": 1
+        },
+        {
+          "qid": "Q875157",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1184",
+        "name": "Jharkhand",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 155,
+        "accepted": 13,
+        "rejected": 142,
+        "byReason": {
+          "class not in the tourism allowlist": 10,
+          "excluded class (settlement, infrastructure, institution)": 122,
+          "below the tourism-significance threshold for its category": 9,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 3,
+          "wildlife": 2,
+          "heritage": 2,
+          "nature": 6
+        },
+        "tier1": 0,
+        "needsReview": 1,
+        "significance": {
+          "religious": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 7,
+            "excludedExamples": [
+              {
+                "name": "Naulakha Temple, Deoghar",
+                "score": 2
+              },
+              {
+                "name": "Chhinnamasta Temple",
+                "score": 12
+              },
+              {
+                "name": "Harihar Dham",
+                "score": 6
+              },
+              {
+                "name": "St. Mary's Cathedral, Ranchi",
+                "score": 12
+              },
+              {
+                "name": "Jharkhand Dham",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 5,
+            "review": 1,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Dalma Hills",
+                "score": 6
+              },
+              {
+                "name": "Garhjat Hills",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q57178953",
+          "count": 1
+        },
+        {
+          "qid": "Q6936225",
+          "count": 1
+        },
+        {
+          "qid": "Q12091026",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q122987723",
+          "count": 1
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q3351682",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q811430",
+          "count": 1
+        },
+        {
+          "qid": "Q125907347",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1185",
+        "name": "Karnataka",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 974,
+        "accepted": 191,
+        "rejected": 783,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 604,
+          "coordinates outside India": 2,
+          "below the tourism-significance threshold for its category": 110,
+          "class not in the tourism allowlist": 65,
+          "the region entity itself": 1,
+          "no usable name": 1
+        },
+        "byCategory": {
+          "religious": 78,
+          "beach": 4,
+          "heritage": 48,
+          "hill-station": 2,
+          "wildlife": 20,
+          "museum": 11,
+          "nature": 27,
+          "adventure": 1
+        },
+        "tier1": 93,
+        "needsReview": 32,
+        "significance": {
+          "religious": {
+            "retain": 67,
+            "review": 11,
+            "exclude": 95,
+            "excludedExamples": [
+              {
+                "name": "Odegal Basadi",
+                "score": 2
+              },
+              {
+                "name": "Lakshmeshwara Jain temples",
+                "score": 2
+              },
+              {
+                "name": "Guru Basadi",
+                "score": 2
+              },
+              {
+                "name": "Bhandara Basadi",
+                "score": 2
+              },
+              {
+                "name": "Huligina Maradi Temple",
+                "score": 6
+              }
+            ]
+          },
+          "beach": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 20,
+            "review": 7,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Varthur Lake",
+                "score": 0
+              },
+              {
+                "name": "Kempambudhi Lake",
+                "score": 2
+              },
+              {
+                "name": "Rachenahalli Lake",
+                "score": 4
+              },
+              {
+                "name": "Agastya lake",
+                "score": 6
+              },
+              {
+                "name": "Gaganachukki Falls",
+                "score": 4
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 39,
+            "review": 9,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Yadgir Fort",
+                "score": 2
+              },
+              {
+                "name": "Malleshwaram inscriptions and hero stones",
+                "score": 4
+              },
+              {
+                "name": "Group of temples at Magadi, Karnataka",
+                "score": 4
+              },
+              {
+                "name": "Hebbal Kittaya Inscription",
+                "score": 4
+              }
+            ]
+          },
+          "hill-station": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 19,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 7,
+            "review": 4,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Rangoli Gardens, Jakkur",
+                "score": 2
+              },
+              {
+                "name": "Museum of Art & Photography",
+                "score": 4
+              }
+            ]
+          },
+          "adventure": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 6
+        },
+        {
+          "qid": "Q7130304",
+          "count": 4
+        },
+        {
+          "qid": "Q24354",
+          "count": 3
+        },
+        {
+          "qid": "Q3364296",
+          "count": 2
+        },
+        {
+          "qid": "Q1007870",
+          "count": 2
+        },
+        {
+          "qid": "Q687312",
+          "count": 2
+        },
+        {
+          "qid": "Q122987724",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        },
+        {
+          "qid": "Q811979",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q1640824",
+          "count": 2
+        },
+        {
+          "qid": "Q159334",
+          "count": 2
+        },
+        {
+          "qid": "Q52177058",
+          "count": 1
+        },
+        {
+          "qid": "Q81103",
+          "count": 1
+        },
+        {
+          "qid": "Q1378975",
+          "count": 1
+        },
+        {
+          "qid": "Q203180",
+          "count": 1
+        },
+        {
+          "qid": "Q338313",
+          "count": 1
+        },
+        {
+          "qid": "Q67200784",
+          "count": 1
+        },
+        {
+          "qid": "Q125907360",
+          "count": 1
+        },
+        {
+          "qid": "Q1072326",
+          "count": 1
+        },
+        {
+          "qid": "Q464980",
+          "count": 1
+        },
+        {
+          "qid": "Q6881511",
+          "count": 1
+        },
+        {
+          "qid": "Q244793",
+          "count": 1
+        },
+        {
+          "qid": "Q4421",
+          "count": 1
+        },
+        {
+          "qid": "Q167346",
+          "count": 1
+        },
+        {
+          "qid": "Q850107",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q573344",
+          "count": 1
+        },
+        {
+          "qid": "Q41487",
+          "count": 1
+        },
+        {
+          "qid": "Q105889895",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q4284971",
+          "count": 1
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q30124446",
+          "count": 1
+        },
+        {
+          "qid": "Q1520439",
+          "count": 1
+        },
+        {
+          "qid": "Q3520135",
+          "count": 1
+        },
+        {
+          "qid": "Q1976594",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q329683",
+          "count": 1
+        },
+        {
+          "qid": "Q543654",
+          "count": 1
+        },
+        {
+          "qid": "Q4886",
+          "count": 1
+        },
+        {
+          "qid": "Q728937",
+          "count": 1
+        },
+        {
+          "qid": "Q132241",
+          "count": 1
+        },
+        {
+          "qid": "Q375336",
+          "count": 1
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q79007",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q330284",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q1335652",
+          "count": 1
+        },
+        {
+          "qid": "Q55678",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1191",
+        "name": "Maharashtra",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1269,
+        "accepted": 272,
+        "rejected": 997,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 721,
+          "class not in the tourism allowlist": 162,
+          "below the tourism-significance threshold for its category": 111,
+          "no usable name": 1,
+          "coordinates outside India": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 16,
+          "heritage": 141,
+          "museum": 19,
+          "religious": 36,
+          "nature": 41,
+          "beach": 9,
+          "adventure": 4,
+          "hill-station": 6
+        },
+        "tier1": 95,
+        "needsReview": 70,
+        "significance": {
+          "wildlife": {
+            "retain": 15,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 98,
+            "review": 43,
+            "exclude": 30,
+            "excludedExamples": [
+              {
+                "name": "Statue of Lord Rama, Nashik",
+                "score": 0
+              },
+              {
+                "name": "Vikatgad",
+                "score": 4
+              },
+              {
+                "name": "Khada Parsi",
+                "score": 2
+              },
+              {
+                "name": "Patta Fort",
+                "score": 4
+              },
+              {
+                "name": "Shri Shivaji Preparatory Military School",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 14,
+            "review": 5,
+            "exclude": 7,
+            "excludedExamples": [
+              {
+                "name": "R. K. Laxman Museum",
+                "score": 4
+              },
+              {
+                "name": "Cavalry Tank Museum",
+                "score": 4
+              },
+              {
+                "name": "Kusumbai Motichand Planetarium",
+                "score": 0
+              },
+              {
+                "name": "Chhatrapati Shivaji Maharaj Museum of Indian History",
+                "score": 4
+              },
+              {
+                "name": "Ballard Bunder Gatehouse",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 27,
+            "review": 9,
+            "exclude": 59,
+            "excludedExamples": [
+              {
+                "name": "Gurdwara Guru Nanak Punjabi Sabha Chakala",
+                "score": 4
+              },
+              {
+                "name": "Our Lady of Lourdes Church",
+                "score": 0
+              },
+              {
+                "name": "Shantinatha temple, Ramtek",
+                "score": 2
+              },
+              {
+                "name": "Patnadevi",
+                "score": 4
+              },
+              {
+                "name": "Bhawani Waghjai Temple, Terav",
+                "score": 0
+              }
+            ]
+          },
+          "nature": {
+            "retain": 32,
+            "review": 9,
+            "exclude": 15,
+            "excludedExamples": [
+              {
+                "name": "Pune-Okayama Friendship Garden",
+                "score": 6
+              },
+              {
+                "name": "Joseph Baptista Gardens",
+                "score": 4
+              },
+              {
+                "name": "Maharajbagh zoo",
+                "score": 4
+              },
+              {
+                "name": "Vajrai Waterfall",
+                "score": 4
+              },
+              {
+                "name": "Colaba Woods",
+                "score": 0
+              }
+            ]
+          },
+          "beach": {
+            "retain": 7,
+            "review": 2,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "adventure": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 5,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 12
+        },
+        {
+          "qid": "Q811979",
+          "count": 8
+        },
+        {
+          "qid": "Q11303",
+          "count": 7
+        },
+        {
+          "qid": "Q24354",
+          "count": 6
+        },
+        {
+          "qid": "Q41253",
+          "count": 5
+        },
+        {
+          "qid": "Q11707",
+          "count": 5
+        },
+        {
+          "qid": "Q3497167",
+          "count": 4
+        },
+        {
+          "qid": "Q159334",
+          "count": 4
+        },
+        {
+          "qid": "Q245016",
+          "count": 3
+        },
+        {
+          "qid": "Q3469910",
+          "count": 3
+        },
+        {
+          "qid": "Q738570",
+          "count": 3
+        },
+        {
+          "qid": "Q174782",
+          "count": 3
+        },
+        {
+          "qid": "Q2385804",
+          "count": 3
+        },
+        {
+          "qid": "Q18142",
+          "count": 2
+        },
+        {
+          "qid": "Q1007870",
+          "count": 2
+        },
+        {
+          "qid": "Q134447",
+          "count": 2
+        },
+        {
+          "qid": "Q57178953",
+          "count": 2
+        },
+        {
+          "qid": "Q112684326",
+          "count": 2
+        },
+        {
+          "qid": "Q1076486",
+          "count": 2
+        },
+        {
+          "qid": "Q17350442",
+          "count": 2
+        },
+        {
+          "qid": "Q15206795",
+          "count": 2
+        },
+        {
+          "qid": "Q7315155",
+          "count": 2
+        },
+        {
+          "qid": "Q787113",
+          "count": 2
+        },
+        {
+          "qid": "Q83620",
+          "count": 2
+        },
+        {
+          "qid": "Q132510",
+          "count": 2
+        },
+        {
+          "qid": "Q11822917",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q1321960",
+          "count": 2
+        },
+        {
+          "qid": "Q1143635",
+          "count": 2
+        },
+        {
+          "qid": "Q3146899",
+          "count": 2
+        },
+        {
+          "qid": "Q1329623",
+          "count": 1
+        },
+        {
+          "qid": "Q1247867",
+          "count": 1
+        },
+        {
+          "qid": "Q641226",
+          "count": 1
+        },
+        {
+          "qid": "Q1200957",
+          "count": 1
+        },
+        {
+          "qid": "Q96211909",
+          "count": 1
+        },
+        {
+          "qid": "Q2128997",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q205495",
+          "count": 1
+        },
+        {
+          "qid": "Q40357",
+          "count": 1
+        },
+        {
+          "qid": "Q349772",
+          "count": 1
+        },
+        {
+          "qid": "Q27250",
+          "count": 1
+        },
+        {
+          "qid": "Q1244922",
+          "count": 1
+        },
+        {
+          "qid": "Q44782",
+          "count": 1
+        },
+        {
+          "qid": "Q212198",
+          "count": 1
+        },
+        {
+          "qid": "Q29643579",
+          "count": 1
+        },
+        {
+          "qid": "Q498289",
+          "count": 1
+        },
+        {
+          "qid": "Q658255",
+          "count": 1
+        },
+        {
+          "qid": "Q811683",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q572835",
+          "count": 1
+        },
+        {
+          "qid": "Q15310171",
+          "count": 1
+        },
+        {
+          "qid": "Q30022",
+          "count": 1
+        },
+        {
+          "qid": "Q31374404",
+          "count": 1
+        },
+        {
+          "qid": "Q19610511",
+          "count": 1
+        },
+        {
+          "qid": "Q118896406",
+          "count": 1
+        },
+        {
+          "qid": "Q1311958",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q11032",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q2467461",
+          "count": 1
+        },
+        {
+          "qid": "Q6981985",
+          "count": 1
+        },
+        {
+          "qid": "Q375336",
+          "count": 1
+        },
+        {
+          "qid": "Q17334923",
+          "count": 1
+        },
+        {
+          "qid": "Q27096213",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q483242",
+          "count": 1
+        },
+        {
+          "qid": "Q153562",
+          "count": 1
+        },
+        {
+          "qid": "Q187934",
+          "count": 1
+        },
+        {
+          "qid": "Q1907114",
+          "count": 1
+        },
+        {
+          "qid": "Q283202",
+          "count": 1
+        },
+        {
+          "qid": "Q75848",
+          "count": 1
+        },
+        {
+          "qid": "Q385870",
+          "count": 1
+        },
+        {
+          "qid": "Q1202618",
+          "count": 1
+        },
+        {
+          "qid": "Q79007",
+          "count": 1
+        },
+        {
+          "qid": "Q7698769",
+          "count": 1
+        },
+        {
+          "qid": "Q53060",
+          "count": 1
+        },
+        {
+          "qid": "Q67705604",
+          "count": 1
+        },
+        {
+          "qid": "Q2080521",
+          "count": 1
+        },
+        {
+          "qid": "Q5152545",
+          "count": 1
+        },
+        {
+          "qid": "Q3498533",
+          "count": 1
+        },
+        {
+          "qid": "Q900729",
+          "count": 1
+        },
+        {
+          "qid": "Q979507",
+          "count": 1
+        },
+        {
+          "qid": "Q483453",
+          "count": 1
+        },
+        {
+          "qid": "Q61443591",
+          "count": 1
+        },
+        {
+          "qid": "Q12518",
+          "count": 1
+        },
+        {
+          "qid": "Q11755880",
+          "count": 1
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q17015796",
+          "count": 1
+        },
+        {
+          "qid": "Q958822",
+          "count": 1
+        },
+        {
+          "qid": "Q850107",
+          "count": 1
+        },
+        {
+          "qid": "Q4430243",
+          "count": 1
+        },
+        {
+          "qid": "Q687312",
+          "count": 1
+        },
+        {
+          "qid": "Q106520522",
+          "count": 1
+        },
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q201759",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q39594",
+          "count": 1
+        },
+        {
+          "qid": "Q1220959",
+          "count": 1
+        },
+        {
+          "qid": "Q13119795",
+          "count": 1
+        },
+        {
+          "qid": "Q625083",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q185187",
+          "count": 1
+        },
+        {
+          "qid": "Q2416217",
+          "count": 1
+        },
+        {
+          "qid": "Q1855011",
+          "count": 1
+        },
+        {
+          "qid": "Q10273077",
+          "count": 1
+        },
+        {
+          "qid": "Q383092",
+          "count": 1
+        },
+        {
+          "qid": "Q1153108",
+          "count": 1
+        },
+        {
+          "qid": "Q25917186",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q373074",
+          "count": 1
+        },
+        {
+          "qid": "Q3364296",
+          "count": 1
+        },
+        {
+          "qid": "Q83090",
+          "count": 1
+        },
+        {
+          "qid": "Q1046088",
+          "count": 1
+        },
+        {
+          "qid": "Q380093",
+          "count": 1
+        },
+        {
+          "qid": "Q329477",
+          "count": 1
+        },
+        {
+          "qid": "Q327333",
+          "count": 1
+        },
+        {
+          "qid": "Q833913",
+          "count": 1
+        },
+        {
+          "qid": "Q108616097",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        }
+      ]
+    },
     {
       "region": {
         "qid": "Q1188",
@@ -32,48 +4569,129 @@
       "strategy": "whole-region",
       "incomplete": false,
       "stats": {
-        "raw": 341,
-        "accepted": 132,
-        "rejected": 209,
+        "raw": 342,
+        "accepted": 111,
+        "rejected": 231,
         "byReason": {
-          "excluded class (settlement, infrastructure, institution)": 188,
+          "excluded class (settlement, infrastructure, institution)": 182,
+          "below the tourism-significance threshold for its category": 28,
           "class not in the tourism allowlist": 20,
           "the region entity itself": 1
         },
         "byCategory": {
-          "nature": 14,
-          "religious": 64,
           "heritage": 32,
+          "religious": 39,
+          "museum": 6,
           "wildlife": 18,
-          "hill-station": 1,
-          "museum": 3
+          "nature": 15,
+          "hill-station": 1
         },
-        "tier1": 51,
-        "needsReview": 8
+        "tier1": 54,
+        "needsReview": 11,
+        "significance": {
+          "religious": {
+            "retain": 37,
+            "review": 2,
+            "exclude": 27,
+            "excludedExamples": [
+              {
+                "name": "Gadarmal Devi temple",
+                "score": 0
+              },
+              {
+                "name": "Sarvodaya Jain temple",
+                "score": 2
+              },
+              {
+                "name": "Parvati Temple",
+                "score": 2
+              },
+              {
+                "name": "Christ Church, Dr.Ambedkar Nagar",
+                "score": 2
+              },
+              {
+                "name": "Mohajmata temple, Terahi",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 26,
+            "review": 6,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Keoti Fort",
+                "score": 4
+              }
+            ]
+          },
+          "museum": {
+            "retain": 5,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 17,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 14,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
       },
       "unrecognisedClasses": [
+        {
+          "qid": "Q811979",
+          "count": 2
+        },
         {
           "qid": "Q124669069",
           "count": 2
         },
         {
-          "qid": "Q3329412",
+          "qid": "Q41176",
           "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q977367",
+          "count": 1
+        },
+        {
+          "qid": "Q532",
+          "count": 1
         },
         {
           "qid": "Q1640824",
           "count": 1
         },
         {
-          "qid": "Q9381142",
+          "qid": "Q16887380",
           "count": 1
         },
         {
-          "qid": "Q3146899",
+          "qid": "Q57178953",
           "count": 1
         },
         {
-          "qid": "Q736917",
+          "qid": "Q1021711",
           "count": 1
         },
         {
@@ -82,6 +4700,14 @@
         },
         {
           "qid": "Q27096213",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q2551525",
           "count": 1
         },
         {
@@ -97,11 +4723,1106 @@
           "count": 1
         },
         {
-          "qid": "Q269770",
+          "qid": "Q3146899",
           "count": 1
         },
         {
-          "qid": "Q1021711",
+          "qid": "Q9381142",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1195",
+        "name": "Meghalaya",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 34,
+        "accepted": 9,
+        "rejected": 25,
+        "byReason": {
+          "class not in the tourism allowlist": 3,
+          "excluded class (settlement, infrastructure, institution)": 19,
+          "below the tourism-significance threshold for its category": 2,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 2,
+          "nature": 7
+        },
+        "tier1": 1,
+        "needsReview": 1,
+        "significance": {
+          "religious": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Nartiang Durga Temple",
+                "score": 8
+              },
+              {
+                "name": "Cathedral of Mary Help of Christians, Shillong",
+                "score": 12
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 6,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q18349989",
+          "count": 1
+        },
+        {
+          "qid": "Q122987730",
+          "count": 1
+        },
+        {
+          "qid": "Q75520",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1193",
+        "name": "Manipur",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 41,
+        "accepted": 8,
+        "rejected": 33,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 21,
+          "below the tourism-significance threshold for its category": 8,
+          "class not in the tourism allowlist": 3,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 4,
+          "museum": 3,
+          "heritage": 1
+        },
+        "tier1": 1,
+        "needsReview": 0,
+        "significance": {
+          "religious": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Pakhangba Temple",
+                "score": 6
+              },
+              {
+                "name": "St. Joseph's Cathedral, Imphal",
+                "score": 8
+              },
+              {
+                "name": "Sanamahi Lainingkol",
+                "score": 10
+              },
+              {
+                "name": "Shree Govindajee Temps",
+                "score": 12
+              },
+              {
+                "name": "Ebudhou Thangjing Temple",
+                "score": 6
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Menjor Multipurpose Research Centre and Unity Park",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Statue of Meidingu Nara Singh",
+                "score": 2
+              },
+              {
+                "name": "Bihu Loukon",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q11875349",
+          "count": 1
+        },
+        {
+          "qid": "Q534159",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q132510",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1356",
+        "name": "West Bengal",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1338,
+        "accepted": 140,
+        "rejected": 1198,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 961,
+          "class not in the tourism allowlist": 149,
+          "below the tourism-significance threshold for its category": 85,
+          "no usable name": 2,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 42,
+          "museum": 24,
+          "religious": 48,
+          "nature": 12,
+          "wildlife": 14
+        },
+        "tier1": 66,
+        "needsReview": 35,
+        "significance": {
+          "heritage": {
+            "retain": 25,
+            "review": 17,
+            "exclude": 8,
+            "excludedExamples": [
+              {
+                "name": "Kathgola palace",
+                "score": 2
+              },
+              {
+                "name": "Moghalmari",
+                "score": 4
+              },
+              {
+                "name": "Biswa Bangla Gate",
+                "score": 4
+              },
+              {
+                "name": "Calcutta Jain Temple",
+                "score": 4
+              },
+              {
+                "name": "Kalikapur Zamindar palace",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 15,
+            "review": 9,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Bengal Natural History Museum",
+                "score": 4
+              },
+              {
+                "name": "State Bank Archives and Museum",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 44,
+            "review": 4,
+            "exclude": 66,
+            "excludedExamples": [
+              {
+                "name": "Temple of Vedic Planetarium",
+                "score": 8
+              },
+              {
+                "name": "Nrisingha Temple",
+                "score": 4
+              },
+              {
+                "name": "Dhirdham Temple",
+                "score": 4
+              },
+              {
+                "name": "Pokhriabong Lepcha Monastery",
+                "score": 2
+              },
+              {
+                "name": "Raghunath temple",
+                "score": 4
+              }
+            ]
+          },
+          "nature": {
+            "retain": 7,
+            "review": 5,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Jungle Mahal Zoological Park",
+                "score": 6
+              },
+              {
+                "name": "Mama Bhagne",
+                "score": 6
+              },
+              {
+                "name": "Benubana Chhaya",
+                "score": 4
+              },
+              {
+                "name": "Arya Tea Estate",
+                "score": 0
+              },
+              {
+                "name": "Amkhoi Fossil Park",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 14,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 13
+        },
+        {
+          "qid": "Q41253",
+          "count": 8
+        },
+        {
+          "qid": "Q122987743",
+          "count": 8
+        },
+        {
+          "qid": "Q1154710",
+          "count": 4
+        },
+        {
+          "qid": "Q1143635",
+          "count": 4
+        },
+        {
+          "qid": "Q1329623",
+          "count": 3
+        },
+        {
+          "qid": "Q4284971",
+          "count": 3
+        },
+        {
+          "qid": "Q167346",
+          "count": 3
+        },
+        {
+          "qid": "Q79007",
+          "count": 3
+        },
+        {
+          "qid": "Q537127",
+          "count": 2
+        },
+        {
+          "qid": "Q1378975",
+          "count": 2
+        },
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q1377182",
+          "count": 2
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q1220959",
+          "count": 2
+        },
+        {
+          "qid": "Q383092",
+          "count": 2
+        },
+        {
+          "qid": "Q11902693",
+          "count": 2
+        },
+        {
+          "qid": "Q19855165",
+          "count": 2
+        },
+        {
+          "qid": "Q105074756",
+          "count": 2
+        },
+        {
+          "qid": "Q43229",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q1021290",
+          "count": 2
+        },
+        {
+          "qid": "Q4421",
+          "count": 2
+        },
+        {
+          "qid": "Q1411996",
+          "count": 2
+        },
+        {
+          "qid": "Q1210334",
+          "count": 2
+        },
+        {
+          "qid": "Q1429218",
+          "count": 2
+        },
+        {
+          "qid": "Q11303",
+          "count": 2
+        },
+        {
+          "qid": "Q3128539",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q11707",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q16038801",
+          "count": 1
+        },
+        {
+          "qid": "Q57179730",
+          "count": 1
+        },
+        {
+          "qid": "Q738570",
+          "count": 1
+        },
+        {
+          "qid": "Q14645593",
+          "count": 1
+        },
+        {
+          "qid": "Q17376093",
+          "count": 1
+        },
+        {
+          "qid": "Q476028",
+          "count": 1
+        },
+        {
+          "qid": "Q274393",
+          "count": 1
+        },
+        {
+          "qid": "Q3574069",
+          "count": 1
+        },
+        {
+          "qid": "Q7579839",
+          "count": 1
+        },
+        {
+          "qid": "Q230752",
+          "count": 1
+        },
+        {
+          "qid": "Q339353",
+          "count": 1
+        },
+        {
+          "qid": "Q863915",
+          "count": 1
+        },
+        {
+          "qid": "Q24398318",
+          "count": 1
+        },
+        {
+          "qid": "Q132821",
+          "count": 1
+        },
+        {
+          "qid": "Q47092",
+          "count": 1
+        },
+        {
+          "qid": "Q2298537",
+          "count": 1
+        },
+        {
+          "qid": "Q124757",
+          "count": 1
+        },
+        {
+          "qid": "Q105889895",
+          "count": 1
+        },
+        {
+          "qid": "Q902814",
+          "count": 1
+        },
+        {
+          "qid": "Q988108",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q1195098",
+          "count": 1
+        },
+        {
+          "qid": "Q1425560",
+          "count": 1
+        },
+        {
+          "qid": "Q811534",
+          "count": 1
+        },
+        {
+          "qid": "Q7426457",
+          "count": 1
+        },
+        {
+          "qid": "Q4287745",
+          "count": 1
+        },
+        {
+          "qid": "Q4808085",
+          "count": 1
+        },
+        {
+          "qid": "Q9842",
+          "count": 1
+        },
+        {
+          "qid": "Q53060",
+          "count": 1
+        },
+        {
+          "qid": "Q1072166",
+          "count": 1
+        },
+        {
+          "qid": "Q137924352",
+          "count": 1
+        },
+        {
+          "qid": "Q42762",
+          "count": 1
+        },
+        {
+          "qid": "Q274153",
+          "count": 1
+        },
+        {
+          "qid": "Q608152",
+          "count": 1
+        },
+        {
+          "qid": "Q4826838",
+          "count": 1
+        },
+        {
+          "qid": "Q35798",
+          "count": 1
+        },
+        {
+          "qid": "Q15936437",
+          "count": 1
+        },
+        {
+          "qid": "Q380093",
+          "count": 1
+        },
+        {
+          "qid": "Q1907114",
+          "count": 1
+        },
+        {
+          "qid": "Q6936225",
+          "count": 1
+        },
+        {
+          "qid": "Q61443591",
+          "count": 1
+        },
+        {
+          "qid": "Q3117735",
+          "count": 1
+        },
+        {
+          "qid": "Q11706133",
+          "count": 1
+        },
+        {
+          "qid": "Q160091",
+          "count": 1
+        },
+        {
+          "qid": "Q785020",
+          "count": 1
+        },
+        {
+          "qid": "Q4519595",
+          "count": 1
+        },
+        {
+          "qid": "Q30022",
+          "count": 1
+        },
+        {
+          "qid": "Q81103",
+          "count": 1
+        },
+        {
+          "qid": "Q1395089",
+          "count": 1
+        },
+        {
+          "qid": "Q19610511",
+          "count": 1
+        },
+        {
+          "qid": "Q13409250",
+          "count": 1
+        },
+        {
+          "qid": "Q11822917",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q5996900",
+          "count": 1
+        },
+        {
+          "qid": "Q141140",
+          "count": 1
+        },
+        {
+          "qid": "Q464780",
+          "count": 1
+        },
+        {
+          "qid": "Q2061186",
+          "count": 1
+        },
+        {
+          "qid": "Q61453623",
+          "count": 1
+        },
+        {
+          "qid": "Q22806",
+          "count": 1
+        },
+        {
+          "qid": "Q25550691",
+          "count": 1
+        },
+        {
+          "qid": "Q3253281",
+          "count": 1
+        },
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q3660535",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q108325",
+          "count": 1
+        },
+        {
+          "qid": "Q10729872",
+          "count": 1
+        },
+        {
+          "qid": "Q7705274",
+          "count": 1
+        },
+        {
+          "qid": "Q132510",
+          "count": 1
+        },
+        {
+          "qid": "Q194195",
+          "count": 1
+        },
+        {
+          "qid": "Q1456873",
+          "count": 1
+        },
+        {
+          "qid": "Q140315050",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q12042110",
+          "count": 1
+        },
+        {
+          "qid": "Q7400500",
+          "count": 1
+        },
+        {
+          "qid": "Q24354",
+          "count": 1
+        },
+        {
+          "qid": "Q860861",
+          "count": 1
+        },
+        {
+          "qid": "Q12338050",
+          "count": 1
+        },
+        {
+          "qid": "Q13402009",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q897403",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q1501",
+          "count": 1
+        },
+        {
+          "qid": "Q11271835",
+          "count": 1
+        },
+        {
+          "qid": "Q174844",
+          "count": 1
+        },
+        {
+          "qid": "Q200250",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1363",
+        "name": "Tripura",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 43,
+        "accepted": 3,
+        "rejected": 40,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 32,
+          "below the tourism-significance threshold for its category": 5,
+          "class not in the tourism allowlist": 2,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 2,
+          "heritage": 1
+        },
+        "tier1": 2,
+        "needsReview": 1,
+        "significance": {
+          "heritage": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Pilak, Tripura",
+                "score": 4
+              }
+            ]
+          },
+          "museum": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Tripura Government Museum",
+                "score": 0
+              }
+            ]
+          },
+          "religious": {
+            "retain": 1,
+            "review": 1,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Chaturdasha Temple",
+                "score": 4
+              },
+              {
+                "name": "Kasbeswari Kali Mata",
+                "score": 4
+              },
+              {
+                "name": "Lakshmi Narayan Temple, Agartala",
+                "score": 6
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1437",
+        "name": "Rajasthan",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 420,
+        "accepted": 102,
+        "rejected": 318,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 230,
+          "class not in the tourism allowlist": 40,
+          "below the tourism-significance threshold for its category": 46,
+          "coordinates outside India": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 46,
+          "religious": 25,
+          "museum": 5,
+          "wildlife": 11,
+          "nature": 12,
+          "beach": 1,
+          "adventure": 1,
+          "hill-station": 1
+        },
+        "tier1": 39,
+        "needsReview": 16,
+        "significance": {
+          "heritage": {
+            "retain": 38,
+            "review": 8,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Juna Mahal, Dungarpur",
+                "score": 4
+              },
+              {
+                "name": "Udai Bilas Palace",
+                "score": 2
+              },
+              {
+                "name": "Umed Bhawan Palace",
+                "score": 4
+              },
+              {
+                "name": "Hindaun Fort",
+                "score": 4
+              },
+              {
+                "name": "Birkha Bawari",
+                "score": 4
+              }
+            ]
+          },
+          "nature": {
+            "retain": 10,
+            "review": 2,
+            "exclude": 9,
+            "excludedExamples": [
+              {
+                "name": "Gaib Sagar Lake",
+                "score": 4
+              },
+              {
+                "name": "Kishore Sagar Talab",
+                "score": 2
+              },
+              {
+                "name": "City Park, Jaipur",
+                "score": 4
+              },
+              {
+                "name": "Rao Jodha Desert Rock Park",
+                "score": 4
+              },
+              {
+                "name": "Siliserh Lake",
+                "score": 4
+              }
+            ]
+          },
+          "religious": {
+            "retain": 22,
+            "review": 3,
+            "exclude": 25,
+            "excludedExamples": [
+              {
+                "name": "Mehandipur Balaji Temple",
+                "score": 8
+              },
+              {
+                "name": "Ladnu Jain temple",
+                "score": 2
+              },
+              {
+                "name": "Kaila devi",
+                "score": 6
+              },
+              {
+                "name": "Kalika Mata Temple",
+                "score": 10
+              },
+              {
+                "name": "Keshav Rai Temple",
+                "score": 2
+              }
+            ]
+          },
+          "museum": {
+            "retain": 4,
+            "review": 1,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Amrapali Museum",
+                "score": 4
+              },
+              {
+                "name": "Shilpgram",
+                "score": 0
+              },
+              {
+                "name": "Anokhi Museum of Hand Printing",
+                "score": 2
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 11,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "beach": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "adventure": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q695850",
+          "count": 3
+        },
+        {
+          "qid": "Q41176",
+          "count": 3
+        },
+        {
+          "qid": "Q16887380",
+          "count": 2
+        },
+        {
+          "qid": "Q288514",
+          "count": 2
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q811979",
+          "count": 2
+        },
+        {
+          "qid": "Q122987735",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q321053",
+          "count": 2
+        },
+        {
+          "qid": "Q1497364",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q2221906",
           "count": 1
         },
         {
@@ -109,8 +5830,1755 @@
           "count": 1
         },
         {
+          "qid": "Q125907350",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q134447",
+          "count": 1
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q1003207",
+          "count": 1
+        },
+        {
+          "qid": "Q245016",
+          "count": 1
+        },
+        {
+          "qid": "Q4439311",
+          "count": 1
+        },
+        {
+          "qid": "Q12518",
+          "count": 1
+        },
+        {
+          "qid": "Q56190453",
+          "count": 1
+        },
+        {
+          "qid": "Q7882520",
+          "count": 1
+        },
+        {
+          "qid": "Q936941",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q194356",
+          "count": 1
+        },
+        {
+          "qid": "Q2897627",
+          "count": 1
+        },
+        {
+          "qid": "Q81103",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q41253",
+          "count": 1
+        },
+        {
+          "qid": "Q132241",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1445",
+        "name": "Tamil Nadu",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1406,
+        "accepted": 166,
+        "rejected": 1240,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 717,
+          "below the tourism-significance threshold for its category": 410,
+          "class not in the tourism allowlist": 112,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 64,
+          "museum": 12,
+          "hill-station": 5,
+          "heritage": 35,
+          "nature": 25,
+          "wildlife": 19,
+          "beach": 6
+        },
+        "tier1": 72,
+        "needsReview": 35,
+        "significance": {
+          "religious": {
+            "retain": 49,
+            "review": 15,
+            "exclude": 385,
+            "excludedExamples": [
+              {
+                "name": "Ringeltaube Vethamonikam Memorial Church, Mylaudy",
+                "score": 4
+              },
+              {
+                "name": "Samayapuram Mariamman Temple",
+                "score": 10
+              },
+              {
+                "name": "Thiruvadigai Temple, Panruti",
+                "score": 10
+              },
+              {
+                "name": "Our Lady Of Refuge Church, Elathagiri",
+                "score": 0
+              },
+              {
+                "name": "St. Antony's Church, Sundampatti",
+                "score": 0
+              }
+            ]
+          },
+          "museum": {
+            "retain": 8,
+            "review": 4,
+            "exclude": 5,
+            "excludedExamples": [
+              {
+                "name": "Gedee Car Museum",
+                "score": 4
+              },
+              {
+                "name": "Anna Science Centre",
+                "score": 2
+              },
+              {
+                "name": "tharangambadi maritime museum",
+                "score": 4
+              },
+              {
+                "name": "National Art Gallery, Chennai",
+                "score": 4
+              },
+              {
+                "name": "Palai park",
+                "score": 4
+              }
+            ]
+          },
+          "hill-station": {
+            "retain": 5,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 28,
+            "review": 7,
+            "exclude": 8,
+            "excludedExamples": [
+              {
+                "name": "Dr. A.P.J. Abdul Kalam Memorial",
+                "score": 4
+              },
+              {
+                "name": "Mahabalipuram Lighthouse",
+                "score": 4
+              },
+              {
+                "name": "Kenilworth Fort",
+                "score": 4
+              },
+              {
+                "name": "Anchettidurgam",
+                "score": 2
+              },
+              {
+                "name": "Karl Schmidt Memorial",
+                "score": 4
+              }
+            ]
+          },
+          "nature": {
+            "retain": 18,
+            "review": 7,
+            "exclude": 12,
+            "excludedExamples": [
+              {
+                "name": "Semmozhi Poonga",
+                "score": 4
+              },
+              {
+                "name": "Silver Cascade Falls",
+                "score": 2
+              },
+              {
+                "name": "Anna Nagar Tower Park",
+                "score": 4
+              },
+              {
+                "name": "Kurumbapatti Zoological Park",
+                "score": 4
+              },
+              {
+                "name": "Dr. Annie Besant Park",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 18,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "beach": {
+            "retain": 5,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q41176",
+          "count": 10
+        },
+        {
+          "qid": "Q811979",
+          "count": 8
+        },
+        {
+          "qid": "Q122987736",
+          "count": 4
+        },
+        {
+          "qid": "Q494829",
+          "count": 4
+        },
+        {
+          "qid": "Q1254933",
+          "count": 3
+        },
+        {
+          "qid": "Q123009250",
+          "count": 3
+        },
+        {
+          "qid": "Q4927168",
+          "count": 3
+        },
+        {
+          "qid": "Q54375510",
+          "count": 3
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q167346",
+          "count": 2
+        },
+        {
+          "qid": "Q7130304",
+          "count": 2
+        },
+        {
+          "qid": "Q6981985",
+          "count": 2
+        },
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q3497167",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q6017969",
+          "count": 2
+        },
+        {
+          "qid": "Q860861",
+          "count": 2
+        },
+        {
+          "qid": "Q537127",
+          "count": 2
+        },
+        {
+          "qid": "Q27193297",
+          "count": 1
+        },
+        {
+          "qid": "Q1530022",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q868580",
+          "count": 1
+        },
+        {
+          "qid": "Q494978",
+          "count": 1
+        },
+        {
+          "qid": "Q5503",
+          "count": 1
+        },
+        {
+          "qid": "Q31374404",
+          "count": 1
+        },
+        {
+          "qid": "Q1210334",
+          "count": 1
+        },
+        {
+          "qid": "Q1429218",
+          "count": 1
+        },
+        {
+          "qid": "Q158218",
+          "count": 1
+        },
+        {
+          "qid": "Q3397519",
+          "count": 1
+        },
+        {
+          "qid": "Q1021645",
+          "count": 1
+        },
+        {
+          "qid": "Q11303",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q573344",
+          "count": 1
+        },
+        {
+          "qid": "Q269949",
+          "count": 1
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q173387",
+          "count": 1
+        },
+        {
+          "qid": "Q29553",
+          "count": 1
+        },
+        {
+          "qid": "Q1003207",
+          "count": 1
+        },
+        {
+          "qid": "Q175185",
+          "count": 1
+        },
+        {
+          "qid": "Q241045",
+          "count": 1
+        },
+        {
+          "qid": "Q688615",
+          "count": 1
+        },
+        {
+          "qid": "Q124339662",
+          "count": 1
+        },
+        {
+          "qid": "Q687312",
+          "count": 1
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q56697283",
+          "count": 1
+        },
+        {
+          "qid": "Q3308336",
+          "count": 1
+        },
+        {
+          "qid": "Q184356",
+          "count": 1
+        },
+        {
+          "qid": "Q29583236",
+          "count": 1
+        },
+        {
+          "qid": "Q1377182",
+          "count": 1
+        },
+        {
+          "qid": "Q11483816",
+          "count": 1
+        },
+        {
+          "qid": "Q868557",
+          "count": 1
+        },
+        {
+          "qid": "Q5151",
+          "count": 1
+        },
+        {
+          "qid": "Q125450892",
+          "count": 1
+        },
+        {
+          "qid": "Q13380226",
+          "count": 1
+        },
+        {
+          "qid": "Q1068842",
+          "count": 1
+        },
+        {
+          "qid": "Q474",
+          "count": 1
+        },
+        {
+          "qid": "Q12284",
+          "count": 1
+        },
+        {
+          "qid": "Q383092",
+          "count": 1
+        },
+        {
+          "qid": "Q23002054",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q41487",
+          "count": 1
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q1378975",
+          "count": 1
+        },
+        {
+          "qid": "Q372690",
+          "count": 1
+        },
+        {
+          "qid": "Q988108",
+          "count": 1
+        },
+        {
+          "qid": "Q1622062",
+          "count": 1
+        },
+        {
+          "qid": "Q1321960",
+          "count": 1
+        },
+        {
+          "qid": "Q899514",
+          "count": 1
+        },
+        {
+          "qid": "Q61443591",
+          "count": 1
+        },
+        {
+          "qid": "Q194356",
+          "count": 1
+        },
+        {
+          "qid": "Q1143635",
+          "count": 1
+        },
+        {
+          "qid": "Q1304276",
+          "count": 1
+        },
+        {
+          "qid": "Q112684326",
+          "count": 1
+        },
+        {
+          "qid": "Q2338524",
+          "count": 1
+        },
+        {
+          "qid": "Q13406463",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q1138671",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q17015796",
+          "count": 1
+        },
+        {
+          "qid": "Q917182",
+          "count": 1
+        },
+        {
+          "qid": "Q132510",
+          "count": 1
+        },
+        {
+          "qid": "Q40357",
+          "count": 1
+        },
+        {
+          "qid": "Q283202",
+          "count": 1
+        },
+        {
+          "qid": "Q557206",
+          "count": 1
+        },
+        {
+          "qid": "Q75520",
+          "count": 1
+        },
+        {
+          "qid": "Q385378",
+          "count": 1
+        },
+        {
+          "qid": "Q7698769",
+          "count": 1
+        },
+        {
+          "qid": "Q134447",
+          "count": 1
+        },
+        {
+          "qid": "Q11271835",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        },
+        {
+          "qid": "Q745456",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1498",
+        "name": "Uttar Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 555,
+        "accepted": 106,
+        "rejected": 449,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 329,
+          "class not in the tourism allowlist": 48,
+          "below the tourism-significance threshold for its category": 65,
+          "no usable name": 6,
+          "coordinates outside India": 1
+        },
+        "byCategory": {
+          "wildlife": 11,
+          "nature": 6,
+          "heritage": 45,
+          "religious": 36,
+          "museum": 8
+        },
+        "tier1": 53,
+        "needsReview": 35,
+        "significance": {
+          "wildlife": {
+            "retain": 10,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 4,
+            "review": 2,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Son View Point",
+                "score": 0
+              },
+              {
+                "name": "Musa Bagh",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 20,
+            "review": 16,
+            "exclude": 58,
+            "excludedExamples": [
+              {
+                "name": "Sacred Heart Church",
+                "score": 2
+              },
+              {
+                "name": "Vahelna Jain temple",
+                "score": 2
+              },
+              {
+                "name": "Śrī Rādhā Rānī Temple",
+                "score": 12
+              },
+              {
+                "name": "Sarnath Jain Tirth",
+                "score": 2
+              },
+              {
+                "name": "Shobhnath temple",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 29,
+            "review": 16,
+            "exclude": 4,
+            "excludedExamples": [
+              {
+                "name": "Mirzapur Clock Tower",
+                "score": 4
+              },
+              {
+                "name": "Tomb of Sirhindi Begum",
+                "score": 2
+              },
+              {
+                "name": "Rani Mahal",
+                "score": 2
+              },
+              {
+                "name": "Sauripura",
+                "score": 4
+              }
+            ]
+          },
+          "museum": {
+            "retain": 8,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Rashtriya Dalit Prerna Sthal and Green Garden",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q57178953",
+          "count": 4
+        },
+        {
+          "qid": "Q41176",
+          "count": 4
+        },
+        {
+          "qid": "Q3351682",
+          "count": 4
+        },
+        {
+          "qid": "Q5503",
+          "count": 2
+        },
+        {
+          "qid": "Q29052406",
+          "count": 1
+        },
+        {
+          "qid": "Q97148172",
+          "count": 1
+        },
+        {
+          "qid": "Q134447",
+          "count": 1
+        },
+        {
+          "qid": "Q24398318",
+          "count": 1
+        },
+        {
+          "qid": "Q3199915",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q350495",
+          "count": 1
+        },
+        {
+          "qid": "Q44665966",
+          "count": 1
+        },
+        {
+          "qid": "Q1081138",
+          "count": 1
+        },
+        {
+          "qid": "Q125907346",
+          "count": 1
+        },
+        {
+          "qid": "Q141140",
+          "count": 1
+        },
+        {
+          "qid": "Q2338524",
+          "count": 1
+        },
+        {
+          "qid": "Q11303",
+          "count": 1
+        },
+        {
+          "qid": "Q3660535",
+          "count": 1
+        },
+        {
+          "qid": "Q1620908",
+          "count": 1
+        },
+        {
+          "qid": "Q122987742",
+          "count": 1
+        },
+        {
+          "qid": "Q194195",
+          "count": 1
+        },
+        {
+          "qid": "Q740326",
+          "count": 1
+        },
+        {
+          "qid": "Q12284",
+          "count": 1
+        },
+        {
+          "qid": "Q1497364",
+          "count": 1
+        },
+        {
           "qid": "Q2551525",
           "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q695850",
+          "count": 1
+        },
+        {
+          "qid": "Q83405",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q811430",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q56061",
+          "count": 1
+        },
+        {
+          "qid": "Q96382832",
+          "count": 1
+        },
+        {
+          "qid": "Q110848334",
+          "count": 1
+        },
+        {
+          "qid": "Q6636777",
+          "count": 1
+        },
+        {
+          "qid": "Q3631092",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        },
+        {
+          "qid": "Q3579101",
+          "count": 1
+        },
+        {
+          "qid": "Q902814",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q4858146",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1499",
+        "name": "Uttarakhand",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 244,
+        "accepted": 50,
+        "rejected": 194,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 131,
+          "class not in the tourism allowlist": 25,
+          "below the tourism-significance threshold for its category": 37,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 25,
+          "adventure": 1,
+          "religious": 10,
+          "wildlife": 10,
+          "heritage": 2,
+          "hill-station": 2
+        },
+        "tier1": 9,
+        "needsReview": 8,
+        "significance": {
+          "nature": {
+            "retain": 24,
+            "review": 1,
+            "exclude": 14,
+            "excludedExamples": [
+              {
+                "name": "Kharchakund",
+                "score": 6
+              },
+              {
+                "name": "Bhrigupanth",
+                "score": 4
+              },
+              {
+                "name": "Janhukut",
+                "score": 6
+              },
+              {
+                "name": "Chandrashila",
+                "score": 6
+              },
+              {
+                "name": "Satopanth Tal",
+                "score": 6
+              }
+            ]
+          },
+          "adventure": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 5,
+            "review": 5,
+            "exclude": 21,
+            "excludedExamples": [
+              {
+                "name": "Neelkanth Mahadev Temple",
+                "score": 10
+              },
+              {
+                "name": "Kainchi Dham",
+                "score": 10
+              },
+              {
+                "name": "Moteshwar Mahadev",
+                "score": 2
+              },
+              {
+                "name": "Kalinka, Pauri Garhwal",
+                "score": 2
+              },
+              {
+                "name": "Raghunathji Temple, Devprayag",
+                "score": 6
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 1,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Adi Badri temples",
+                "score": 4
+              },
+              {
+                "name": "Khalanga War Memorial",
+                "score": 4
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 10,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "hill-station": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q57178953",
+          "count": 6
+        },
+        {
+          "qid": "Q1664720",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q350495",
+          "count": 2
+        },
+        {
+          "qid": "Q8065",
+          "count": 1
+        },
+        {
+          "qid": "Q8068",
+          "count": 1
+        },
+        {
+          "qid": "Q1190554",
+          "count": 1
+        },
+        {
+          "qid": "Q870545",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q1062138",
+          "count": 1
+        },
+        {
+          "qid": "Q35273",
+          "count": 1
+        },
+        {
+          "qid": "Q12284",
+          "count": 1
+        },
+        {
+          "qid": "Q917182",
+          "count": 1
+        },
+        {
+          "qid": "Q41176",
+          "count": 1
+        },
+        {
+          "qid": "Q423208",
+          "count": 1
+        },
+        {
+          "qid": "Q122987741",
+          "count": 1
+        },
+        {
+          "qid": "Q1244922",
+          "count": 1
+        },
+        {
+          "qid": "Q339353",
+          "count": 1
+        },
+        {
+          "qid": "Q11902693",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q4588528",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1502",
+        "name": "Mizoram",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 41,
+        "accepted": 6,
+        "rejected": 35,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 29,
+          "below the tourism-significance threshold for its category": 4,
+          "class not in the tourism allowlist": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 3,
+          "museum": 1,
+          "wildlife": 1,
+          "heritage": 1
+        },
+        "tier1": 0,
+        "needsReview": 2,
+        "significance": {
+          "nature": {
+            "retain": 1,
+            "review": 2,
+            "exclude": 2,
+            "excludedExamples": [
+              {
+                "name": "Mukhra Thuthai haphong",
+                "score": 4
+              },
+              {
+                "name": "Hmuifang",
+                "score": 6
+              }
+            ]
+          },
+          "religious": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Solomon's Temple, Aizawl Mizoram, India",
+                "score": 6
+              }
+            ]
+          },
+          "museum": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Mizo Hlakungpui Mual",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1076486",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1505",
+        "name": "Sikkim",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 79,
+        "accepted": 24,
+        "rejected": 55,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 33,
+          "below the tourism-significance threshold for its category": 19,
+          "class not in the tourism allowlist": 2,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 2,
+          "religious": 3,
+          "wildlife": 4,
+          "nature": 15
+        },
+        "tier1": 4,
+        "needsReview": 4,
+        "significance": {
+          "nature": {
+            "retain": 12,
+            "review": 3,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Mount Frey",
+                "score": 0
+              },
+              {
+                "name": "Banjhakri falls and park",
+                "score": 6
+              },
+              {
+                "name": "Sanglaphu",
+                "score": 4
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 16,
+            "excludedExamples": [
+              {
+                "name": "Tendong Gumpa",
+                "score": 2
+              },
+              {
+                "name": "Rinchenpong Monastery",
+                "score": 4
+              },
+              {
+                "name": "Shri Viswa Vinayaka Mandir Rhenock",
+                "score": 0
+              },
+              {
+                "name": "Enchey Monastery",
+                "score": 6
+              },
+              {
+                "name": "Hanuman Tok",
+                "score": 8
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 4,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1139682",
+          "count": 1
+        },
+        {
+          "qid": "Q27916659",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1599",
+        "name": "Nagaland",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 36,
+        "accepted": 1,
+        "rejected": 35,
+        "byReason": {
+          "below the tourism-significance threshold for its category": 7,
+          "excluded class (settlement, infrastructure, institution)": 27,
+          "class not in the tourism allowlist": 1
+        },
+        "byCategory": {
+          "heritage": 1
+        },
+        "tier1": 1,
+        "needsReview": 0,
+        "significance": {
+          "religious": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 6,
+            "excludedExamples": [
+              {
+                "name": "Jain Temple Kohima",
+                "score": 4
+              },
+              {
+                "name": "Dimapur Jain Temple",
+                "score": 2
+              },
+              {
+                "name": "Sumi Baptist Church",
+                "score": 2
+              },
+              {
+                "name": "Dimapur Kalibari",
+                "score": 6
+              },
+              {
+                "name": "Mary Help of Christians Cathedral, Kohima",
+                "score": 10
+              }
+            ]
+          },
+          "nature": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Dzüko Valley",
+                "score": 6
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q14750991",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q22048",
+        "name": "Odisha",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 321,
+        "accepted": 64,
+        "rejected": 257,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 181,
+          "below the tourism-significance threshold for its category": 64,
+          "class not in the tourism allowlist": 11,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 30,
+          "beach": 3,
+          "nature": 14,
+          "heritage": 12,
+          "wildlife": 3,
+          "museum": 2
+        },
+        "tier1": 27,
+        "needsReview": 15,
+        "significance": {
+          "religious": {
+            "retain": 24,
+            "review": 6,
+            "exclude": 61,
+            "excludedExamples": [
+              {
+                "name": "Subai Jain temples",
+                "score": 2
+              },
+              {
+                "name": "Maa Samleswari Temple",
+                "score": 4
+              },
+              {
+                "name": "Samaleswari Temple",
+                "score": 8
+              },
+              {
+                "name": "Jagannath Temple, Angul",
+                "score": 0
+              },
+              {
+                "name": "Kalijai",
+                "score": 4
+              }
+            ]
+          },
+          "beach": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "nature": {
+            "retain": 10,
+            "review": 4,
+            "exclude": 3,
+            "excludedExamples": [
+              {
+                "name": "Gandahati Waterfall",
+                "score": 4
+              },
+              {
+                "name": "Devagiri hill",
+                "score": 6
+              },
+              {
+                "name": "JRD Tata Jubilee Park",
+                "score": 2
+              }
+            ]
+          },
+          "heritage": {
+            "retain": 7,
+            "review": 5,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "wildlife": {
+            "retain": 3,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 2,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q11396408",
+          "count": 1
+        },
+        {
+          "qid": "Q24398318",
+          "count": 1
+        },
+        {
+          "qid": "Q1046088",
+          "count": 1
+        },
+        {
+          "qid": "Q5783996",
+          "count": 1
+        },
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q165862",
+          "count": 1
+        },
+        {
+          "qid": "Q2641653",
+          "count": 1
+        },
+        {
+          "qid": "Q54375487",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q41176",
+          "count": 1
+        },
+        {
+          "qid": "Q7698769",
+          "count": 1
+        },
+        {
+          "qid": "Q811979",
+          "count": 1
+        },
+        {
+          "qid": "Q860861",
+          "count": 1
+        },
+        {
+          "qid": "Q44782",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q22424",
+        "name": "Punjab",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 217,
+        "accepted": 24,
+        "rejected": 193,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 154,
+          "below the tourism-significance threshold for its category": 22,
+          "class not in the tourism allowlist": 16,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "heritage": 11,
+          "religious": 5,
+          "museum": 7,
+          "nature": 1
+        },
+        "tier1": 8,
+        "needsReview": 6,
+        "significance": {
+          "heritage": {
+            "retain": 9,
+            "review": 2,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Qila Mubarak, Faridkot",
+                "score": 0
+              }
+            ]
+          },
+          "nature": {
+            "retain": 1,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Ram Bagh",
+                "score": 2
+              }
+            ]
+          },
+          "religious": {
+            "retain": 3,
+            "review": 2,
+            "exclude": 19,
+            "excludedExamples": [
+              {
+                "name": "Shanaleshwara Swayambhu Temple",
+                "score": 4
+              },
+              {
+                "name": "Anwaar Mosque",
+                "score": 6
+              },
+              {
+                "name": "Gurdwara Sri Ber Sahib",
+                "score": 4
+              },
+              {
+                "name": "Gurdwara Patalpuri Sahib",
+                "score": 4
+              },
+              {
+                "name": "Ram Teerath",
+                "score": 10
+              }
+            ]
+          },
+          "museum": {
+            "retain": 5,
+            "review": 2,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Khanda Museum",
+                "score": 4
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q200250",
+          "count": 2
+        },
+        {
+          "qid": "Q1244922",
+          "count": 2
+        },
+        {
+          "qid": "Q4316623",
+          "count": 2
+        },
+        {
+          "qid": "Q57178953",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q2416723",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        },
+        {
+          "qid": "Q56061",
+          "count": 1
+        },
+        {
+          "qid": "Q1143635",
+          "count": 1
+        },
+        {
+          "qid": "Q256020",
+          "count": 1
+        },
+        {
+          "qid": "Q2319498",
+          "count": 1
+        },
+        {
+          "qid": "Q178561",
+          "count": 1
+        },
+        {
+          "qid": "Q11166728",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q186347",
+          "count": 1
+        },
+        {
+          "qid": "Q358",
+          "count": 1
+        },
+        {
+          "qid": "Q15275719",
+          "count": 1
+        },
+        {
+          "qid": "Q2627975",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q26927",
+        "name": "Lakshadweep",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 13,
+        "accepted": 7,
+        "rejected": 6,
+        "byReason": {
+          "class not in the tourism allowlist": 2,
+          "below the tourism-significance threshold for its category": 1,
+          "excluded class (settlement, infrastructure, institution)": 2,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "beach": 7
+        },
+        "tier1": 0,
+        "needsReview": 0,
+        "significance": {
+          "beach": {
+            "retain": 7,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Minicoy Island Lighthouse",
+                "score": 2
+              }
+            ]
+          }
+        }
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1402592",
+          "count": 2
         }
       ]
     },
@@ -124,22 +7592,59 @@
       "incomplete": false,
       "stats": {
         "raw": 41,
-        "accepted": 31,
-        "rejected": 10,
+        "accepted": 30,
+        "rejected": 11,
         "byReason": {
+          "below the tourism-significance threshold for its category": 1,
           "class not in the tourism allowlist": 5,
           "excluded class (settlement, infrastructure, institution)": 4,
           "the region entity itself": 1
         },
         "byCategory": {
-          "wildlife": 8,
           "beach": 20,
+          "wildlife": 8,
           "heritage": 1,
-          "museum": 1,
-          "religious": 1
+          "museum": 1
         },
         "tier1": 2,
-        "needsReview": 3
+        "needsReview": 3,
+        "significance": {
+          "beach": {
+            "retain": 19,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "religious": {
+            "retain": 0,
+            "review": 0,
+            "exclude": 1,
+            "excludedExamples": [
+              {
+                "name": "Sri Vetrimalai Murugan Temple",
+                "score": 6
+              }
+            ]
+          },
+          "wildlife": {
+            "retain": 8,
+            "review": 0,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "heritage": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          },
+          "museum": {
+            "retain": 0,
+            "review": 1,
+            "exclude": 0,
+            "excludedExamples": []
+          }
+        }
       },
       "unrecognisedClasses": [
         {

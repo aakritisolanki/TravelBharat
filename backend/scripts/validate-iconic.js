@@ -18,7 +18,13 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
-import { ICONIC_BY_REGION, ICONIC_COUNT, MissCause, matchesIconic } from '../src/import/iconic.js';
+import {
+  ICONIC_BY_REGION,
+  ICONIC_COUNT,
+  CITY_LEVEL,
+  MissCause,
+  matchesIconic,
+} from '../src/import/iconic.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const GENERATED = path.join(here, '../src/seeds/generated');
@@ -93,10 +99,19 @@ async function main() {
         continue;
       }
 
-      // Not kept — was it seen at all? The rejection log tells us which gate
-      // stopped it, which is the difference between a taxonomy gap and a query
-      // that never returned the entity.
-      const rejection = rejected.find((r) => matchesIconic(pattern, r.name));
+      /**
+       * Not kept — was it seen at all? The rejection log says which gate
+       * stopped it, which is the difference between a taxonomy gap and a query
+       * that never returned the entity.
+       *
+       * The SHORTEST matching name is chosen, not the first. Searching Bihar
+       * for "Rajgir" matches both "Rajgir" and "Rajgir railway station"; taking
+       * whichever happened to be logged first attributed the miss to the
+       * station and hid the real cause.
+       */
+      const rejection = rejected
+        .filter((r) => matchesIconic(pattern, r.name))
+        .sort((a, b) => (a.name?.length ?? 0) - (b.name?.length ?? 0))[0];
       const cause = rejection
         ? (RejectionToCause[rejection.reason] ?? MissCause.UNKNOWN)
         : MissCause.QUERY;
@@ -112,16 +127,31 @@ async function main() {
     }
   }
 
-  const misses = results.filter((r) => !r.found);
-  const rate = misses.length / ICONIC_COUNT;
+  /**
+   * City-layer entries are separated before the rate is computed. They are not
+   * destination-pipeline failures — rejecting a whole town as a "destination"
+   * is the settlement rule working correctly — but they are still owed, so
+   * they are reported rather than dropped.
+   */
+  const cityLayer = results.filter((r) => !r.found && CITY_LEVEL.has(r.pattern));
+  const misses = results.filter((r) => !r.found && !CITY_LEVEL.has(r.pattern));
+  const scored = ICONIC_COUNT - cityLayer.length;
+  const rate = misses.length / scored;
 
   console.log('='.repeat(78));
   console.log('ICONIC DESTINATION SANITY CHECK');
   console.log('='.repeat(78));
   console.log(`  reference entries : ${ICONIC_COUNT} across ${Object.keys(ICONIC_BY_REGION).length} regions`);
-  console.log(`  found             : ${ICONIC_COUNT - misses.length}`);
+  console.log(`  city-layer        : ${cityLayer.length}  (owed to the city layer, not scored here)`);
+  console.log(`  scored            : ${scored}`);
+  console.log(`  found             : ${scored - misses.length}`);
   console.log(`  missing           : ${misses.length}  (${(rate * 100).toFixed(1)}%)`);
   console.log(`  tolerance         : ${(TOLERANCE * 100).toFixed(0)}%`);
+
+  if (cityLayer.length > 0) {
+    console.log('\n  Awaiting the city layer:');
+    console.log(`    ${cityLayer.map((c) => c.pattern.split('|')[0]).join(', ')}`);
+  }
 
   if (misses.length > 0) {
     console.log(`\n${'='.repeat(78)}`);

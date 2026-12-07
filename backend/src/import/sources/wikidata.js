@@ -128,7 +128,7 @@ export async function fetchDistricts(regionQid) {
  * — simply fell outside the window. Deterministic ordering plus OFFSET paging
  * is what guarantees the whole region is seen.
  */
-function candidatesQuery(areaQid, limit, offset) {
+export function candidatesQuery(areaQid, limit, offset) {
   return `
     SELECT ?item ?itemLabel ?coord ?image ?article ?type ?parent ?designationLabel ?sitelinks WHERE {
       ?item wdt:P131* wd:${areaQid} ;

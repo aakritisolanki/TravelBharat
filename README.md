@@ -184,6 +184,32 @@ Backend-only (run from `backend/`):
 | `npm run seed:fresh` | Drop content collections and re-seed. Never deletes the admin user |
 | `npm run db:verify` | Data integrity report: referential integrity, counter accuracy, index presence, content-quality and image-attribution invariants. Exits non-zero on failure |
 | `npm run images:fetch` | Re-fetch destination photographs from Wikimedia into `seeds/data/images.json` |
+| `npm run images:ingest` | Download every source image once and store it under our own control |
+
+### National data pipeline
+
+Covering all 28 states and 8 union territories is a curation problem, not a scraping one, so
+it runs as a sequence of auditable stages. Every stage writes to `src/seeds/generated/` and
+**none of them touch the database**.
+
+| Command | Stage |
+|---|---|
+| `npm run import:dry-run` | Discover and curate candidates for all 36 regions. Writes the coverage report, the candidate list, and every rejection with its reason |
+| `npm run taxonomy:resolve` | Walk unrecognised Wikidata classes up the `P279` subclass chain and inherit the nearest accepted category. Output is committed, so imports stay offline and deterministic |
+| `npm run validate:iconic` | Check the run against a per-region list of well-known destinations, attributing each miss to a cause. Exits non-zero past the tolerance |
+| `npm run import:enrich` | Fetch descriptions and article images for every candidate |
+
+Two rules hold throughout. **Nothing is invented**: descriptions are quoted from Wikipedia
+with source, licence and retrieval date attached, and a record with no available extract is
+flagged for a human rather than given plausible-sounding prose. And **discovered is not
+verified**: the pipeline produces candidates that are neither `verified` nor `published`
+until a human reviews them in the admin interface.
+
+`validate:iconic` exists because a missing landmark is a symptom, not an incident. When
+Meenakshi, the Shore Temple and Srirangam disappeared together, the cause was a SPARQL
+`LIMIT` counting rows instead of entities and silently truncating every large region — one
+query bug behind twelve missing temples. Fix the mechanism the check points at; do not add
+the missing record by hand.
 
 ### Photography and attribution
 

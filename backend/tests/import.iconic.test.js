@@ -1,6 +1,56 @@
 import { describe, it, expect } from 'vitest';
 import { ICONIC_BY_REGION, ICONIC_COUNT, matchesIconic } from '../src/import/iconic.js';
-import { EFFECTIVE_CLASS_TO_CATEGORY, CLASS_TO_CATEGORY, classify } from '../src/import/taxonomy.js';
+import {
+  EFFECTIVE_CLASS_TO_CATEGORY,
+  CLASS_TO_CATEGORY,
+  EXCLUDED_CLASSES,
+  GENERIC_STRUCTURE_CLASSES,
+  classify,
+} from '../src/import/taxonomy.js';
+
+/**
+ * Vague classes must not veto specific ones.
+ *
+ * This has now been the cause of two separate rounds of silently lost
+ * destinations — Goa's beaches, which are also villages, and Bekal Fort, which
+ * is also a building. Both times the vaguer class won and the record vanished
+ * without appearing in any failure count.
+ */
+describe('a generic class never overrides a specific one', () => {
+  it('admits a fort that is also typed as a building', () => {
+    // Bekal Fort: Q41176 building + Q1785071 fort + an ASI designation.
+    const verdict = classify(['Q41176', 'Q1785071'], ['Monument of National Importance']);
+    expect(verdict.included).toBe(true);
+    expect(verdict.category).toBe('heritage');
+  });
+
+  it('admits a temple that is also typed as an architectural structure', () => {
+    const verdict = classify(['Q811979', 'Q842402'], []);
+    expect(verdict.included).toBe(true);
+    expect(verdict.category).toBe('religious');
+  });
+
+  it('still rejects something typed only as a building', () => {
+    expect(classify(['Q41176'], []).included).toBe(false);
+  });
+
+  it('reports a bare building as unrecognised, not excluded', () => {
+    // The distinction matters: "unrecognised" feeds the taxonomy resolver,
+    // "excluded" is a decision that it does not belong.
+    expect(classify(['Q41176'], []).reason).toBe('unrecognised class');
+  });
+
+  it('admits a bare building that carries an official designation', () => {
+    const verdict = classify(['Q41176'], ['World Heritage Site']);
+    expect(verdict.included).toBe(true);
+    expect(verdict.needsCategoryReview).toBe(true);
+  });
+
+  it('never lets a designation admit a railway station', () => {
+    // Hard exclusions remain absolute.
+    expect(classify(['Q55488'], ['Monument of National Importance']).included).toBe(false);
+  });
+});
 
 /**
  * The iconic list is a test oracle, so it needs to be correct itself: a list
@@ -76,6 +126,15 @@ describe('derived class inheritance', () => {
     const known = new Set(Object.values(CLASS_TO_CATEGORY));
     for (const category of Object.values(EFFECTIVE_CLASS_TO_CATEGORY)) {
       expect(known).toContain(category);
+    }
+  });
+
+  it('does not treat a generic structural class as a hard exclusion', () => {
+    // The two lists must stay disjoint. Putting "building" back into
+    // EXCLUDED_CLASSES silently rejects every fort, palace and temple that
+    // Wikidata also happens to type as a building.
+    for (const qid of GENERIC_STRUCTURE_CLASSES) {
+      expect(EXCLUDED_CLASSES.has(qid), `${qid} is both generic and hard-excluded`).toBe(false);
     }
   });
 

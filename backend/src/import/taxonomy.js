@@ -108,10 +108,6 @@ export const EXCLUDED_CLASSES = new Set([
   'Q682943', // cricket field (26)
   'Q39614', // cemetery (29)
 
-  // Generic structures — real attractions always carry a more specific class
-  'Q41176', // building (112)
-  'Q811979', // architectural structure (53)
-
   /**
    * Roots added to stop bad subclass inheritance.
    *
@@ -130,6 +126,27 @@ export const EXCLUDED_CLASSES = new Set([
   'Q4022', // river (297)
   'Q47521', // stream (30)
   'Q158555', // cable-stayed bridge
+]);
+
+/**
+ * Generic structural classes — too vague to admit, too vague to veto.
+ *
+ * These were originally hard exclusions, on the reasoning that a real
+ * attraction always carries a more specific class. The reasoning is sound; the
+ * implementation inverted it. `classify` checks hard exclusions BEFORE looking
+ * for a specific class, so Bekal Fort — typed as both "building" and "fort",
+ * and carrying an ASI Monument of National Importance designation — was
+ * rejected because of the vaguer of its two classes. This is the same conflict
+ * that once removed Goa's beaches for also being villages.
+ *
+ * So they behave like settlements instead: they cannot admit a record on their
+ * own, but they never override a specific tourism class or an official
+ * designation. An item typed ONLY as "building" is still rejected — as
+ * unrecognised rather than excluded, which is the honest description.
+ */
+export const GENERIC_STRUCTURE_CLASSES = new Set([
+  'Q41176', // building (112)
+  'Q811979', // architectural structure (53)
 ]);
 
 /**
@@ -202,6 +219,15 @@ export const CLASS_TO_CATEGORY = {
   Q16970331: 'religious', // stupa
   Q844619: 'religious', // vihara — 6 in Sikkim alone; missed by the first pass
   Q1091037: 'religious', // chorten
+  /**
+   * Found by reviewing what `npm run taxonomy:resolve` could NOT resolve.
+   * These have no accepted ancestor to inherit from, so no amount of subclass
+   * walking would have reached them — they genuinely had to be added by hand.
+   */
+  Q1010155: 'religious', // ghat (14) — Varanasi's ghats are the destination
+  Q2639699: 'religious', // dargah (6) — Ajmer Sharif, Nizamuddin
+  Q34627: 'religious', // synagogue (7) — Kochi's Paradesi synagogue
+  Q466449: 'religious', // ashram (Sri Aurobindo Ashram, Puducherry)
 
   // ----------------------------------------------------------------- Heritage
   Q1785071: 'heritage', // fort (226)
@@ -221,6 +247,10 @@ export const CLASS_TO_CATEGORY = {
   Q58621988: 'heritage', // temple complex — Khajuraho
   Q113150763: 'heritage', // defunct prison — Cellular Jail
   Q10500763: 'museum', // prison museum — Cellular Jail's second class
+  Q179700: 'heritage', // statue (13) — the Statue of Unity, Thiruvalluvar
+  Q853854: 'heritage', // clock tower (10) — the ghantaghar is a town landmark
+  Q39715: 'heritage', // lighthouse (22) — the Ministry of Tourism actively
+  //                     promotes lighthouse tourism; several are ticketed sites
 
   // ------------------------------------------------------------------- Museum
   Q33506: 'museum', // museum (131)
@@ -228,6 +258,7 @@ export const CLASS_TO_CATEGORY = {
   Q1970365: 'museum', // natural history museum
   Q588140: 'museum', // science museum
   Q2772772: 'museum', // military museum
+  Q148319: 'museum', // planetarium (5) — Birla, Nehru
 
   // ----------------------------------------------------------------- Wildlife
   Q473972: 'wildlife', // protected area (115)
@@ -247,6 +278,7 @@ export const CLASS_TO_CATEGORY = {
   Q39816: 'nature', // valley
   Q22746: 'nature', // urban park
   Q291177: 'nature', // rose garden
+  Q1107656: 'nature', // garden (9) — Mughal and botanical gardens
   Q35666: 'nature', // glacier
   Q211302: 'nature', // glacial lake
 
@@ -377,7 +409,11 @@ export function classify(classQids, designations = []) {
 
     // Distinguish "actively excluded" from "simply unknown": the second is a
     // signal that the allowlist may need widening, and is worth reporting.
-    const excluded = qids.filter((q) => SETTLEMENT_CLASSES.has(q));
+    // A bare "building" is unknown, not excluded — reporting it as excluded
+    // would hide the fact that its real class is missing from the source.
+    const excluded = qids.filter(
+      (q) => SETTLEMENT_CLASSES.has(q) && !GENERIC_STRUCTURE_CLASSES.has(q),
+    );
     return {
       included: false,
       reason: excluded.length > 0 ? 'excluded class' : 'unrecognised class',

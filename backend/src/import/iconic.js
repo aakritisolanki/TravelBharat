@@ -70,12 +70,63 @@ export const ICONIC_BY_REGION = {
   'Andaman and Nicobar Islands': ['Cellular Jail', 'Radhanagar', 'Ross Island|Netaji Subhas'],
   Chandigarh: ['Rock Garden', 'Sukhna', 'Capitol Complex'],
   'Dadra and Nagar Haveli and Daman and Diu': ['Diu Fort', 'Vanganga|Jampore', 'St. Paul'],
-  Delhi: ['Qutb|Qutub', 'India Gate', 'Red Fort|Lal Qila', 'Humayun', 'Lotus Temple'],
+  // Keyed exactly as Wikidata labels the region. An earlier version of this
+  // file said "Delhi", which matched nothing and reported all five of the
+  // capital's landmarks as missing.
+  'National Capital Territory of Delhi': [
+    'Qutb|Qutub',
+    'India Gate',
+    'Red Fort|Lal Qila',
+    'Humayun',
+    'Lotus Temple',
+  ],
   'Jammu and Kashmir': ['Dal Lake|Dal', 'Vaishno Devi', 'Gulmarg', 'Shalimar Bagh|Shalimar'],
   Ladakh: ['Pangong', 'Hemis', 'Nubra|Diskit', 'Thiksey|Thikse'],
   Lakshadweep: ['Agatti', 'Bangaram', 'Minicoy', 'Kavaratti'],
   Puducherry: ['Auroville', 'Promenade|Rock Beach', 'Aurobindo'],
 };
+
+/**
+ * Entries that are CITIES OR TOWNS, not individual destinations.
+ *
+ * The catalogue's hierarchy is India → State → City → Destination, so
+ * Rishikesh, Dharamshala, Cherrapunji and Kurukshetra belong at the city layer.
+ * The destination pipeline rejects them on purpose — that is the settlement
+ * exclusion doing its job, not a miss — and importing a whole city as a single
+ * "destination" would corrupt the hierarchy.
+ *
+ * They stay in the list rather than being quietly deleted, because their
+ * absence still needs accounting for: they are the checklist for the city layer,
+ * which the discovery pipeline does not yet populate. `validate:iconic` reports
+ * them separately instead of counting them as failures.
+ */
+export const CITY_LEVEL = new Set([
+  'Ziro',
+  'Rajgir',
+  'Dharamshala',
+  'Shimla',
+  'Manali',
+  'Netarhat',
+  'Cherrapunji|Sohra',
+  'Mawlynnong',
+  'Khonoma',
+  'Kohima',
+  'Aizawl',
+  'Darjeeling',
+  'Ooty|Udhagamandalam',
+  'Rishikesh',
+  'Kurukshetra',
+  'Pinjore',
+  'Deoghar|Baidyanath',
+  'Munnar',
+  'Alappuzha|Alleppey',
+  'Attari',
+  'Anandpur',
+  'Sirpur',
+  'Araku',
+  'Tawang',
+  'Kavaratti',
+]);
 
 /**
  * Cause categories for a missing entry.

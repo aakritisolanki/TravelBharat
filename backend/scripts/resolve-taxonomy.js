@@ -127,6 +127,14 @@ async function fetchLabels(qids) {
   return labels;
 }
 
+async function readJsonOr(path, fallback) {
+  try {
+    return JSON.parse(await readFile(path, 'utf8'));
+  } catch {
+    return fallback;
+  }
+}
+
 async function main() {
   let report;
   try {
@@ -137,6 +145,18 @@ async function main() {
     return;
   }
 
+  /**
+   * Previously derived mappings, carried forward.
+   *
+   * This script is NOT idempotent without this step, and the failure is silent
+   * and destructive: once a class is resolved it stops appearing in the report
+   * as unrecognised, so a second run would find nothing for it and overwrite
+   * the file with only whatever is newly unknown. The first re-run collapsed 68
+   * resolutions to 3 exactly this way.
+   */
+  const existing = await readJsonOr(OUTPUT, { resolved: {} });
+  const carriedForward = existing.resolved ?? {};
+
   const tally = new Map();
   for (const region of report.perRegion ?? []) {
     for (const entry of region.unrecognisedClasses ?? []) {
@@ -144,7 +164,16 @@ async function main() {
     }
   }
 
-  const unknown = [...tally.keys()];
+  /**
+   * A class that has since been added to the hand-written allowlist no longer
+   * needs a derived mapping — the curated entry supersedes it.
+   */
+  for (const qid of Object.keys(carriedForward)) {
+    if (CLASS_TO_CATEGORY[qid] || EXCLUDED_CLASSES.has(qid)) delete carriedForward[qid];
+  }
+
+  const unknown = [...tally.keys()].filter((qid) => !carriedForward[qid]);
+  console.log(`Carried forward from the previous run: ${Object.keys(carriedForward).length}`);
   console.log(`Unrecognised classes observed: ${unknown.length}`);
   if (unknown.length === 0) return;
 
@@ -163,7 +192,7 @@ async function main() {
   }
   console.log('');
 
-  const resolved = {};
+  const resolved = { ...carriedForward };
   const unresolved = [];
 
   for (const qid of unknown) {
