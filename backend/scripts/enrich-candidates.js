@@ -36,6 +36,8 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { dedupeImages } from '../src/import/images.js';
+
 const HERE = dirname(fileURLToPath(import.meta.url));
 const GENERATED = join(HERE, '..', 'src', 'seeds', 'generated');
 
@@ -262,17 +264,20 @@ async function main() {
           : null,
 
         /**
-         * Hero image from Wikidata P18, plus the article's lead image when it
-         * differs. Both are Commons files whose per-file licence is resolved at
-         * ingestion time by `npm run images:ingest` — no licence is guessed here.
+         * Hero image from Wikidata P18, plus the article's lead image.
+         *
+         * Deduplicated by Commons file title rather than by URL: the two
+         * sources usually point at the SAME photograph in different URL forms,
+         * and comparing the strings listed every hero image twice. Licences are
+         * resolved separately by `npm run images:licences` — none is guessed
+         * here.
          */
-        images: [
+        images: dedupeImages([
           ...(candidate.images ?? []),
-          ...(article?.originalImage &&
-          article.originalImage !== candidate.images?.[0]?.commonsUrl
+          ...(article?.originalImage
             ? [{ commonsUrl: article.originalImage, role: 'article-lead' }]
             : []),
-        ],
+        ]),
 
         /**
          * A destination with no description is not publishable. Flagging it is

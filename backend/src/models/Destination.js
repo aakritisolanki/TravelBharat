@@ -86,6 +86,42 @@ const sourceSchema = new Schema(
   {
     label: { type: String, required: true, trim: true, maxlength: 200 },
     url: { type: String, trim: true, maxlength: 500 },
+
+    /**
+     * Which layer the claim came from. Tier 1 is official — a government body,
+     * ASI, UNESCO, a state tourism department. Tier 2 is Wikidata, Tier 3 is
+     * Wikipedia. When two sources disagree the lower tier wins, so the tier has
+     * to be stored rather than inferred from the URL at read time.
+     */
+    tier: { type: Number, enum: [1, 2, 3], default: null },
+    type: { type: String, trim: true, maxlength: 40, default: null },
+
+    /**
+     * When the source was read. A citation without a date cannot be checked
+     * against what the source says today.
+     */
+    accessedAt: { type: Date, default: null },
+  },
+  { _id: false },
+);
+
+/**
+ * Attribution for text quoted from an external source.
+ *
+ * Wikipedia is CC BY-SA 4.0, which REQUIRES naming the source and the licence
+ * and linking back. A description imported without this cannot lawfully be
+ * published, so the fields travel on the record rather than being reconstructed
+ * in the view layer.
+ */
+const descriptionSourceSchema = new Schema(
+  {
+    type: { type: String, trim: true, maxlength: 40 },
+    tier: { type: Number, enum: [1, 2, 3], default: 3 },
+    title: { type: String, trim: true, maxlength: 300 },
+    url: { type: String, trim: true, maxlength: 500 },
+    licence: { type: String, trim: true, maxlength: 60 },
+    licenceUrl: { type: String, trim: true, maxlength: 300 },
+    accessedAt: { type: Date, default: null },
   },
   { _id: false },
 );
@@ -178,6 +214,42 @@ const destinationSchema = new Schema(
     tags: { type: [String], default: [] },
 
     sources: { type: [sourceSchema], default: [] },
+
+    descriptionSource: { type: descriptionSourceSchema, default: null },
+
+    /**
+     * Stable identifiers in the upstream datasets.
+     *
+     * These are what make a re-import an UPDATE rather than a duplicate. Name
+     * matching alone cannot do it: India has many temples sharing a name, and
+     * transliteration varies between runs.
+     */
+    externalIds: {
+      wikidata: { type: String, trim: true, maxlength: 32, default: null },
+      wikipedia: { type: String, trim: true, maxlength: 500, default: null },
+    },
+
+    /** Highest-authority source backing this record. See `sourceSchema.tier`. */
+    sourceTier: { type: Number, enum: [1, 2, 3], default: null },
+
+    /**
+     * Coarse prominence band, NOT a computed popularity score. Only an official
+     * designation promotes a record automatically; everything else stays
+     * 'emerging' until a human decides otherwise. Inventing visitor numbers to
+     * rank destinations is expressly forbidden.
+     */
+    popularity: {
+      type: String,
+      enum: ['popular', 'emerging'],
+      default: 'emerging',
+    },
+
+    /**
+     * Internal curation score from the import pipeline. Orders review queues
+     * and gates admission; never rendered. A "significance: 43" badge would be
+     * meaningless to a visitor and quietly insulting on a place of worship.
+     */
+    tourismScore: { type: Number, default: null, select: false },
 
     /** Content moderation state (PRD §31). */
     verified: { type: Boolean, default: false, index: true },

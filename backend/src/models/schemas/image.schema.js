@@ -45,6 +45,19 @@ export const imageSchema = new Schema(
     credit: { type: String, trim: true, maxlength: 200 },
 
     /**
+     * The author and licence kept SEPARATELY as well as in `credit`.
+     *
+     * `credit` is a display string; these are the facts behind it. Storing only
+     * the rendered line makes the attribution unverifiable — an integrity check
+     * cannot tell "CC BY-SA 4.0" from a typo, and a licence audit would have to
+     * parse prose. The import pipeline refuses to publish an image whose licence
+     * it could not establish, and that decision needs a field to test.
+     */
+    artist: { type: String, trim: true, maxlength: 200 },
+    licence: { type: String, trim: true, maxlength: 60 },
+    licenceUrl: { type: String, trim: true, maxlength: 300 },
+
+    /**
      * Link back to the original file page. Required for correct CC BY / BY-SA
      * attribution, which expects a link to the source alongside the author and
      * licence — a credit string alone does not satisfy those licences.

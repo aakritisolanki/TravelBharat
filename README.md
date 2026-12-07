@@ -198,6 +198,8 @@ it runs as a sequence of auditable stages. Every stage writes to `src/seeds/gene
 | `npm run taxonomy:resolve` | Walk unrecognised Wikidata classes up the `P279` subclass chain and inherit the nearest accepted category. Output is committed, so imports stay offline and deterministic |
 | `npm run validate:iconic` | Check the run against a per-region list of well-known destinations, attributing each miss to a cause. Exits non-zero past the tolerance |
 | `npm run import:enrich` | Fetch descriptions and article images for every candidate |
+| `npm run images:licences` | Resolve each Commons file's author, licence and source page. Files whose licence cannot be established are marked unusable rather than published unattributed |
+| `npm run images:ingest` | Download every usable image once and store it under our own control |
 
 Two rules hold throughout. **Nothing is invented**: descriptions are quoted from Wikipedia
 with source, licence and retrieval date attached, and a record with no available extract is
