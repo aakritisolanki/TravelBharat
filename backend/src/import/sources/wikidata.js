@@ -116,19 +116,60 @@ export async function fetchDistricts(regionQid) {
  * an ASI or UNESCO designation is a Tier 1 confirmation that the place is a
  * recognised destination.
  */
-function candidatesQuery(areaQid, limit) {
+/**
+ * One page of candidates.
+ *
+ * ORDER BY is not cosmetic — it is what makes pagination correct. A bare
+ * `LIMIT` on an unordered SPARQL result returns an ARBITRARY subset, and the
+ * limit counts ROWS rather than entities: an item with three types and two
+ * designations occupies six rows. Tamil Nadu, Kerala, Karnataka, Maharashtra
+ * and Andhra Pradesh all sat at the old 1,500-row ceiling, so each was
+ * silently truncated and major sites — Meenakshi, the Shore Temple, Srirangam
+ * — simply fell outside the window. Deterministic ordering plus OFFSET paging
+ * is what guarantees the whole region is seen.
+ */
+function candidatesQuery(areaQid, limit, offset) {
   return `
-    SELECT ?item ?itemLabel ?coord ?image ?article ?type ?parent ?designationLabel WHERE {
+    SELECT ?item ?itemLabel ?coord ?image ?article ?type ?parent ?designationLabel ?sitelinks WHERE {
       ?item wdt:P131* wd:${areaQid} ;
             wdt:P625 ?coord ;
             wdt:P18 ?image ;
-            wdt:P31 ?type .
+            wdt:P31 ?type ;
+            wikibase:sitelinks ?sitelinks .
       OPTIONAL { ?item wdt:P131 ?parent }
       OPTIONAL { ?item wdt:P1435 ?designation }
       ?article schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> .
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
     }
-    LIMIT ${limit}`;
+    ORDER BY ?item ?type ?designationLabel
+    LIMIT ${limit}
+    OFFSET ${offset}`;
+}
+
+/** Rows per page. Small enough to stay well inside the endpoint's budget. */
+const PAGE_SIZE = 2000;
+/** Safety stop: 40 pages is 80,000 rows, far beyond any Indian region. */
+const MAX_PAGES = 40;
+
+/**
+ * Fetches every page for an area, so nothing is truncated.
+ * Returns the raw bindings; folding happens once, over the complete set.
+ */
+async function fetchAllRows(areaQid, { attempts } = {}) {
+  const rows = [];
+
+  for (let page = 0; page < MAX_PAGES; page += 1) {
+    const data = await sparql(candidatesQuery(areaQid, PAGE_SIZE, page * PAGE_SIZE), { attempts });
+    const batch = data.results.bindings;
+    rows.push(...batch);
+
+    // A short page is the last page.
+    if (batch.length < PAGE_SIZE) return { rows, truncated: false };
+    await sleep(POLITE_DELAY_MS);
+  }
+
+  // Hit the safety stop — report it rather than silently returning a subset.
+  return { rows, truncated: true };
 }
 
 /** Collapses the row-per-type result set into one record per entity. */
@@ -155,6 +196,12 @@ function foldRows(bindings) {
       imageUrl: row.image?.value ?? null,
       articleUrl: row.article?.value ?? null,
       parentQid: row.parent?.value.split('/').pop() ?? null,
+      /**
+       * Number of Wikipedia language editions covering this entity. A strong,
+       * free proxy for significance: a neighbourhood shrine has one, the Taj
+       * Mahal has hundreds. Used by the significance scorer.
+       */
+      sitelinks: Number(row.sitelinks?.value ?? 0),
       types: new Set(type ? [type] : []),
       designations: new Set(designation ? [designation] : []),
     });
@@ -175,14 +222,19 @@ function foldRows(bindings) {
  * signal that the region's data is partial — it must reach the report rather
  * than being mistaken for genuine sparseness.
  */
-export async function discoverRegion(region, { limit = 1500, onProgress } = {}) {
+export async function discoverRegion(region, { onProgress } = {}) {
   const failures = [];
 
   try {
-    const data = await sparql(candidatesQuery(region.qid, limit));
-    const candidates = foldRows(data.results.bindings);
+    const { rows, truncated } = await fetchAllRows(region.qid);
+    const candidates = foldRows(rows);
+
+    if (truncated) {
+      failures.push({ scope: region.name, error: 'hit the page-count safety stop' });
+    }
+
     onProgress?.({ region: region.name, strategy: 'whole-region', found: candidates.length });
-    return { candidates, strategy: 'whole-region', incomplete: false, failures };
+    return { candidates, strategy: 'whole-region', incomplete: truncated, failures };
   } catch (error) {
     if (!(error instanceof SparqlTimeout)) {
       failures.push({ scope: region.name, error: error.message });
@@ -211,8 +263,15 @@ export async function discoverRegion(region, { limit = 1500, onProgress } = {}) 
   for (const district of districts) {
     await sleep(POLITE_DELAY_MS);
     try {
-      const data = await sparql(candidatesQuery(district.qid, 600), { attempts: 2 });
-      for (const record of foldRows(data.results.bindings)) {
+      const { rows, truncated } = await fetchAllRows(district.qid, { attempts: 2 });
+      if (truncated) {
+        failures.push({
+          scope: `${region.name} / ${district.name}`,
+          error: 'hit the page-count safety stop',
+        });
+        failedDistricts += 1;
+      }
+      for (const record of foldRows(rows)) {
         // A site can sit in two districts' transitive closure; keep one copy.
         if (!byQid.has(record.wikidataId)) byQid.set(record.wikidataId, record);
       }

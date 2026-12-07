@@ -237,8 +237,20 @@ async function main() {
     failures: allFailures,
   };
 
+  /**
+   * Every rejection, per region, in its own file.
+   *
+   * Kept out of the main report because it is an order of magnitude larger than
+   * everything else, but it is not optional: without it a missing destination
+   * cannot be attributed to a gate, and "was it never discovered?" versus "was
+   * it discovered and filtered?" is the single most useful diagnostic question.
+   * `npm run validate:iconic` reads this to classify each miss.
+   */
+  const rejections = Object.fromEntries(results.map((r) => [r.region.name, r.rejected]));
+
   await writeFile(join(OUT_DIR, 'dry-run-report.json'), JSON.stringify(payload, null, 2), 'utf8');
   await writeFile(join(OUT_DIR, 'candidates.json'), JSON.stringify(newRecords, null, 2), 'utf8');
+  await writeFile(join(OUT_DIR, 'rejections.json'), JSON.stringify(rejections), 'utf8');
   await writeFile(
     join(OUT_DIR, 'needs-review.json'),
     JSON.stringify({ enrich, review }, null, 2),
@@ -248,6 +260,7 @@ async function main() {
   console.log(`\nWritten to backend/src/seeds/generated/`);
   console.log('  dry-run-report.json   coverage and diagnostics');
   console.log('  candidates.json       proposed new destinations');
+  console.log('  rejections.json       every rejection and its reason');
   console.log('  needs-review.json     enrichment and ambiguous matches');
   console.log('\nNothing was imported. Review the table above before proceeding.');
 }

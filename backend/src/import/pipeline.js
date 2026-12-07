@@ -1,5 +1,6 @@
 import { classify, deriveTags, hasOfficialDesignation } from './taxonomy.js';
 import { isPlausibleIndianCoordinate, cleanText, stripDisambiguator } from './normalize.js';
+import { assessSignificance } from './significance.js';
 
 /**
  * Curation pipeline.
@@ -22,6 +23,7 @@ export const RejectionReason = {
   EXCLUDED_CLASS: 'excluded class (settlement, infrastructure, institution)',
   UNRECOGNISED_CLASS: 'class not in the tourism allowlist',
   ADMIN_ENTITY: 'the region entity itself',
+  LOW_SIGNIFICANCE: 'below the tourism-significance threshold for its category',
 };
 
 /**
@@ -74,6 +76,34 @@ export function curateCandidate(raw, region) {
 
   const official = hasOfficialDesignation(raw.designations);
 
+  const draft = {
+    category: verdict.category,
+    designations: raw.designations ?? [],
+  };
+
+  /**
+   * Tourism-significance gate.
+   *
+   * Applied after classification, because the threshold depends on the
+   * category: Wikidata's Indian coverage is saturated with small local
+   * temples, so Religious must show evidence, while there is no comparable
+   * long tail of spurious national parks. See significance.js.
+   */
+  const significance = assessSignificance(draft, {
+    languageCount: raw.sitelinks ?? 0,
+    imageCount: raw.imageUrl ? 1 : 0,
+  });
+
+  if (significance.verdict === 'exclude') {
+    return {
+      accepted: false,
+      reason: RejectionReason.LOW_SIGNIFICANCE,
+      significance,
+      name: raw.name,
+      category: verdict.category,
+    };
+  }
+
   return {
     accepted: true,
     candidate: {
@@ -100,6 +130,14 @@ export function curateCandidate(raw, region) {
        */
       popularity: official ? 'popular' : 'emerging',
 
+      /**
+       * Internal ordering signal, not shown to users. Drives review queues and
+       * the admission gate — a "significance: 43" badge would be meaningless
+       * to a visitor and quietly insulting on a place of worship.
+       */
+      tourismScore: significance.score,
+      significanceReasons: significance.reasons,
+
       region: { qid: region.qid, name: region.name, kind: region.kind },
       parentQid: raw.parentQid,
 
@@ -118,12 +156,16 @@ export function curateCandidate(raw, region) {
       verified: false,
       published: false,
 
-      needsReview: Boolean(verdict.ambiguous) || Boolean(verdict.needsCategoryReview),
+      needsReview:
+        Boolean(verdict.ambiguous) ||
+        Boolean(verdict.needsCategoryReview) ||
+        significance.verdict === 'review',
       reviewNotes: [
         verdict.ambiguous &&
           `matched several categories (${verdict.ambiguous.join(', ')}); chose ${verdict.category}`,
         verdict.needsCategoryReview &&
           'admitted on official designation with no usable class; category defaulted to heritage',
+        significance.verdict === 'review' && `significance: ${significance.why}`,
       ].filter(Boolean),
     },
   };
@@ -140,12 +182,31 @@ export function curateRegion(rawRecords, region) {
   const rejected = [];
   const unrecognisedClasses = new Map();
 
+  /**
+   * Significance outcomes, tracked per category so the report can show how
+   * many religious candidates were retained, flagged and excluded — and why —
+   * rather than just a shrunken total.
+   */
+  const significance = {};
+  const bucket = (category) =>
+    (significance[category] ??= { retain: 0, review: 0, exclude: 0, excludedExamples: [] });
+
   for (const raw of rawRecords) {
     const result = curateCandidate(raw, region);
 
     if (result.accepted) {
       accepted.push(result.candidate);
+      const b = bucket(result.candidate.category);
+      b[result.candidate.needsReview ? 'review' : 'retain'] += 1;
       continue;
+    }
+
+    if (result.reason === RejectionReason.LOW_SIGNIFICANCE) {
+      const b = bucket(result.category);
+      b.exclude += 1;
+      if (b.excludedExamples.length < 5) {
+        b.excludedExamples.push({ name: result.name, score: result.significance.score });
+      }
     }
 
     rejected.push({ name: raw.name, wikidataId: raw.wikidataId, reason: result.reason });
@@ -179,10 +240,17 @@ export function curateRegion(rawRecords, region) {
       byCategory,
       tier1: accepted.filter((c) => c.sourceTier === 1).length,
       needsReview: accepted.filter((c) => c.needsReview).length,
+      significance,
     },
+    /**
+     * Every unrecognised class, not a sample. This list is the input to
+     * `npm run taxonomy:resolve`, which walks each one up the P279 subclass
+     * chain — truncating it would leave real gaps invisible. A deity-specific
+     * subclass like "Shiva temple" is rare in any single region but common
+     * nationally, and that is exactly the shape a top-15 sample hides.
+     */
     unrecognisedClasses: [...unrecognisedClasses.entries()]
       .sort((a, b) => b[1] - a[1])
-      .slice(0, 15)
       .map(([qid, count]) => ({ qid, count })),
   };
 }

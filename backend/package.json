@@ -23,7 +23,10 @@
     "images:ingest": "node scripts/ingest-images.js",
     "user:create": "node src/seeds/create-user.js",
     "perf": "node scripts/benchmark.js",
-    "import:dry-run": "node scripts/dry-run-import.js"
+    "import:dry-run": "node scripts/dry-run-import.js",
+    "taxonomy:resolve": "node scripts/resolve-taxonomy.js",
+    "validate:iconic": "node scripts/validate-iconic.js",
+    "import:enrich": "node scripts/enrich-candidates.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",
