@@ -1,0 +1,60 @@
+# ---------------------------------------------------------------------------
+# Secrets — MUST stay out of history. Only .env.example is ever committed.
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------------------------------------------------------------------------
+# Dependencies
+# ---------------------------------------------------------------------------
+node_modules/
+.pnp
+.pnp.js
+
+# ---------------------------------------------------------------------------
+# Build output
+# ---------------------------------------------------------------------------
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# ---------------------------------------------------------------------------
+# Runtime / local data
+# ---------------------------------------------------------------------------
+# Ignore the *contents* rather than the directory itself — git does not descend
+# into an ignored directory, so a negation for a file inside one never matches.
+backend/uploads/*
+!backend/uploads/.gitkeep
+coverage/
+*.log
+npm-debug.log*
+logs/
+
+# ---------------------------------------------------------------------------
+# Caches
+# ---------------------------------------------------------------------------
+.eslintcache
+.cache/
+.turbo/
+.vercel/
+
+# ---------------------------------------------------------------------------
+# Editors / OS
+# ---------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Claude Code local settings (machine-specific permissions)
+# ---------------------------------------------------------------------------
+.claude/settings.local.json

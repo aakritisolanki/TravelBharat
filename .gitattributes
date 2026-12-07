@@ -1,0 +1,23 @@
+# Normalise line endings so the repository is consistent regardless of whether
+# a contributor is on Windows, macOS or Linux. Text files are stored as LF in
+# git and checked out with the platform's native ending.
+* text=auto
+
+# Files that must stay LF even on Windows — shell scripts and Docker entrypoints
+# break with CRLF.
+*.sh   text eol=lf
+*.bash text eol=lf
+Dockerfile text eol=lf
+
+# Binary assets — never diff or convert.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.ico  binary
+*.woff  binary
+*.woff2 binary
+
+# Lockfiles are generated; collapse them in diffs and reviews.
+package-lock.json linguist-generated=true -diff

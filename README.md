@@ -1,0 +1,227 @@
+# TravelBharat
+
+**Explore India, one destination at a time.**
+
+A centralized tourism information platform providing state-wise and city-wise information about
+tourist destinations across India — heritage sites, natural attractions, religious landmarks and
+adventure destinations, organised as `India → State/UT → City → Destination`.
+
+> **Project status: Phase 2 of 9 complete (Project Initialization).**
+> Both applications build and run, and are wired together end to end. The database models,
+> APIs, content pages and admin dashboard are built in Phases 3–6. This README is expanded
+> into full documentation in Phase 9.
+
+---
+
+## Technology Stack
+
+| Layer | Choice |
+|---|---|
+| Frontend | Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4 |
+| Backend | Node.js 22, Express 5 (JavaScript, ESM) |
+| Database | MongoDB 7 via Mongoose 8 |
+| Auth | JWT (httpOnly cookie) + bcrypt password hashing |
+| Maps | Leaflet + OpenStreetMap |
+| Images | Cloudinary (production) / local disk (development) |
+| Tooling | ESLint 9, Prettier 3, Vitest, Supertest |
+
+The reasoning behind every one of these choices — including Next.js vs. React and MongoDB vs.
+PostgreSQL — is in **[ARCHITECTURE.md](ARCHITECTURE.md)**.
+
+---
+
+## Project Structure
+
+```
+travelbharat/
+├── ARCHITECTURE.md      Architecture, schema, API design, decisions, risks
+├── package.json         Dev convenience scripts only (runs both apps)
+│
+├── backend/             Express REST API
+│   ├── src/
+│   │   ├── config/      env validation · database · logger
+│   │   ├── routes/      Express routers
+│   │   ├── controllers/ Request → service → response
+│   │   ├── services/    Business logic (added in Phase 4)
+│   │   ├── models/      Mongoose schemas (added in Phase 3)
+│   │   ├── middleware/  auth · validation · rate limiting · error handling
+│   │   └── utils/       AppError · response envelope · async wrapper
+│   └── .env.example
+│
+└── frontend/            Next.js application
+    ├── src/
+    │   ├── app/         App Router routes
+    │   └── lib/         API client · environment access
+    └── .env.example
+```
+
+---
+
+## Prerequisites
+
+- **Node.js ≥ 20** (developed on 22.16)
+- **Docker** — for the local MongoDB, or a **MongoDB Atlas** connection string instead
+
+---
+
+## Installation
+
+```bash
+npm run install:all
+```
+
+That installs the root, backend and frontend dependencies.
+
+---
+
+## Database Setup
+
+TravelBharat uses its own MongoDB container on **port 27018**, deliberately not the 27017
+default, so it cannot collide with any other MongoDB already running on your machine.
+
+```bash
+docker run -d --name travelbharat-mongo -p 27018:27017 -v travelbharat-mongo-data:/data/db --restart unless-stopped mongo:7
+```
+
+Afterwards, start and stop it with:
+
+```bash
+npm run db:up
+```
+
+```bash
+npm run db:down
+```
+
+To use MongoDB Atlas instead, set `MONGODB_URI` in `backend/.env` to your connection string —
+nothing else changes.
+
+---
+
+## Environment Variables
+
+Each application has its own template. Copy them and fill in real values:
+
+```bash
+cp backend/.env.example backend/.env
+```
+
+```bash
+cp frontend/.env.example frontend/.env.local
+```
+
+Generate a `JWT_SECRET` (minimum 32 characters):
+
+```bash
+node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"
+```
+
+`backend/src/config/env.js` validates every variable at boot and refuses to start if one is
+missing or malformed — so a misconfigured environment fails immediately and loudly rather
+than at the first request.
+
+### Backend (`backend/.env`)
+
+| Variable | Required | Description |
+|---|---|---|
+| `NODE_ENV` | | `development` \| `test` \| `production` |
+| `PORT` | | API port (default `5000`) |
+| `MONGODB_URI` | **Yes** | MongoDB connection string |
+| `JWT_SECRET` | **Yes** | Min. 32 characters |
+| `JWT_EXPIRES_IN` | | Token lifetime (default `8h`) |
+| `CORS_ORIGINS` | | Comma-separated browser origin allowlist |
+| `STORAGE_DRIVER` | | `local` \| `cloudinary` |
+| `CLOUDINARY_*` | Conditional | Required only when `STORAGE_DRIVER=cloudinary` |
+| `LOG_LEVEL` | | pino level (default `info`) |
+| `RATE_LIMIT_WINDOW_MS` / `RATE_LIMIT_MAX` | | Request throttling |
+
+### Frontend (`frontend/.env.local`)
+
+| Variable | Description |
+|---|---|
+| `API_BASE_URL` | Server-side API base, used by server components |
+| `NEXT_PUBLIC_API_BASE_URL` | Browser-visible API base — must appear in `CORS_ORIGINS` |
+| `NEXT_PUBLIC_SITE_URL` | Canonical origin for metadata, canonicals and sitemap |
+
+**No secret may ever carry the `NEXT_PUBLIC_` prefix** — those values are inlined into the
+browser bundle.
+
+---
+
+## Running Locally
+
+Start the database, then both applications:
+
+```bash
+npm run dev
+```
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:3000 |
+| API | http://localhost:5000/api/v1 |
+| Health check | http://localhost:5000/api/v1/health |
+
+To run them separately, use `npm run dev:api` and `npm run dev:web`.
+
+---
+
+## Available Scripts
+
+| Command | Description |
+|---|---|
+| `npm run dev` | Run both applications |
+| `npm run build` | Production build of the frontend |
+| `npm run lint` | Lint both applications |
+| `npm run format` | Format both applications with Prettier |
+| `npm test` | Backend test suite |
+| `npm run db:up` / `db:down` | Start / stop the MongoDB container |
+
+---
+
+## API Documentation
+
+Currently implemented:
+
+| Method | Endpoint | Description |
+|---|---|---|
+| `GET` | `/api/v1/health` | Liveness and database connectivity. Returns `503` when the database is unreachable |
+
+All responses use a consistent envelope:
+
+```jsonc
+{ "success": true,  "data": { }, "message": "Success" }
+{ "success": false, "message": "Destination not found" }
+```
+
+The full endpoint surface is specified in [ARCHITECTURE.md §5](ARCHITECTURE.md) and built in
+Phase 4.
+
+---
+
+## Security
+
+`.env` files are gitignored and were excluded **before the first dependency was installed**, so
+no secret has ever entered git history. Passwords are hashed with bcrypt, admin routes are
+protected server-side with JWT plus role checks, all input is validated server-side with Zod,
+and errors are sanitised before reaching a client. The full checklist is in
+[ARCHITECTURE.md §10](ARCHITECTURE.md).
+
+---
+
+## Roadmap
+
+| Phase | Scope | Status |
+|---|---|---|
+| 1 | Analysis & architecture | Complete |
+| 2 | Project initialization | Complete |
+| 3 | Database models, indexes, seed data | Not started |
+| 4 | Backend APIs, auth, search, admin CRUD | Not started |
+| 5 | Public frontend pages | Not started |
+| 6 | Admin dashboard | Not started |
+| 7 | Responsive, accessibility, SEO, performance | Not started |
+| 8 | Testing | Not started |
+| 9 | Deployment & documentation | Not started |
+
+Post-launch enhancements are listed in [ARCHITECTURE.md](ARCHITECTURE.md); the Phase 1
+architecture is designed so they can be added without restructuring.
