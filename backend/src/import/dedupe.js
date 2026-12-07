@@ -124,6 +124,13 @@ export function partitionCandidates(candidates, existing) {
   const newRecords = [];
   const enrich = [];
   const review = [];
+  /**
+   * The same entity returned by two regions' queries — a site near a border
+   * appears in both transitive closures. Collapsing them is correct, but it is
+   * reported rather than silent, so the output always reconciles against the
+   * input count.
+   */
+  const collapsed = [];
   const seenIds = new Set();
   const seenKeys = new Map();
 
@@ -131,7 +138,10 @@ export function partitionCandidates(candidates, existing) {
     const id = candidate.externalIds?.wikidata;
 
     // Case 1: the same entity appearing twice within this run.
-    if (id && seenIds.has(id)) continue;
+    if (id && seenIds.has(id)) {
+      collapsed.push({ candidate, reason: `duplicate Wikidata id ${id} within this run` });
+      continue;
+    }
     if (id) seenIds.add(id);
 
     let best = { confidence: MatchConfidence.NONE };
@@ -171,7 +181,7 @@ export function partitionCandidates(candidates, existing) {
     newRecords.push(candidate);
   }
 
-  return { newRecords, enrich, review };
+  return { newRecords, enrich, review, collapsed };
 }
 
 function rank(confidence) {

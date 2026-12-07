@@ -1,0 +1,3439 @@
+{
+  "enrich": [
+    {
+      "candidate": {
+        "name": "Leh Palace",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "historical", "national-monument", "palace", "royal"],
+        "coordinates": {
+          "latitude": 34.166277777,
+          "longitude": 77.586388888
+        },
+        "externalIds": {
+          "wikidata": "Q3043543",
+          "wikipedia": "https://en.wikipedia.org/wiki/Leh_Palace"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q200667",
+          "name": "Ladakh",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q1921210",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Leh%20Palace%20Morning%20View.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Leh Palace",
+        "slug": "leh-palace",
+        "city": "leh",
+        "stateName": "Ladakh",
+        "coordinates": {
+          "latitude": 34.1658,
+          "longitude": 77.585
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"leh\" and 138m apart"
+    },
+    {
+      "candidate": {
+        "name": "Red Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 28.655833333,
+          "longitude": 77.240277777
+        },
+        "externalIds": {
+          "wikidata": "Q45957",
+          "wikipedia": "https://en.wikipedia.org/wiki/Red_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q9357528",
+          "name": "National Capital Territory of Delhi",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q140908516",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Red%20Fort%2C%20Delhi%20by%20alexfurr.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Red Fort",
+        "slug": "red-fort",
+        "city": "new-delhi",
+        "stateName": "Delhi",
+        "coordinates": {
+          "latitude": 28.6562,
+          "longitude": 77.241
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"red\" and 81m apart"
+    },
+    {
+      "candidate": {
+        "name": "Humayun's Tomb",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "historical",
+          "national-monument",
+          "tomb",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 28.593264,
+          "longitude": 77.250602
+        },
+        "externalIds": {
+          "wikidata": "Q189648",
+          "wikipedia": "https://en.wikipedia.org/wiki/Humayun%27s_tomb"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q9357528",
+          "name": "National Capital Territory of Delhi",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q140908947",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Humayun%20Tomb%20UNESCO%20world%20heritage%20site.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Humayun's Tomb",
+        "slug": "humayuns-tomb",
+        "city": "new-delhi",
+        "stateName": "Delhi",
+        "coordinates": {
+          "latitude": 28.5933,
+          "longitude": 77.2507
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"humaiuns\" and 10m apart"
+    },
+    {
+      "candidate": {
+        "name": "Lotus Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple", "unesco", "world-heritage"],
+        "coordinates": {
+          "latitude": 28.553325,
+          "longitude": 77.2586
+        },
+        "externalIds": {
+          "wikidata": "Q940843",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lotus_Temple"
+        },
+        "sourceTier": 1,
+        "designations": ["Tentative World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q9357528",
+          "name": "National Capital Territory of Delhi",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q1353",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Lotus%20temple%20daytime.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Lotus Temple",
+        "slug": "lotus-temple",
+        "city": "new-delhi",
+        "stateName": "Delhi",
+        "coordinates": {
+          "latitude": 28.5535,
+          "longitude": 77.2588
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"lotus\" and 28m apart"
+    },
+    {
+      "candidate": {
+        "name": "Basilica of Bom Jesus",
+        "category": "religious",
+        "tags": ["architecture", "asi", "church", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 15.50086809,
+          "longitude": 73.91159057
+        },
+        "externalIds": {
+          "wikidata": "Q391123",
+          "wikipedia": "https://en.wikipedia.org/wiki/Basilica_of_Bom_Jesus"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "Heritage of Portuguese Influence"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1171",
+          "name": "Goa",
+          "kind": "state"
+        },
+        "parentQid": "Q108234",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Church%20of%20St.%20Francis%20Xavier%2C%20old%20goa.JPG"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Basilica of Bom Jesus",
+        "slug": "basilica-of-bom-jesus",
+        "city": "panaji",
+        "stateName": "Goa",
+        "coordinates": {
+          "latitude": 15.5009,
+          "longitude": 73.9116
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"bom-jesus\" and 4m apart"
+    },
+    {
+      "candidate": {
+        "name": "Se Cathedral",
+        "category": "religious",
+        "tags": ["architecture", "asi", "cathedral", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 15.50376859,
+          "longitude": 73.91228972
+        },
+        "externalIds": {
+          "wikidata": "Q2942482",
+          "wikipedia": "https://en.wikipedia.org/wiki/Se_Cathedral"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "Heritage of Portuguese Influence"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1171",
+          "name": "Goa",
+          "kind": "state"
+        },
+        "parentQid": "Q108234",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Goa%20vecchia%2C%20cattedrale%20della%20s%C3%A9%2C%20esterno%2002.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Se Cathedral",
+        "slug": "se-cathedral",
+        "city": "panaji",
+        "stateName": "Goa",
+        "coordinates": {
+          "latitude": 15.503,
+          "longitude": 73.912
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"catedral-se\" and 91m apart"
+    },
+    {
+      "candidate": {
+        "name": "Solang Valley",
+        "category": "nature",
+        "tags": ["scenic", "valley"],
+        "coordinates": {
+          "latitude": 32.315133333,
+          "longitude": 77.155369444
+        },
+        "externalIds": {
+          "wikidata": "Q12069422",
+          "wikipedia": "https://en.wikipedia.org/wiki/Solang_Valley"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1177",
+          "name": "Himachal Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q1177",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Solang%20Valley%2C%20Paragliding%2C%20India.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Solang Valley",
+        "slug": "solang-valley",
+        "city": "manali",
+        "stateName": "Himachal Pradesh",
+        "coordinates": {
+          "latitude": 32.3167,
+          "longitude": 77.158
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"solang-walei\" and 302m apart"
+    },
+    {
+      "candidate": {
+        "name": "Rohtang Pass",
+        "category": "adventure",
+        "tags": ["high-altitude", "mountain-pass", "road-trip"],
+        "coordinates": {
+          "latitude": 32.371388888,
+          "longitude": 77.246388888
+        },
+        "externalIds": {
+          "wikidata": "Q633415",
+          "wikipedia": "https://en.wikipedia.org/wiki/Rohtang_Pass"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1177",
+          "name": "Himachal Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q1177",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Chandra%20Tributary%20Rohtang%20Lahaul%20Jul19%20D72%2010383.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Rohtang Pass",
+        "slug": "rohtang-pass",
+        "city": "manali",
+        "stateName": "Himachal Pradesh",
+        "coordinates": {
+          "latitude": 32.3667,
+          "longitude": 77.2467
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"pas-rohtang\" and 522m apart"
+    },
+    {
+      "candidate": {
+        "name": "Mattancherry Palace",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "palace", "royal", "unesco", "world-heritage"],
+        "coordinates": {
+          "latitude": 9.958269857,
+          "longitude": 76.259359
+        },
+        "externalIds": {
+          "wikidata": "Q1267941",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mattancherry_Palace"
+        },
+        "sourceTier": 1,
+        "designations": ["Tentative World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q1186",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Mattancherry%20Palace%20DSC%200899.JPG"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Mattancherry Palace",
+        "slug": "mattancherry-palace",
+        "city": "kochi",
+        "stateName": "Kerala",
+        "coordinates": {
+          "latitude": 9.958,
+          "longitude": 76.2593
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"matancheri\" and 31m apart"
+    },
+    {
+      "candidate": {
+        "name": "Fort Kochi beach",
+        "category": "beach",
+        "tags": ["beach", "coastal", "scenic"],
+        "coordinates": {
+          "latitude": 9.9637,
+          "longitude": 76.2375
+        },
+        "externalIds": {
+          "wikidata": "Q18355921",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fort_Kochi_Beach"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q1186",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Fort%20Kochi%20Beach%20Sunset%202.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Fort Kochi",
+        "slug": "fort-kochi",
+        "city": "kochi",
+        "stateName": "Kerala",
+        "coordinates": {
+          "latitude": 9.9658,
+          "longitude": 76.2422
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"kochi\" and 565m apart"
+    },
+    {
+      "candidate": {
+        "name": "St. Francis Church",
+        "category": "religious",
+        "tags": ["architecture", "asi", "church", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 9.965926573,
+          "longitude": 76.24107837
+        },
+        "externalIds": {
+          "wikidata": "Q3595372",
+          "wikipedia": "https://en.wikipedia.org/wiki/Church_of_Saint_Francis,_Kochi"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "Heritage of Portuguese Influence"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q1356097",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Church%20of%20St%20Anthony%20of%20Lisbon.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "St Francis Church",
+        "slug": "st-francis-church",
+        "city": "kochi",
+        "stateName": "Kerala",
+        "coordinates": {
+          "latitude": 9.9654,
+          "longitude": 76.2424
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"francis-st\" and 156m apart"
+    },
+    {
+      "candidate": {
+        "name": "Virupaksha Temple",
+        "category": "religious",
+        "tags": ["architecture", "asi", "cultural", "national-monument", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 15.335165,
+          "longitude": 76.458727
+        },
+        "externalIds": {
+          "wikidata": "Q2502406",
+          "wikipedia": "https://en.wikipedia.org/wiki/Virupaksha_Temple,_Hampi"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q104876850",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Inner%20Courtyard%20of%20Virupaksha%20Temple%20at%20Hampi.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Virupaksha Temple",
+        "slug": "virupaksha-temple",
+        "city": "hampi",
+        "stateName": "Karnataka",
+        "coordinates": {
+          "latitude": 15.335,
+          "longitude": 76.46
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"wirupaksa\" and 138m apart"
+    },
+    {
+      "candidate": {
+        "name": "Mysore Palace",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "palace", "royal"],
+        "coordinates": {
+          "latitude": 12.303888888,
+          "longitude": 76.654444444
+        },
+        "externalIds": {
+          "wikidata": "Q456575",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mysore_Palace"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q10086",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Mysore%20Palace%20Morning.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Mysore Palace",
+        "slug": "mysore-palace",
+        "city": "mysuru",
+        "stateName": "Karnataka",
+        "coordinates": {
+          "latitude": 12.3052,
+          "longitude": 76.6552
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"misore\" and 167m apart"
+    },
+    {
+      "candidate": {
+        "name": "Chamundeshwari Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 12.272475,
+          "longitude": 76.670703
+        },
+        "externalIds": {
+          "wikidata": "Q1061529",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chamundeshwari_Temple"
+        },
+        "sourceTier": 2,
+        "designations": ["State Protected Monument"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q10086",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Chamundeshwari%20Temple.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Chamundeshwari Temple",
+        "slug": "chamundeshwari-temple",
+        "city": "mysuru",
+        "stateName": "Karnataka",
+        "coordinates": {
+          "latitude": 12.2724,
+          "longitude": 76.6704
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"chamundeswari\" and 34m apart"
+    },
+    {
+      "candidate": {
+        "name": "Ajanta Caves",
+        "category": "religious",
+        "tags": [
+          "architecture",
+          "asi",
+          "cultural",
+          "national-monument",
+          "spiritual",
+          "temple",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 20.55341667,
+          "longitude": 75.70047222
+        },
+        "externalIds": {
+          "wikidata": "Q184427",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1191",
+          "name": "Maharashtra",
+          "kind": "state"
+        },
+        "parentQid": "Q592942",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Ajanta%20%2863%29.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Ajanta Caves",
+        "slug": "ajanta-caves",
+        "city": "aurangabad",
+        "stateName": "Maharashtra",
+        "coordinates": {
+          "latitude": 20.5519,
+          "longitude": 75.7033
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"ajanta\" and 339m apart"
+    },
+    {
+      "candidate": {
+        "name": "Ellora Caves",
+        "category": "heritage",
+        "tags": [
+          "archaeology",
+          "asi",
+          "cave",
+          "cultural",
+          "geology",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 20.026388888,
+          "longitude": 75.179166666
+        },
+        "externalIds": {
+          "wikidata": "Q189616",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ellora_Caves"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1191",
+          "name": "Maharashtra",
+          "kind": "state"
+        },
+        "parentQid": "Q592942",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Ellora%20Caves%2C%20India%2C%20Kailasanatha%20Temple%202.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": true,
+        "reviewNotes": ["matched several categories (nature, heritage); chose heritage"]
+      },
+      "existing": {
+        "name": "Ellora Caves",
+        "slug": "ellora-caves",
+        "city": "aurangabad",
+        "stateName": "Maharashtra",
+        "coordinates": {
+          "latitude": 20.0269,
+          "longitude": 75.179
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"elora\" and 59m apart"
+    },
+    {
+      "candidate": {
+        "name": "Elephanta Caves",
+        "category": "nature",
+        "tags": ["asi", "cave", "geology", "national-monument", "unesco", "world-heritage"],
+        "coordinates": {
+          "latitude": 18.963333333,
+          "longitude": 72.931388888
+        },
+        "externalIds": {
+          "wikidata": "Q649384",
+          "wikipedia": "https://en.wikipedia.org/wiki/Elephanta_Caves"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1191",
+          "name": "Maharashtra",
+          "kind": "state"
+        },
+        "parentQid": "Q2019683",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Elephanta%20Caves%2C%20India.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Elephanta Caves",
+        "slug": "elephanta-caves",
+        "city": "mumbai",
+        "stateName": "Maharashtra",
+        "coordinates": {
+          "latitude": 18.9633,
+          "longitude": 72.9315
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"elefanta\" and 12m apart"
+    },
+    {
+      "candidate": {
+        "name": "Dakshineswar Kali Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 22.655,
+          "longitude": 88.357777777
+        },
+        "externalIds": {
+          "wikidata": "Q1157765",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dakshineswar_Kali_Temple"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1356",
+          "name": "West Bengal",
+          "kind": "state"
+        },
+        "parentQid": "Q338425",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Dakshineshwar%20Kolkata.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Dakshineswar Kali Temple",
+        "slug": "dakshineswar-kali-temple",
+        "city": "kolkata",
+        "stateName": "West Bengal",
+        "coordinates": {
+          "latitude": 22.6551,
+          "longitude": 88.3576
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"daksineswar-kali\" and 21m apart"
+    },
+    {
+      "candidate": {
+        "name": "Hawa Mahal",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "palace", "royal"],
+        "coordinates": {
+          "latitude": 26.924,
+          "longitude": 75.82672
+        },
+        "externalIds": {
+          "wikidata": "Q836531",
+          "wikipedia": "https://en.wikipedia.org/wiki/Hawa_Mahal"
+        },
+        "sourceTier": 2,
+        "designations": ["State Protected Monument"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q1134781",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/East%20facade%20Hawa%20Mahal%20Jaipur%20from%20ground%20level%20%28July%202022%29%20-%20img%2001.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Hawa Mahal",
+        "slug": "hawa-mahal",
+        "city": "jaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.9239,
+          "longitude": 75.8267
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"hawa-mahal\" and 11m apart"
+    },
+    {
+      "candidate": {
+        "name": "Lake Pichola",
+        "category": "nature",
+        "tags": ["lake", "scenic", "water"],
+        "coordinates": {
+          "latitude": 24.572,
+          "longitude": 73.679
+        },
+        "externalIds": {
+          "wikidata": "Q2723483",
+          "wikipedia": "https://en.wikipedia.org/wiki/Lake_Pichola"
+        },
+        "sourceTier": 2,
+        "designations": ["part of Water Heritage Site"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q1321577",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Udaipur-Picholasee-02-2018-gje.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Lake Pichola",
+        "slug": "lake-pichola",
+        "city": "udaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 24.5715,
+          "longitude": 73.68
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"pichola\" and 115m apart"
+    },
+    {
+      "candidate": {
+        "name": "Jaisalmer Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 26.9127,
+          "longitude": 70.9126
+        },
+        "externalIds": {
+          "wikidata": "Q3634368",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jaisalmer_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "part of UNESCO World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q242898",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaisalmer%20forteresse.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Jaisalmer Fort",
+        "slug": "jaisalmer-fort",
+        "city": "jaisalmer",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.9124,
+          "longitude": 70.9124
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"jaisalmer\" and 39m apart"
+    },
+    {
+      "candidate": {
+        "name": "Mehrangarh Fort",
+        "category": "heritage",
+        "tags": ["architecture", "fort", "historical"],
+        "coordinates": {
+          "latitude": 26.298055555,
+          "longitude": 73.018888888
+        },
+        "externalIds": {
+          "wikidata": "Q1483099",
+          "wikipedia": "https://en.wikipedia.org/wiki/Mehrangarh"
+        },
+        "sourceTier": 2,
+        "designations": ["State Protected Monument"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q200019",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Mehrangarh%20Fort.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Mehrangarh Fort",
+        "slug": "mehrangarh-fort",
+        "city": "jodhpur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.2978,
+          "longitude": 73.0186
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"mehrangarh\" and 40m apart"
+    },
+    {
+      "candidate": {
+        "name": "Nahargarh Fort",
+        "category": "heritage",
+        "tags": ["architecture", "fort", "historical"],
+        "coordinates": {
+          "latitude": 26.9375,
+          "longitude": 75.815833333
+        },
+        "externalIds": {
+          "wikidata": "Q2723401",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nahargarh_Fort"
+        },
+        "sourceTier": 2,
+        "designations": ["State Protected Monument"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q66485",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Nahargarh%20fort%20jaipur.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Nahargarh Fort",
+        "slug": "nahargarh-fort",
+        "city": "jaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.9374,
+          "longitude": 75.8153
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"nahargarh\" and 54m apart"
+    },
+    {
+      "candidate": {
+        "name": "City Palace, Udaipur",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "palace", "royal"],
+        "coordinates": {
+          "latitude": 24.576,
+          "longitude": 73.683
+        },
+        "externalIds": {
+          "wikidata": "Q2723521",
+          "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Udaipur"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q200340",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Udaipur-Stadtpalast-04-2018-gje.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "City Palace, Udaipur",
+        "slug": "city-palace-udaipur",
+        "city": "udaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 24.576,
+          "longitude": 73.6832
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"citi-udaipur\" and 20m apart"
+    },
+    {
+      "candidate": {
+        "name": "Marina Beach",
+        "category": "beach",
+        "tags": ["beach", "coastal", "scenic"],
+        "coordinates": {
+          "latitude": 13.05418,
+          "longitude": 80.28368
+        },
+        "externalIds": {
+          "wikidata": "Q673659",
+          "wikipedia": "https://en.wikipedia.org/wiki/Marina_Beach"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1445",
+          "name": "Tamil Nadu",
+          "kind": "state"
+        },
+        "parentQid": "Q1352",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Kamarajar%20Salai%20and%20Marina%20Beach.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Marina Beach",
+        "slug": "marina-beach",
+        "city": "chennai",
+        "stateName": "Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.05,
+          "longitude": 80.2824
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"marina\" and 485m apart"
+    },
+    {
+      "candidate": {
+        "name": "Taj Mahal",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "historical",
+          "mausoleum",
+          "national-monument",
+          "tomb",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 27.175,
+          "longitude": 78.041944444
+        },
+        "externalIds": {
+          "wikidata": "Q9141",
+          "wikipedia": "https://en.wikipedia.org/wiki/Taj_Mahal"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q1498",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%2C%20Agra%2C%20India%20edit3.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Taj Mahal",
+        "slug": "taj-mahal",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.1751,
+          "longitude": 78.0421
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"mahal-taj\" and 19m apart"
+    },
+    {
+      "candidate": {
+        "name": "Fatehpur Sikri",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 27.091111111,
+          "longitude": 77.661111111
+        },
+        "externalIds": {
+          "wikidata": "Q179046",
+          "wikipedia": "https://en.wikipedia.org/wiki/Fatehpur_Sikri"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q606343",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Fatehpur%20Sikri-%20Hamamm.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Fatehpur Sikri",
+        "slug": "fatehpur-sikri",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.0937,
+          "longitude": 77.661
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"fatehpur-sikri\" and 288m apart"
+    },
+    {
+      "candidate": {
+        "name": "Kashi Vishwanath Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 25.310775,
+          "longitude": 83.010613888
+        },
+        "externalIds": {
+          "wikidata": "Q3675",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kashi_Vishwanath_Temple"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q79980",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/20220519159L2022071406593520220714082601.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Kashi Vishwanath Temple",
+        "slug": "kashi-vishwanath-temple",
+        "city": "varanasi",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 25.3109,
+          "longitude": 83.0107
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"kasi-wiswanat\" and 16m apart"
+    },
+    {
+      "candidate": {
+        "name": "Agra Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 27.179583333,
+          "longitude": 78.021297222
+        },
+        "externalIds": {
+          "wikidata": "Q171857",
+          "wikipedia": "https://en.wikipedia.org/wiki/Agra_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q42941",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Agra%2003-2016%2016%20Agra%20Fort.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Agra Fort",
+        "slug": "agra-fort",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.1795,
+          "longitude": 78.0211
+        },
+        "externalIds": {}
+      },
+      "confidence": "high",
+      "reason": "name key \"agra\" and 22m apart"
+    }
+  ],
+  "review": [
+    {
+      "candidate": {
+        "name": "Thikse Monastery",
+        "category": "religious",
+        "tags": [
+          "asi",
+          "buddhist",
+          "cultural",
+          "gompa",
+          "monastery",
+          "national-monument",
+          "spiritual"
+        ],
+        "coordinates": {
+          "latitude": 34.05638889,
+          "longitude": 77.66666667
+        },
+        "externalIds": {
+          "wikidata": "Q867066",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thikse_Monastery"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q200667",
+          "name": "Ladakh",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q1921210",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Exquisite%20Thiksey%20Monestry-Ladakh-DSC%200405.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Thiksey Monastery",
+        "slug": "thiksey-monastery",
+        "city": "leh",
+        "stateName": "Ladakh",
+        "coordinates": {
+          "latitude": 34.0556,
+          "longitude": 77.6667
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "near-identical names (\"tikse\" vs \"tiksei\") 88m apart"
+    },
+    {
+      "candidate": {
+        "name": "Warangal Museum",
+        "category": "museum",
+        "tags": ["cultural", "museum"],
+        "coordinates": {
+          "latitude": 17.990961,
+          "longitude": 79.588481
+        },
+        "externalIds": {
+          "wikidata": "Q19899110",
+          "wikipedia": "https://en.wikipedia.org/wiki/Warangal_Museum"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q677037",
+          "name": "Telangana",
+          "kind": "state"
+        },
+        "parentQid": "Q213077",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/2021%20view%20of%20the%20Warangal%20Museum%2C%20Warangal%2C%20Telangana.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Warangal Fort",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "fort", "historical", "national-monument"],
+        "coordinates": {
+          "latitude": 17.957222222,
+          "longitude": 79.614444444
+        },
+        "externalIds": {
+          "wikidata": "Q7968796",
+          "wikipedia": "https://en.wikipedia.org/wiki/Warangal_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q677037",
+          "name": "Telangana",
+          "kind": "state"
+        },
+        "parentQid": "Q15399",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Warangal%20fort.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"warangal\" and 4649m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Tomb of Imam Zamin",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "mausoleum"],
+        "coordinates": {
+          "latitude": 28.524166666,
+          "longitude": 77.185833333
+        },
+        "externalIds": {
+          "wikidata": "Q65065419",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tomb_of_Imam_Zamin"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q9357528",
+          "name": "National Capital Territory of Delhi",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q2061938",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Tomb%20of%20Imam%20Zamin%2003.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Qutub Minar",
+        "slug": "qutub-minar",
+        "city": "new-delhi",
+        "stateName": "Delhi",
+        "coordinates": {
+          "latitude": 28.5245,
+          "longitude": 77.1855
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 49m apart"
+    },
+    {
+      "candidate": {
+        "name": "iron pillar of Delhi",
+        "category": "heritage",
+        "tags": [
+          "archaeology",
+          "asi",
+          "cultural",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 28.524655555,
+          "longitude": 77.185069444
+        },
+        "externalIds": {
+          "wikidata": "Q543419",
+          "wikipedia": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+        },
+        "sourceTier": 1,
+        "designations": ["World Heritage Site", "Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q9357528",
+          "name": "National Capital Territory of Delhi",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q2061938",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Iron%20Pillar%20of%20Delhi-Q543419N%20-Mehrauli%20-Delhi%20-DL-161.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Qutub Minar",
+        "slug": "qutub-minar",
+        "city": "new-delhi",
+        "stateName": "Delhi",
+        "coordinates": {
+          "latitude": 28.5245,
+          "longitude": 77.1855
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 45m apart"
+    },
+    {
+      "candidate": {
+        "name": "Saputara",
+        "category": "hill-station",
+        "tags": ["colonial", "hill-station", "scenic"],
+        "coordinates": {
+          "latitude": 20.579722222,
+          "longitude": 73.746666666
+        },
+        "externalIds": {
+          "wikidata": "Q2723578",
+          "wikipedia": "https://en.wikipedia.org/wiki/Saputara"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q1135616",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Saputara%20view%20from%20table%20top.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Saputara Lake",
+        "category": "nature",
+        "tags": ["lake", "scenic", "water"],
+        "coordinates": {
+          "latitude": 20.5755,
+          "longitude": 73.7452
+        },
+        "externalIds": {
+          "wikidata": "Q107170833",
+          "wikipedia": "https://en.wikipedia.org/wiki/Saputara_Lake"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q1061",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Saputara%2C%20Gujarat%2C%20India%20-%20panoramio.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"saputara\" and 494m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Ahmad Shah's Mosque",
+        "category": "religious",
+        "tags": ["architecture", "asi", "mosque", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 23.0226,
+          "longitude": 72.5791
+        },
+        "externalIds": {
+          "wikidata": "Q19881775",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ahmed_Shah%27s_Mosque"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q4696129",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/AHMEDSHAH%20MOSQUE.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Ahmad Shah's Tomb",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "historical", "mausoleum", "national-monument"],
+        "coordinates": {
+          "latitude": 23.023809,
+          "longitude": 72.587963
+        },
+        "externalIds": {
+          "wikidata": "Q2827657",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ahmad_Shah%27s_Tomb"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q4696129",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Ahmed%20Shah%20No%20Hajiro%201.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"ahmad-sahs\" and 917m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Uparkot Caves",
+        "category": "nature",
+        "tags": ["asi", "cave", "geology", "national-monument"],
+        "coordinates": {
+          "latitude": 21.5258449,
+          "longitude": 70.4694627
+        },
+        "externalIds": {
+          "wikidata": "Q26944017",
+          "wikipedia": "https://en.wikipedia.org/wiki/Uparkot_Caves"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q27526679",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Buddhist%20caves%2C%20Uperkot%2003.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Uparkot Fort",
+        "category": "heritage",
+        "tags": ["architecture", "fort", "historical"],
+        "coordinates": {
+          "latitude": 21.5236831,
+          "longitude": 70.4695183
+        },
+        "externalIds": {
+          "wikidata": "Q39046354",
+          "wikipedia": "https://en.wikipedia.org/wiki/Uparkot_Fort"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1061",
+          "name": "Gujarat",
+          "kind": "state"
+        },
+        "parentQid": "Q1061",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Gate%20of%20Uperkot%20Fort%2002.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"uparkot\" and 240m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Church of St. Francis of Assisi",
+        "category": "religious",
+        "tags": ["architecture", "asi", "church", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 15.50316925,
+          "longitude": 73.91137857
+        },
+        "externalIds": {
+          "wikidata": "Q5117224",
+          "wikipedia": "https://en.wikipedia.org/wiki/Church_and_Convent_of_St._Francis_of_Assisi"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "Heritage of Portuguese Influence"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1171",
+          "name": "Goa",
+          "kind": "state"
+        },
+        "parentQid": "Q108234",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Goa%20vecchia%2C%20san%20francesco%2C%20esterno%2003.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Se Cathedral",
+        "slug": "se-cathedral",
+        "city": "panaji",
+        "stateName": "Goa",
+        "coordinates": {
+          "latitude": 15.503,
+          "longitude": 73.912
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 69m apart"
+    },
+    {
+      "candidate": {
+        "name": "Dhankar Gompa",
+        "category": "religious",
+        "tags": ["buddhist", "gompa", "spiritual"],
+        "coordinates": {
+          "latitude": 32.089444444,
+          "longitude": 78.2125
+        },
+        "externalIds": {
+          "wikidata": "Q5268988",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dhankar_Gompa"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1177",
+          "name": "Himachal Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q837595",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Dhankar%20Gompa-20-Klosterburg-gje.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Dhankar Lake",
+        "category": "nature",
+        "tags": ["lake", "scenic", "water"],
+        "coordinates": {
+          "latitude": 32.090555555,
+          "longitude": 78.228333333
+        },
+        "externalIds": {
+          "wikidata": "Q65088794",
+          "wikipedia": "https://en.wikipedia.org/wiki/Dhankar_Lake"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1177",
+          "name": "Himachal Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q837595",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Dhankar%20lake.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"dankar\" and 1497m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Munnar",
+        "category": "hill-station",
+        "tags": ["colonial", "hill-station", "scenic"],
+        "coordinates": {
+          "latitude": 10.089166666,
+          "longitude": 77.059722222
+        },
+        "externalIds": {
+          "wikidata": "Q1025124",
+          "wikipedia": "https://en.wikipedia.org/wiki/Munnar"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q301821",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Munnar%20Overview.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Munnar Tea Gardens",
+        "slug": "munnar-tea-gardens",
+        "city": "munnar",
+        "stateName": "Kerala",
+        "coordinates": {
+          "latitude": 10.0889,
+          "longitude": 77.0595
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 38m apart"
+    },
+    {
+      "candidate": {
+        "name": "Sabarimala",
+        "category": "nature",
+        "tags": ["hill", "scenic"],
+        "coordinates": {
+          "latitude": 9.437288888,
+          "longitude": 77.080580555
+        },
+        "externalIds": {
+          "wikidata": "Q60394786",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sabarimala_(place)"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q634935",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/GREEN%20CANOPY%5ESABARIMALA%20KERALA%20INDIA%20-%20panoramio.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Sabarimala temple complex",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 9.4375,
+          "longitude": 77.0805
+        },
+        "externalIds": {
+          "wikidata": "Q1520207",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sabarimala_Temple"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q634935",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/18%20steps%20at%20sabarimala.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"sabarimala\" and 25m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Eravikulam National Park",
+        "category": "wildlife",
+        "tags": ["conservation", "national-park", "unesco", "wildlife", "world-heritage"],
+        "coordinates": {
+          "latitude": 10.2,
+          "longitude": 77.083
+        },
+        "externalIds": {
+          "wikidata": "Q1194252",
+          "wikipedia": "https://en.wikipedia.org/wiki/Eravikulam_National_Park"
+        },
+        "sourceTier": 1,
+        "designations": ["part of UNESCO World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1186",
+          "name": "Kerala",
+          "kind": "state"
+        },
+        "parentQid": "Q301821",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/33%20by%20N%20A%20Nazeer.JPG"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Eravikulam National Park",
+        "slug": "eravikulam-national-park",
+        "city": "munnar",
+        "stateName": "Kerala",
+        "coordinates": {
+          "latitude": 10.1833,
+          "longitude": 77.05
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "name key \"erawikulam\" and 4061m apart — between thresholds"
+    },
+    {
+      "candidate": {
+        "name": "Chamundi Hills",
+        "category": "nature",
+        "tags": ["hill", "scenic"],
+        "coordinates": {
+          "latitude": 12.273,
+          "longitude": 76.67
+        },
+        "externalIds": {
+          "wikidata": "Q5070260",
+          "wikipedia": "https://en.wikipedia.org/wiki/Chamundi_Hills"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q591781",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Chamundi%20Hills%20Mysore.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Chamundeshwari Temple",
+        "slug": "chamundeshwari-temple",
+        "city": "mysuru",
+        "stateName": "Karnataka",
+        "coordinates": {
+          "latitude": 12.2724,
+          "longitude": 76.6704
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 80m apart"
+    },
+    {
+      "candidate": {
+        "name": "Bengaluru Palace",
+        "category": "heritage",
+        "tags": ["architecture", "historical", "palace", "royal"],
+        "coordinates": {
+          "latitude": 12.998529,
+          "longitude": 77.592103
+        },
+        "externalIds": {
+          "wikidata": "Q3520057",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bengaluru_Palace"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q1355",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/BLR%20palace%20main%20entrance.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Bengaluru Fort",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "fortification", "historical", "national-monument"],
+        "coordinates": {
+          "latitude": 12.962875,
+          "longitude": 77.575956
+        },
+        "externalIds": {
+          "wikidata": "Q4855049",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bangalore_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1185",
+          "name": "Karnataka",
+          "kind": "state"
+        },
+        "parentQid": "Q806463",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Old%20Bangalore%20Fort%2C%20Inside%20View.JPG"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"bengaluru\" and 4333m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Shivneri Caves",
+        "category": "nature",
+        "tags": ["cave", "geology"],
+        "coordinates": {
+          "latitude": 19.199,
+          "longitude": 73.858
+        },
+        "externalIds": {
+          "wikidata": "Q15040937",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shivneri_Caves"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1191",
+          "name": "Maharashtra",
+          "kind": "state"
+        },
+        "parentQid": "Q1797336",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Shivneri%20East%20facing%20Group%202.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Shivneri Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 19.19664276,
+          "longitude": 73.85900088
+        },
+        "externalIds": {
+          "wikidata": "Q3520074",
+          "wikipedia": "https://en.wikipedia.org/wiki/Shivneri_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "part of UNESCO World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1191",
+          "name": "Maharashtra",
+          "kind": "state"
+        },
+        "parentQid": "Q1797336",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Shivneripic8.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"siwneri\" and 282m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Keoti Falls",
+        "category": "nature",
+        "tags": ["scenic", "waterfall"],
+        "coordinates": {
+          "latitude": 24.816,
+          "longitude": 81.453
+        },
+        "externalIds": {
+          "wikidata": "Q37265",
+          "wikipedia": "https://en.wikipedia.org/wiki/Keoti_Falls"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1188",
+          "name": "Madhya Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q526862",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Keoti%20Falls%20Full%20Rewa%20MP%20Jan24%20A7C%2008833.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Keoti Fort",
+        "category": "heritage",
+        "tags": ["architecture", "fort", "historical"],
+        "coordinates": {
+          "latitude": 24.81714,
+          "longitude": 81.45725
+        },
+        "externalIds": {
+          "wikidata": "Q124251965",
+          "wikipedia": "https://en.wikipedia.org/wiki/Keoti_Fort"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1188",
+          "name": "Madhya Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q1188",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Front%20Left%20Outer%20SE%20View%20Keoti%20Fort%20MP%20Jan24%20A7C%2008736.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"keoti\" and 447m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Kripamayee Kali Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 22.655,
+          "longitude": 88.35777778
+        },
+        "externalIds": {
+          "wikidata": "Q6437106",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kripamayee_Kali_Temple"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1356",
+          "name": "West Bengal",
+          "kind": "state"
+        },
+        "parentQid": "Q712504",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Joy%20Mitra%20Kripamoyee%20Kali%20Temple%2004.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Dakshineswar Kali Temple",
+        "slug": "dakshineswar-kali-temple",
+        "city": "kolkata",
+        "stateName": "West Bengal",
+        "coordinates": {
+          "latitude": 22.6551,
+          "longitude": 88.3576
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 21m apart"
+    },
+    {
+      "candidate": {
+        "name": "Bhangarh Fort",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "fort", "historical", "national-monument"],
+        "coordinates": {
+          "latitude": 27.095833333,
+          "longitude": 76.2875
+        },
+        "externalIds": {
+          "wikidata": "Q15061692",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhangarh_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q449690",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Bhangarh%20ruins.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Bhangarh",
+        "category": "heritage",
+        "tags": ["archaeology", "cultural", "historical"],
+        "coordinates": {
+          "latitude": 27.094702777,
+          "longitude": 76.290602777
+        },
+        "externalIds": {
+          "wikidata": "Q861921",
+          "wikipedia": "https://en.wikipedia.org/wiki/Bhangarh"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q449690",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Bhangarh%20village%202.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"bangarh\" and 332m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Amber Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "fort",
+          "historical",
+          "palace",
+          "royal",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 26.9859,
+          "longitude": 75.8507
+        },
+        "externalIds": {
+          "wikidata": "Q456817",
+          "wikipedia": "https://en.wikipedia.org/wiki/Amber_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["State Protected Monument", "part of UNESCO World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q1134781",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%2003-2016%2004%20Amber%20Fort.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Amer Fort",
+        "slug": "amer-fort",
+        "city": "jaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.9855,
+          "longitude": 75.8513
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "near-identical names (\"amber\" vs \"amer\") 74m apart"
+    },
+    {
+      "candidate": {
+        "name": "Ranthambore National Park",
+        "category": "wildlife",
+        "tags": ["conservation", "national-park", "wildlife"],
+        "coordinates": {
+          "latitude": 26.01733,
+          "longitude": 76.50257
+        },
+        "externalIds": {
+          "wikidata": "Q1466242",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ranthambore_National_Park"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q1507166",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Ranthambore%20Fort%20Jain%20Temple.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Ranthambore Fort",
+        "category": "heritage",
+        "tags": [
+          "architecture",
+          "asi",
+          "fort",
+          "historical",
+          "national-monument",
+          "unesco",
+          "world-heritage"
+        ],
+        "coordinates": {
+          "latitude": 26.01924167,
+          "longitude": 76.45517778
+        },
+        "externalIds": {
+          "wikidata": "Q2724894",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ranthambore_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance", "part of UNESCO World Heritage Site"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q1507166",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Fort%20of%20Ranthambore%20as%20visible%20from%20Ranthambore%20National%20Park.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"rantambore\" and 4740m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "City Palace",
+        "category": "museum",
+        "tags": ["cultural", "museum"],
+        "coordinates": {
+          "latitude": 26.9255,
+          "longitude": 75.8236
+        },
+        "externalIds": {
+          "wikidata": "Q2723395",
+          "wikipedia": "https://en.wikipedia.org/wiki/City_Palace,_Jaipur"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q66485",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Jaipur%2003-2016%2022%20City%20Palace%20complex.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "City Palace, Jaipur",
+        "slug": "city-palace-jaipur",
+        "city": "jaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 26.9258,
+          "longitude": 75.8237
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 35m apart"
+    },
+    {
+      "candidate": {
+        "name": "Jagdish Temple, Udaipur",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 24.57972222,
+          "longitude": 73.68361111
+        },
+        "externalIds": {
+          "wikidata": "Q6122350",
+          "wikipedia": "https://en.wikipedia.org/wiki/Jagdish_Temple,_Udaipur"
+        },
+        "sourceTier": 2,
+        "designations": ["State Protected Monument"],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1437",
+          "name": "Rajasthan",
+          "kind": "state"
+        },
+        "parentQid": "Q200340",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/JagdishTemple-Udaipur-Rajasthan%20JM34.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Jagdish Temple",
+        "slug": "jagdish-temple",
+        "city": "udaipur",
+        "stateName": "Rajasthan",
+        "coordinates": {
+          "latitude": 24.5793,
+          "longitude": 73.6836
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 47m apart"
+    },
+    {
+      "candidate": {
+        "name": "Kachchaleswarar Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 13.033634,
+          "longitude": 80.270199
+        },
+        "externalIds": {
+          "wikidata": "Q6344625",
+          "wikipedia": "https://en.wikipedia.org/wiki/Kachchaleswarar_Temple"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1445",
+          "name": "Tamil Nadu",
+          "kind": "state"
+        },
+        "parentQid": "Q1445",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Front%20view%20of%20Kacchaaleeshwarar%20Koil%2C%20Chennai.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Kapaleeshwarar Temple",
+        "slug": "kapaleeshwarar-temple",
+        "city": "chennai",
+        "stateName": "Tamil Nadu",
+        "coordinates": {
+          "latitude": 13.0337,
+          "longitude": 80.2698
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 44m apart"
+    },
+    {
+      "candidate": {
+        "name": "Sthalasayana Perumal Temple",
+        "category": "religious",
+        "tags": ["architecture", "cultural", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 12.6167,
+          "longitude": 80.1986
+        },
+        "externalIds": {
+          "wikidata": "Q7785277",
+          "wikipedia": "https://en.wikipedia.org/wiki/Thirukadalmallai"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1445",
+          "name": "Tamil Nadu",
+          "kind": "state"
+        },
+        "parentQid": "Q15157",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Sthalasayanaperumal%20kovil.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Shore Temple",
+        "slug": "shore-temple",
+        "city": "mahabalipuram",
+        "stateName": "Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.6167,
+          "longitude": 80.1994
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 87m apart"
+    },
+    {
+      "candidate": {
+        "name": "Ramnagar Fort",
+        "category": "heritage",
+        "tags": ["architecture", "fort", "historical"],
+        "coordinates": {
+          "latitude": 25.269722222,
+          "longitude": 83.024722222
+        },
+        "externalIds": {
+          "wikidata": "Q4492020",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ramnagar_Fort"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q1321140",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Ramnagar%20Fort%2C%20Ramnagar%2C%20Varanasi%2C%20Uttar%20Pradesh%2005.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Ramnagar Fort",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "fort", "historical", "national-monument"],
+        "coordinates": {
+          "latitude": 25.269732527,
+          "longitude": 83.025098324
+        },
+        "externalIds": {
+          "wikidata": "Q17085981",
+          "wikipedia": "https://en.wikipedia.org/wiki/Ramnagar_Fort,_Udhampur"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q66278313",
+          "name": "Jammu and Kashmir",
+          "kind": "union-territory"
+        },
+        "parentQid": "Q1947311",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Maharaja%20fort.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"ramnagar\" and 38m apart",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Moti Masjid",
+        "category": "religious",
+        "tags": ["architecture", "asi", "mosque", "national-monument", "spiritual"],
+        "coordinates": {
+          "latitude": 27.18034,
+          "longitude": 78.02169
+        },
+        "externalIds": {
+          "wikidata": "Q4179295",
+          "wikipedia": "https://en.wikipedia.org/wiki/Moti_Masjid_(Agra_Fort)"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q42941",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Agra-Fort-38-Moti%20Masjid-2018-gje.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Agra Fort",
+        "slug": "agra-fort",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.1795,
+          "longitude": 78.0211
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 110m apart"
+    },
+    {
+      "candidate": {
+        "name": "Sarnath Jain Tirth",
+        "category": "religious",
+        "tags": ["architecture", "jain", "spiritual", "temple"],
+        "coordinates": {
+          "latitude": 25.380555555,
+          "longitude": 83.023888888
+        },
+        "externalIds": {
+          "wikidata": "Q107490368",
+          "wikipedia": "https://en.wikipedia.org/wiki/Sarnath_Jain_Tirth"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q324394",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Digamber%20Jain%20Temple%2C%20Sarnath.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Sarnath",
+        "slug": "sarnath",
+        "city": "varanasi",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 25.3811,
+          "longitude": 83.0244
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 79m apart"
+    },
+    {
+      "candidate": {
+        "name": "Gyanvapi Mosque",
+        "category": "religious",
+        "tags": ["architecture", "mosque", "spiritual"],
+        "coordinates": {
+          "latitude": 25.31125,
+          "longitude": 83.01043
+        },
+        "externalIds": {
+          "wikidata": "Q3154",
+          "wikipedia": "https://en.wikipedia.org/wiki/Gyanvapi_Mosque"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q79980",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Gyanvapi%20Mosque.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Kashi Vishwanath Temple",
+        "slug": "kashi-vishwanath-temple",
+        "city": "varanasi",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 25.3109,
+          "longitude": 83.0107
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 47m apart"
+    },
+    {
+      "candidate": {
+        "name": "Tomb of I'timād-ud-Daulah",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "historical", "mausoleum", "national-monument"],
+        "coordinates": {
+          "latitude": 27.1925,
+          "longitude": 78.03138889
+        },
+        "externalIds": {
+          "wikidata": "Q1318766",
+          "wikipedia": "https://en.wikipedia.org/wiki/Tomb_of_I%27tim%C4%81d-ud-Daulah"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q42941",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/I%27tim%C4%81d-ud-Daulah%2C%20Agra.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Itmad-ud-Daulah's Tomb",
+        "slug": "itmad-ud-daulahs-tomb",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.1928,
+          "longitude": 78.0308
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "near-identical names (\"daulah-itimad-ud\" vs \"daulahs-itmad-ud\") 67m apart"
+    },
+    {
+      "candidate": {
+        "name": "Akbari Mahal",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "historical", "national-monument", "palace", "royal"],
+        "coordinates": {
+          "latitude": 27.1798498,
+          "longitude": 78.0209135
+        },
+        "externalIds": {
+          "wikidata": "Q97881897",
+          "wikipedia": "https://en.wikipedia.org/wiki/Akbari_Mahal"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q42941",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Akbari%20Mahal.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Agra Fort",
+        "slug": "agra-fort",
+        "city": "agra",
+        "stateName": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 27.1795,
+          "longitude": 78.0211
+        },
+        "externalIds": {}
+      },
+      "confidence": "review",
+      "reason": "different names but only 43m apart"
+    },
+    {
+      "candidate": {
+        "name": "Allahabad Fort",
+        "category": "heritage",
+        "tags": ["architecture", "asi", "fort", "historical", "national-monument"],
+        "coordinates": {
+          "latitude": 25.43,
+          "longitude": 81.87666667
+        },
+        "externalIds": {
+          "wikidata": "Q771105",
+          "wikipedia": "https://en.wikipedia.org/wiki/Allahabad_Fort"
+        },
+        "sourceTier": 1,
+        "designations": ["Monument of National Importance"],
+        "popularity": "popular",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q162442",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Akbar%20Fort%20Allahabad.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Allahabad Museum",
+        "category": "museum",
+        "tags": ["cultural", "museum"],
+        "coordinates": {
+          "latitude": 25.4550803,
+          "longitude": 81.8461529
+        },
+        "externalIds": {
+          "wikidata": "Q4730343",
+          "wikipedia": "https://en.wikipedia.org/wiki/Allahabad_Museum"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1498",
+          "name": "Uttar Pradesh",
+          "kind": "state"
+        },
+        "parentQid": "Q162442",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Allahabad%20Museum%20Jan%202014%20AJ.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "review",
+      "reason": "name key \"alahabad\" and 4143m apart — between thresholds",
+      "withinBatch": true
+    },
+    {
+      "candidate": {
+        "name": "Nainital Lake",
+        "category": "nature",
+        "tags": ["lake", "scenic", "water"],
+        "coordinates": {
+          "latitude": 29.3875,
+          "longitude": 79.4575
+        },
+        "externalIds": {
+          "wikidata": "Q7353282",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nainital_Lake"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1499",
+          "name": "Uttarakhand",
+          "kind": "state"
+        },
+        "parentQid": "Q773213",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Boat-Man%20at%20Naini%20Lake.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "existing": {
+        "name": "Nainital",
+        "category": "hill-station",
+        "tags": ["colonial", "hill-station", "scenic"],
+        "coordinates": {
+          "latitude": 29.391944444,
+          "longitude": 79.454166666
+        },
+        "externalIds": {
+          "wikidata": "Q773213",
+          "wikipedia": "https://en.wikipedia.org/wiki/Nainital"
+        },
+        "sourceTier": 2,
+        "designations": [],
+        "popularity": "emerging",
+        "region": {
+          "qid": "Q1499",
+          "name": "Uttarakhand",
+          "kind": "state"
+        },
+        "parentQid": "Q1797306",
+        "shortDescription": null,
+        "description": null,
+        "city": null,
+        "images": [
+          {
+            "commonsUrl": "http://commons.wikimedia.org/wiki/Special:FilePath/Nainital.jpg"
+          }
+        ],
+        "verified": false,
+        "published": false,
+        "needsReview": false,
+        "reviewNotes": []
+      },
+      "confidence": "high",
+      "reason": "name key \"nainital\" and 590m apart",
+      "withinBatch": true
+    }
+  ]
+}

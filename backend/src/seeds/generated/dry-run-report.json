@@ -1,0 +1,2625 @@
+{
+  "generatedAt": "2026-08-09T11:30:17.161Z",
+  "dryRun": true,
+  "regionsCovered": 36,
+  "summary": {
+    "raw": 11487,
+    "kept": 3015,
+    "byCategory": {
+      "heritage": 526,
+      "nature": 424,
+      "religious": 1603,
+      "adventure": 23,
+      "wildlife": 206,
+      "beach": 75,
+      "hill-station": 29,
+      "museum": 129
+    },
+    "tier1": 605,
+    "newRecords": 2926,
+    "enrich": 29,
+    "review": 32,
+    "incompleteRegions": []
+  },
+  "perRegion": [
+    {
+      "region": {
+        "qid": "Q66743",
+        "name": "Puducherry",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 50,
+        "accepted": 19,
+        "rejected": 31,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 24,
+          "class not in the tourism allowlist": 6,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 13,
+          "nature": 2,
+          "beach": 1,
+          "heritage": 2,
+          "museum": 1
+        },
+        "tier1": 2,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q39715",
+          "count": 1
+        },
+        {
+          "qid": "Q575759",
+          "count": 1
+        },
+        {
+          "qid": "Q5003624",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        },
+        {
+          "qid": "Q3351682",
+          "count": 1
+        },
+        {
+          "qid": "Q43229",
+          "count": 1
+        },
+        {
+          "qid": "Q466449",
+          "count": 1
+        },
+        {
+          "qid": "Q2085381",
+          "count": 1
+        },
+        {
+          "qid": "Q2511322",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q200667",
+        "name": "Ladakh",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 137,
+        "accepted": 61,
+        "rejected": 76,
+        "byReason": {
+          "coordinates outside India": 1,
+          "excluded class (settlement, infrastructure, institution)": 66,
+          "class not in the tourism allowlist": 8,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 19,
+          "religious": 30,
+          "heritage": 3,
+          "museum": 1,
+          "adventure": 7,
+          "wildlife": 1
+        },
+        "tier1": 13,
+        "needsReview": 2
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q15239622",
+          "count": 2
+        },
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q75520",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q180987",
+          "count": 1
+        },
+        {
+          "qid": "Q3113008",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q677037",
+        "name": "Telangana",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 653,
+        "accepted": 96,
+        "rejected": 557,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 484,
+          "class not in the tourism allowlist": 73
+        },
+        "byCategory": {
+          "religious": 54,
+          "heritage": 17,
+          "nature": 15,
+          "wildlife": 5,
+          "museum": 5
+        },
+        "tier1": 6,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987738",
+          "count": 11
+        },
+        {
+          "qid": "Q5739200",
+          "count": 9
+        },
+        {
+          "qid": "Q2416723",
+          "count": 2
+        },
+        {
+          "qid": "Q853854",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q131572376",
+          "count": 2
+        },
+        {
+          "qid": "Q1143635",
+          "count": 2
+        },
+        {
+          "qid": "Q330284",
+          "count": 2
+        },
+        {
+          "qid": "Q655686",
+          "count": 2
+        },
+        {
+          "qid": "Q494829",
+          "count": 2
+        },
+        {
+          "qid": "Q537127",
+          "count": 2
+        },
+        {
+          "qid": "Q1378975",
+          "count": 2
+        },
+        {
+          "qid": "Q4858146",
+          "count": 2
+        },
+        {
+          "qid": "Q179700",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q9357528",
+        "name": "National Capital Territory of Delhi",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 336,
+        "accepted": 84,
+        "rejected": 252,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 167,
+          "class not in the tourism allowlist": 85
+        },
+        "byCategory": {
+          "museum": 14,
+          "religious": 30,
+          "heritage": 33,
+          "nature": 7
+        },
+        "tier1": 33,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q53060",
+          "count": 4
+        },
+        {
+          "qid": "Q1497364",
+          "count": 4
+        },
+        {
+          "qid": "Q17431399",
+          "count": 4
+        },
+        {
+          "qid": "Q3351682",
+          "count": 3
+        },
+        {
+          "qid": "Q6988184",
+          "count": 3
+        },
+        {
+          "qid": "Q2639699",
+          "count": 2
+        },
+        {
+          "qid": "Q1143635",
+          "count": 2
+        },
+        {
+          "qid": "Q219760",
+          "count": 2
+        },
+        {
+          "qid": "Q12518",
+          "count": 2
+        },
+        {
+          "qid": "Q1378975",
+          "count": 2
+        },
+        {
+          "qid": "Q1076486",
+          "count": 2
+        },
+        {
+          "qid": "Q79007",
+          "count": 2
+        },
+        {
+          "qid": "Q7138926",
+          "count": 2
+        },
+        {
+          "qid": "Q179700",
+          "count": 1
+        },
+        {
+          "qid": "Q179057",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q66278313",
+        "name": "Jammu and Kashmir",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 222,
+        "accepted": 67,
+        "rejected": 155,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 122,
+          "class not in the tourism allowlist": 32,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 18,
+          "heritage": 11,
+          "nature": 26,
+          "wildlife": 5,
+          "museum": 2,
+          "adventure": 3,
+          "hill-station": 2
+        },
+        "tier1": 14,
+        "needsReview": 3
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1107656",
+          "count": 4
+        },
+        {
+          "qid": "Q1454820",
+          "count": 3
+        },
+        {
+          "qid": "Q2319498",
+          "count": 2
+        },
+        {
+          "qid": "Q1200957",
+          "count": 2
+        },
+        {
+          "qid": "Q1497364",
+          "count": 2
+        },
+        {
+          "qid": "Q5588790",
+          "count": 2
+        },
+        {
+          "qid": "Q1088552",
+          "count": 2
+        },
+        {
+          "qid": "Q832778",
+          "count": 2
+        },
+        {
+          "qid": "Q695850",
+          "count": 2
+        },
+        {
+          "qid": "Q125971696",
+          "count": 1
+        },
+        {
+          "qid": "Q697295",
+          "count": 1
+        },
+        {
+          "qid": "Q19610511",
+          "count": 1
+        },
+        {
+          "qid": "Q2097994",
+          "count": 1
+        },
+        {
+          "qid": "Q174782",
+          "count": 1
+        },
+        {
+          "qid": "Q4735538",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q77997266",
+        "name": "Dadra and Nagar Haveli and Daman and Diu",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 13,
+        "accepted": 4,
+        "rejected": 9,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 7,
+          "class not in the tourism allowlist": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "beach": 1,
+          "heritage": 2,
+          "religious": 1
+        },
+        "tier1": 2,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987739",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q120971341",
+        "name": "Chandigarh",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 28,
+        "accepted": 6,
+        "rejected": 22,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 18,
+          "class not in the tourism allowlist": 4
+        },
+        "byCategory": {
+          "museum": 1,
+          "heritage": 3,
+          "wildlife": 1,
+          "nature": 1
+        },
+        "tier1": 0,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1759852",
+          "count": 1
+        },
+        {
+          "qid": "Q230752",
+          "count": 1
+        },
+        {
+          "qid": "Q1497375",
+          "count": 1
+        },
+        {
+          "qid": "Q1220959",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1061",
+        "name": "Gujarat",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 506,
+        "accepted": 184,
+        "rejected": 322,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 254,
+          "class not in the tourism allowlist": 66,
+          "the region entity itself": 1,
+          "coordinates outside India": 1
+        },
+        "byCategory": {
+          "heritage": 44,
+          "religious": 83,
+          "nature": 24,
+          "museum": 13,
+          "wildlife": 12,
+          "hill-station": 3,
+          "beach": 5
+        },
+        "tier1": 67,
+        "needsReview": 10
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1068842",
+          "count": 3
+        },
+        {
+          "qid": "Q13409250",
+          "count": 3
+        },
+        {
+          "qid": "Q6617741",
+          "count": 2
+        },
+        {
+          "qid": "Q3497167",
+          "count": 2
+        },
+        {
+          "qid": "Q1021645",
+          "count": 2
+        },
+        {
+          "qid": "Q31367672",
+          "count": 2
+        },
+        {
+          "qid": "Q15310171",
+          "count": 1
+        },
+        {
+          "qid": "Q1411287",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q179700",
+          "count": 1
+        },
+        {
+          "qid": "Q1779653",
+          "count": 1
+        },
+        {
+          "qid": "Q3498533",
+          "count": 1
+        },
+        {
+          "qid": "Q81851",
+          "count": 1
+        },
+        {
+          "qid": "Q240854",
+          "count": 1
+        },
+        {
+          "qid": "Q925352",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1159",
+        "name": "Andhra Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 976,
+        "accepted": 90,
+        "rejected": 886,
+        "byReason": {
+          "the region entity itself": 1,
+          "excluded class (settlement, infrastructure, institution)": 832,
+          "class not in the tourism allowlist": 53
+        },
+        "byCategory": {
+          "wildlife": 8,
+          "nature": 18,
+          "religious": 47,
+          "heritage": 11,
+          "museum": 2,
+          "beach": 4
+        },
+        "tier1": 13,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q494829",
+          "count": 6
+        },
+        {
+          "qid": "Q744099",
+          "count": 3
+        },
+        {
+          "qid": "Q350495",
+          "count": 2
+        },
+        {
+          "qid": "Q27881680",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        },
+        {
+          "qid": "Q1584134",
+          "count": 2
+        },
+        {
+          "qid": "Q245016",
+          "count": 2
+        },
+        {
+          "qid": "Q39715",
+          "count": 2
+        },
+        {
+          "qid": "Q3329412",
+          "count": 2
+        },
+        {
+          "qid": "Q162602",
+          "count": 1
+        },
+        {
+          "qid": "Q1907114",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q200250",
+          "count": 1
+        },
+        {
+          "qid": "Q54375413",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1162",
+        "name": "Arunachal Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 49,
+        "accepted": 14,
+        "rejected": 35,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 32,
+          "class not in the tourism allowlist": 3
+        },
+        "byCategory": {
+          "adventure": 2,
+          "wildlife": 4,
+          "religious": 2,
+          "nature": 4,
+          "museum": 1,
+          "heritage": 1
+        },
+        "tier1": 2,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q695850",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        },
+        {
+          "qid": "Q2354973",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1164",
+        "name": "Assam",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 204,
+        "accepted": 47,
+        "rejected": 157,
+        "byReason": {
+          "class not in the tourism allowlist": 23,
+          "excluded class (settlement, infrastructure, institution)": 132,
+          "no usable name": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 27,
+          "wildlife": 9,
+          "heritage": 5,
+          "beach": 1,
+          "nature": 3,
+          "museum": 2
+        },
+        "tier1": 11,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q7426457",
+          "count": 3
+        },
+        {
+          "qid": "Q498002",
+          "count": 1
+        },
+        {
+          "qid": "Q178561",
+          "count": 1
+        },
+        {
+          "qid": "Q38723",
+          "count": 1
+        },
+        {
+          "qid": "Q12353044",
+          "count": 1
+        },
+        {
+          "qid": "Q3253281",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q355304",
+          "count": 1
+        },
+        {
+          "qid": "Q7315273",
+          "count": 1
+        },
+        {
+          "qid": "Q148319",
+          "count": 1
+        },
+        {
+          "qid": "Q18247357",
+          "count": 1
+        },
+        {
+          "qid": "Q120804029",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q10855424",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1165",
+        "name": "Bihar",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 264,
+        "accepted": 36,
+        "rejected": 228,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 203,
+          "class not in the tourism allowlist": 24,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 8,
+          "nature": 11,
+          "heritage": 12,
+          "museum": 3,
+          "wildlife": 2
+        },
+        "tier1": 6,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q180987",
+          "count": 4
+        },
+        {
+          "qid": "Q179700",
+          "count": 2
+        },
+        {
+          "qid": "Q1210334",
+          "count": 1
+        },
+        {
+          "qid": "Q5393308",
+          "count": 1
+        },
+        {
+          "qid": "Q811534",
+          "count": 1
+        },
+        {
+          "qid": "Q1385169",
+          "count": 1
+        },
+        {
+          "qid": "Q9842",
+          "count": 1
+        },
+        {
+          "qid": "Q968159",
+          "count": 1
+        },
+        {
+          "qid": "Q17399019",
+          "count": 1
+        },
+        {
+          "qid": "Q466449",
+          "count": 1
+        },
+        {
+          "qid": "Q15661340",
+          "count": 1
+        },
+        {
+          "qid": "Q1456873",
+          "count": 1
+        },
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q122987713",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1171",
+        "name": "Goa",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 139,
+        "accepted": 51,
+        "rejected": 88,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 78,
+          "class not in the tourism allowlist": 9,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 25,
+          "heritage": 10,
+          "wildlife": 3,
+          "beach": 4,
+          "museum": 6,
+          "nature": 3
+        },
+        "tier1": 10,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q6981985",
+          "count": 1
+        },
+        {
+          "qid": "Q2983893",
+          "count": 1
+        },
+        {
+          "qid": "Q12104174",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q178885",
+          "count": 1
+        },
+        {
+          "qid": "Q537127",
+          "count": 1
+        },
+        {
+          "qid": "Q143912",
+          "count": 1
+        },
+        {
+          "qid": "Q9259",
+          "count": 1
+        },
+        {
+          "qid": "Q18247357",
+          "count": 1
+        },
+        {
+          "qid": "Q108325",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1168",
+        "name": "Chhattisgarh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 93,
+        "accepted": 34,
+        "rejected": 59,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 50,
+          "class not in the tourism allowlist": 8,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 7,
+          "wildlife": 4,
+          "heritage": 4,
+          "religious": 18,
+          "hill-station": 1
+        },
+        "tier1": 9,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q43501",
+          "count": 2
+        },
+        {
+          "qid": "Q2887554",
+          "count": 1
+        },
+        {
+          "qid": "Q83405",
+          "count": 1
+        },
+        {
+          "qid": "Q3329412",
+          "count": 1
+        },
+        {
+          "qid": "Q98929991",
+          "count": 1
+        },
+        {
+          "qid": "Q1759852",
+          "count": 1
+        },
+        {
+          "qid": "Q4959031",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1174",
+        "name": "Haryana",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 150,
+        "accepted": 32,
+        "rejected": 118,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 107,
+          "class not in the tourism allowlist": 10,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 2,
+          "museum": 4,
+          "religious": 8,
+          "heritage": 12,
+          "nature": 6
+        },
+        "tier1": 10,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q170321",
+          "count": 1
+        },
+        {
+          "qid": "Q1107656",
+          "count": 1
+        },
+        {
+          "qid": "Q350495",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q740326",
+          "count": 1
+        },
+        {
+          "qid": "Q18704634",
+          "count": 1
+        },
+        {
+          "qid": "Q380093",
+          "count": 1
+        },
+        {
+          "qid": "Q57178953",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1177",
+        "name": "Himachal Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 220,
+        "accepted": 60,
+        "rejected": 160,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 143,
+          "the region entity itself": 1,
+          "class not in the tourism allowlist": 16
+        },
+        "byCategory": {
+          "nature": 17,
+          "adventure": 5,
+          "religious": 25,
+          "hill-station": 3,
+          "wildlife": 5,
+          "heritage": 3,
+          "museum": 2
+        },
+        "tier1": 10,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q728937",
+          "count": 2
+        },
+        {
+          "qid": "Q57178953",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q15284",
+          "count": 1
+        },
+        {
+          "qid": "Q179700",
+          "count": 1
+        },
+        {
+          "qid": "Q7944",
+          "count": 1
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q420962",
+          "count": 1
+        },
+        {
+          "qid": "Q1112477",
+          "count": 1
+        },
+        {
+          "qid": "Q2354973",
+          "count": 1
+        },
+        {
+          "qid": "Q532",
+          "count": 1
+        },
+        {
+          "qid": "Q24354",
+          "count": 1
+        },
+        {
+          "qid": "Q1664720",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q481289",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1186",
+        "name": "Kerala",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1052,
+        "accepted": 271,
+        "rejected": 781,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 713,
+          "class not in the tourism allowlist": 67,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "museum": 14,
+          "wildlife": 14,
+          "religious": 180,
+          "heritage": 20,
+          "beach": 15,
+          "nature": 24,
+          "hill-station": 4
+        },
+        "tier1": 19,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q39715",
+          "count": 15
+        },
+        {
+          "qid": "Q3497167",
+          "count": 4
+        },
+        {
+          "qid": "Q1244922",
+          "count": 2
+        },
+        {
+          "qid": "Q98929991",
+          "count": 2
+        },
+        {
+          "qid": "Q2714144",
+          "count": 2
+        },
+        {
+          "qid": "Q123537029",
+          "count": 2
+        },
+        {
+          "qid": "Q7680362",
+          "count": 2
+        },
+        {
+          "qid": "Q15284",
+          "count": 2
+        },
+        {
+          "qid": "Q6621940",
+          "count": 2
+        },
+        {
+          "qid": "Q6958514",
+          "count": 2
+        },
+        {
+          "qid": "Q10594991",
+          "count": 1
+        },
+        {
+          "qid": "Q109106151",
+          "count": 1
+        },
+        {
+          "qid": "Q3660535",
+          "count": 1
+        },
+        {
+          "qid": "Q47089",
+          "count": 1
+        },
+        {
+          "qid": "Q28564",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1184",
+        "name": "Jharkhand",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 155,
+        "accepted": 20,
+        "rejected": 135,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 122,
+          "class not in the tourism allowlist": 12,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 9,
+          "wildlife": 2,
+          "nature": 8,
+          "heritage": 1
+        },
+        "tier1": 0,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q3351682",
+          "count": 1
+        },
+        {
+          "qid": "Q57178953",
+          "count": 1
+        },
+        {
+          "qid": "Q6936225",
+          "count": 1
+        },
+        {
+          "qid": "Q125907347",
+          "count": 1
+        },
+        {
+          "qid": "Q12091026",
+          "count": 1
+        },
+        {
+          "qid": "Q3146899",
+          "count": 1
+        },
+        {
+          "qid": "Q269770",
+          "count": 1
+        },
+        {
+          "qid": "Q1076486",
+          "count": 1
+        },
+        {
+          "qid": "Q811430",
+          "count": 1
+        },
+        {
+          "qid": "Q58621988",
+          "count": 1
+        },
+        {
+          "qid": "Q122987723",
+          "count": 1
+        },
+        {
+          "qid": "Q56242215",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1185",
+        "name": "Karnataka",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 974,
+        "accepted": 278,
+        "rejected": 696,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 616,
+          "class not in the tourism allowlist": 76,
+          "the region entity itself": 1,
+          "coordinates outside India": 2,
+          "no usable name": 1
+        },
+        "byCategory": {
+          "heritage": 38,
+          "religious": 172,
+          "wildlife": 18,
+          "nature": 34,
+          "adventure": 1,
+          "hill-station": 2,
+          "beach": 4,
+          "museum": 9
+        },
+        "tier1": 82,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q7130304",
+          "count": 4
+        },
+        {
+          "qid": "Q24354",
+          "count": 3
+        },
+        {
+          "qid": "Q687312",
+          "count": 2
+        },
+        {
+          "qid": "Q58621988",
+          "count": 2
+        },
+        {
+          "qid": "Q122987724",
+          "count": 2
+        },
+        {
+          "qid": "Q1003207",
+          "count": 2
+        },
+        {
+          "qid": "Q1779653",
+          "count": 2
+        },
+        {
+          "qid": "Q5739135",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q159334",
+          "count": 2
+        },
+        {
+          "qid": "Q1007870",
+          "count": 2
+        },
+        {
+          "qid": "Q3364296",
+          "count": 2
+        },
+        {
+          "qid": "Q1640824",
+          "count": 2
+        },
+        {
+          "qid": "Q3257686",
+          "count": 1
+        },
+        {
+          "qid": "Q295469",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1191",
+        "name": "Maharashtra",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 935,
+        "accepted": 272,
+        "rejected": 663,
+        "byReason": {
+          "class not in the tourism allowlist": 111,
+          "excluded class (settlement, infrastructure, institution)": 550,
+          "the region entity itself": 1,
+          "no usable name": 1
+        },
+        "byCategory": {
+          "nature": 41,
+          "wildlife": 15,
+          "adventure": 3,
+          "religious": 58,
+          "heritage": 132,
+          "beach": 8,
+          "hill-station": 6,
+          "museum": 9
+        },
+        "tier1": 69,
+        "needsReview": 7
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q20097897",
+          "count": 5
+        },
+        {
+          "qid": "Q3497167",
+          "count": 4
+        },
+        {
+          "qid": "Q41253",
+          "count": 4
+        },
+        {
+          "qid": "Q24354",
+          "count": 3
+        },
+        {
+          "qid": "Q738570",
+          "count": 3
+        },
+        {
+          "qid": "Q3146899",
+          "count": 2
+        },
+        {
+          "qid": "Q7315155",
+          "count": 2
+        },
+        {
+          "qid": "Q15206795",
+          "count": 2
+        },
+        {
+          "qid": "Q1076486",
+          "count": 2
+        },
+        {
+          "qid": "Q112684326",
+          "count": 2
+        },
+        {
+          "qid": "Q134447",
+          "count": 2
+        },
+        {
+          "qid": "Q179700",
+          "count": 2
+        },
+        {
+          "qid": "Q57178953",
+          "count": 2
+        },
+        {
+          "qid": "Q245016",
+          "count": 2
+        },
+        {
+          "qid": "Q174782",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1188",
+        "name": "Madhya Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 341,
+        "accepted": 126,
+        "rejected": 215,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 188,
+          "class not in the tourism allowlist": 26,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 17,
+          "nature": 14,
+          "heritage": 27,
+          "religious": 64,
+          "hill-station": 1,
+          "museum": 3
+        },
+        "tier1": 46,
+        "needsReview": 5
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q124669069",
+          "count": 2
+        },
+        {
+          "qid": "Q58621988",
+          "count": 2
+        },
+        {
+          "qid": "Q16887380",
+          "count": 2
+        },
+        {
+          "qid": "Q3329412",
+          "count": 2
+        },
+        {
+          "qid": "Q179049",
+          "count": 1
+        },
+        {
+          "qid": "Q14545229",
+          "count": 1
+        },
+        {
+          "qid": "Q1640824",
+          "count": 1
+        },
+        {
+          "qid": "Q9381142",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q17334923",
+          "count": 1
+        },
+        {
+          "qid": "Q27096213",
+          "count": 1
+        },
+        {
+          "qid": "Q54375465",
+          "count": 1
+        },
+        {
+          "qid": "Q1930585",
+          "count": 1
+        },
+        {
+          "qid": "Q98929991",
+          "count": 1
+        },
+        {
+          "qid": "Q2887554",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1195",
+        "name": "Meghalaya",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 34,
+        "accepted": 11,
+        "rejected": 23,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 19,
+          "the region entity itself": 1,
+          "class not in the tourism allowlist": 3
+        },
+        "byCategory": {
+          "wildlife": 2,
+          "nature": 7,
+          "religious": 2
+        },
+        "tier1": 1,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987730",
+          "count": 1
+        },
+        {
+          "qid": "Q18349989",
+          "count": 1
+        },
+        {
+          "qid": "Q75520",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1193",
+        "name": "Manipur",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 41,
+        "accepted": 15,
+        "rejected": 26,
+        "byReason": {
+          "class not in the tourism allowlist": 4,
+          "excluded class (settlement, infrastructure, institution)": 21,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 4,
+          "museum": 3,
+          "nature": 1,
+          "religious": 5,
+          "heritage": 2
+        },
+        "tier1": 1,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q179700",
+          "count": 1
+        },
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q132510",
+          "count": 1
+        },
+        {
+          "qid": "Q62447",
+          "count": 1
+        },
+        {
+          "qid": "Q534159",
+          "count": 1
+        },
+        {
+          "qid": "Q11875349",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1356",
+        "name": "West Bengal",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 834,
+        "accepted": 87,
+        "rejected": 747,
+        "byReason": {
+          "class not in the tourism allowlist": 100,
+          "excluded class (settlement, infrastructure, institution)": 645,
+          "the region entity itself": 1,
+          "no usable name": 1
+        },
+        "byCategory": {
+          "religious": 56,
+          "wildlife": 11,
+          "nature": 7,
+          "heritage": 6,
+          "museum": 7
+        },
+        "tier1": 23,
+        "needsReview": 2
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q122987743",
+          "count": 8
+        },
+        {
+          "qid": "Q41253",
+          "count": 6
+        },
+        {
+          "qid": "Q1143635",
+          "count": 4
+        },
+        {
+          "qid": "Q81103",
+          "count": 3
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q1411996",
+          "count": 2
+        },
+        {
+          "qid": "Q4421",
+          "count": 2
+        },
+        {
+          "qid": "Q1429218",
+          "count": 2
+        },
+        {
+          "qid": "Q105074756",
+          "count": 2
+        },
+        {
+          "qid": "Q4284971",
+          "count": 2
+        },
+        {
+          "qid": "Q167346",
+          "count": 2
+        },
+        {
+          "qid": "Q58621988",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q1021290",
+          "count": 2
+        },
+        {
+          "qid": "Q172827",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1363",
+        "name": "Tripura",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 43,
+        "accepted": 8,
+        "rejected": 35,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 33,
+          "class not in the tourism allowlist": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 5,
+          "museum": 1,
+          "heritage": 2
+        },
+        "tier1": 2,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q3146899",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1437",
+        "name": "Rajasthan",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 420,
+        "accepted": 132,
+        "rejected": 288,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 236,
+          "class not in the tourism allowlist": 50,
+          "coordinates outside India": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 48,
+          "wildlife": 11,
+          "hill-station": 1,
+          "heritage": 46,
+          "adventure": 1,
+          "nature": 18,
+          "museum": 7
+        },
+        "tier1": 31,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q695850",
+          "count": 3
+        },
+        {
+          "qid": "Q53060",
+          "count": 2
+        },
+        {
+          "qid": "Q321053",
+          "count": 2
+        },
+        {
+          "qid": "Q122987735",
+          "count": 2
+        },
+        {
+          "qid": "Q16887380",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q288514",
+          "count": 2
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q12518",
+          "count": 2
+        },
+        {
+          "qid": "Q4439311",
+          "count": 2
+        },
+        {
+          "qid": "Q245016",
+          "count": 1
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q736917",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1445",
+        "name": "Tamil Nadu",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 1071,
+        "accepted": 435,
+        "rejected": 636,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 568,
+          "class not in the tourism allowlist": 67,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 362,
+          "heritage": 26,
+          "nature": 21,
+          "wildlife": 16,
+          "hill-station": 4,
+          "museum": 3,
+          "beach": 3
+        },
+        "tier1": 46,
+        "needsReview": 3
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q54375510",
+          "count": 2
+        },
+        {
+          "qid": "Q6017969",
+          "count": 2
+        },
+        {
+          "qid": "Q39715",
+          "count": 2
+        },
+        {
+          "qid": "Q162602",
+          "count": 2
+        },
+        {
+          "qid": "Q56061",
+          "count": 2
+        },
+        {
+          "qid": "Q3520135",
+          "count": 2
+        },
+        {
+          "qid": "Q4927168",
+          "count": 2
+        },
+        {
+          "qid": "Q123009250",
+          "count": 2
+        },
+        {
+          "qid": "Q7315273",
+          "count": 2
+        },
+        {
+          "qid": "Q3497167",
+          "count": 2
+        },
+        {
+          "qid": "Q6981985",
+          "count": 2
+        },
+        {
+          "qid": "Q122987736",
+          "count": 2
+        },
+        {
+          "qid": "Q18704634",
+          "count": 1
+        },
+        {
+          "qid": "Q283202",
+          "count": 1
+        },
+        {
+          "qid": "Q184356",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1498",
+        "name": "Uttar Pradesh",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 555,
+        "accepted": 138,
+        "rejected": 417,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 336,
+          "class not in the tourism allowlist": 74,
+          "coordinates outside India": 1,
+          "no usable name": 6
+        },
+        "byCategory": {
+          "religious": 84,
+          "wildlife": 10,
+          "heritage": 32,
+          "nature": 5,
+          "museum": 7
+        },
+        "tier1": 36,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1010155",
+          "count": 7
+        },
+        {
+          "qid": "Q3351682",
+          "count": 4
+        },
+        {
+          "qid": "Q57178953",
+          "count": 4
+        },
+        {
+          "qid": "Q180987",
+          "count": 3
+        },
+        {
+          "qid": "Q1107656",
+          "count": 2
+        },
+        {
+          "qid": "Q1081138",
+          "count": 2
+        },
+        {
+          "qid": "Q2639699",
+          "count": 2
+        },
+        {
+          "qid": "Q1497364",
+          "count": 2
+        },
+        {
+          "qid": "Q141140",
+          "count": 2
+        },
+        {
+          "qid": "Q5503",
+          "count": 2
+        },
+        {
+          "qid": "Q853854",
+          "count": 2
+        },
+        {
+          "qid": "Q3199915",
+          "count": 1
+        },
+        {
+          "qid": "Q29052406",
+          "count": 1
+        },
+        {
+          "qid": "Q1620908",
+          "count": 1
+        },
+        {
+          "qid": "Q12284",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1499",
+        "name": "Uttarakhand",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 244,
+        "accepted": 80,
+        "rejected": 164,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 132,
+          "class not in the tourism allowlist": 31,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 9,
+          "nature": 39,
+          "religious": 29,
+          "hill-station": 2,
+          "adventure": 1
+        },
+        "tier1": 7,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q57178953",
+          "count": 6
+        },
+        {
+          "qid": "Q4588528",
+          "count": 2
+        },
+        {
+          "qid": "Q58621988",
+          "count": 2
+        },
+        {
+          "qid": "Q350495",
+          "count": 2
+        },
+        {
+          "qid": "Q269770",
+          "count": 2
+        },
+        {
+          "qid": "Q1664720",
+          "count": 2
+        },
+        {
+          "qid": "Q1254933",
+          "count": 1
+        },
+        {
+          "qid": "Q35273",
+          "count": 1
+        },
+        {
+          "qid": "Q1062138",
+          "count": 1
+        },
+        {
+          "qid": "Q339353",
+          "count": 1
+        },
+        {
+          "qid": "Q1244922",
+          "count": 1
+        },
+        {
+          "qid": "Q1125269",
+          "count": 1
+        },
+        {
+          "qid": "Q870545",
+          "count": 1
+        },
+        {
+          "qid": "Q1190554",
+          "count": 1
+        },
+        {
+          "qid": "Q122987741",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1502",
+        "name": "Mizoram",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 41,
+        "accepted": 10,
+        "rejected": 31,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 29,
+          "class not in the tourism allowlist": 1,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 5,
+          "heritage": 2,
+          "museum": 1,
+          "wildlife": 1,
+          "religious": 1
+        },
+        "tier1": 0,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1076486",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1505",
+        "name": "Sikkim",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 79,
+        "accepted": 43,
+        "rejected": 36,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 33,
+          "the region entity itself": 1,
+          "class not in the tourism allowlist": 2
+        },
+        "byCategory": {
+          "nature": 19,
+          "religious": 19,
+          "wildlife": 4,
+          "heritage": 1
+        },
+        "tier1": 4,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1139682",
+          "count": 1
+        },
+        {
+          "qid": "Q27916659",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q1599",
+        "name": "Nagaland",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 36,
+        "accepted": 7,
+        "rejected": 29,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 27,
+          "class not in the tourism allowlist": 2
+        },
+        "byCategory": {
+          "religious": 5,
+          "nature": 1,
+          "heritage": 1
+        },
+        "tier1": 1,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q14750991",
+          "count": 1
+        },
+        {
+          "qid": "Q56242063",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q22048",
+        "name": "Odisha",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 321,
+        "accepted": 122,
+        "rejected": 199,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 184,
+          "class not in the tourism allowlist": 14,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "nature": 16,
+          "religious": 90,
+          "heritage": 8,
+          "wildlife": 3,
+          "beach": 3,
+          "museum": 2
+        },
+        "tier1": 23,
+        "needsReview": 4
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q3947",
+          "count": 1
+        },
+        {
+          "qid": "Q1046088",
+          "count": 1
+        },
+        {
+          "qid": "Q5783996",
+          "count": 1
+        },
+        {
+          "qid": "Q1088552",
+          "count": 1
+        },
+        {
+          "qid": "Q159334",
+          "count": 1
+        },
+        {
+          "qid": "Q165862",
+          "count": 1
+        },
+        {
+          "qid": "Q2641653",
+          "count": 1
+        },
+        {
+          "qid": "Q54375487",
+          "count": 1
+        },
+        {
+          "qid": "Q19756",
+          "count": 1
+        },
+        {
+          "qid": "Q44782",
+          "count": 1
+        },
+        {
+          "qid": "Q187223",
+          "count": 1
+        },
+        {
+          "qid": "Q22022298",
+          "count": 1
+        },
+        {
+          "qid": "Q58621988",
+          "count": 1
+        },
+        {
+          "qid": "Q24398318",
+          "count": 1
+        },
+        {
+          "qid": "Q7698769",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q22424",
+        "name": "Punjab",
+        "kind": "state"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 217,
+        "accepted": 40,
+        "rejected": 177,
+        "byReason": {
+          "excluded class (settlement, infrastructure, institution)": 153,
+          "class not in the tourism allowlist": 23,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "religious": 24,
+          "heritage": 9,
+          "museum": 6,
+          "nature": 1
+        },
+        "tier1": 6,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1244922",
+          "count": 2
+        },
+        {
+          "qid": "Q4316623",
+          "count": 2
+        },
+        {
+          "qid": "Q57178953",
+          "count": 2
+        },
+        {
+          "qid": "Q200250",
+          "count": 2
+        },
+        {
+          "qid": "Q186347",
+          "count": 2
+        },
+        {
+          "qid": "Q56061",
+          "count": 1
+        },
+        {
+          "qid": "Q51929311",
+          "count": 1
+        },
+        {
+          "qid": "Q33742",
+          "count": 1
+        },
+        {
+          "qid": "Q34770",
+          "count": 1
+        },
+        {
+          "qid": "Q1288568",
+          "count": 1
+        },
+        {
+          "qid": "Q178561",
+          "count": 1
+        },
+        {
+          "qid": "Q728937",
+          "count": 1
+        },
+        {
+          "qid": "Q8514",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q358",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q26927",
+        "name": "Lakshadweep",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 13,
+        "accepted": 6,
+        "rejected": 7,
+        "byReason": {
+          "the region entity itself": 1,
+          "class not in the tourism allowlist": 4,
+          "excluded class (settlement, infrastructure, institution)": 2
+        },
+        "byCategory": {
+          "beach": 6
+        },
+        "tier1": 0,
+        "needsReview": 0
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q1402592",
+          "count": 2
+        },
+        {
+          "qid": "Q42523",
+          "count": 1
+        },
+        {
+          "qid": "Q39715",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "region": {
+        "qid": "Q40888",
+        "name": "Andaman and Nicobar Islands",
+        "kind": "union-territory"
+      },
+      "strategy": "whole-region",
+      "incomplete": false,
+      "stats": {
+        "raw": 41,
+        "accepted": 29,
+        "rejected": 12,
+        "byReason": {
+          "class not in the tourism allowlist": 7,
+          "excluded class (settlement, infrastructure, institution)": 4,
+          "the region entity itself": 1
+        },
+        "byCategory": {
+          "wildlife": 8,
+          "beach": 20,
+          "religious": 1
+        },
+        "tier1": 0,
+        "needsReview": 1
+      },
+      "unrecognisedClasses": [
+        {
+          "qid": "Q33837",
+          "count": 2
+        },
+        {
+          "qid": "Q10500763",
+          "count": 1
+        },
+        {
+          "qid": "Q113150763",
+          "count": 1
+        },
+        {
+          "qid": "Q1161185",
+          "count": 1
+        },
+        {
+          "qid": "Q695850",
+          "count": 1
+        },
+        {
+          "qid": "Q1402592",
+          "count": 1
+        },
+        {
+          "qid": "Q6617741",
+          "count": 1
+        },
+        {
+          "qid": "Q191992",
+          "count": 1
+        }
+      ]
+    }
+  ],
+  "failures": []
+}

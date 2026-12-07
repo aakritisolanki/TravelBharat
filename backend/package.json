@@ -21,7 +21,8 @@
     "db:verify": "node src/seeds/verify.js",
     "images:fetch": "node src/seeds/fetch-images.js",
     "user:create": "node src/seeds/create-user.js",
-    "perf": "node scripts/benchmark.js"
+    "perf": "node scripts/benchmark.js",
+    "import:dry-run": "node scripts/dry-run-import.js"
   },
   "dependencies": {
     "bcryptjs": "^3.0.2",

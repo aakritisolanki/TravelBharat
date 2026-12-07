@@ -3,8 +3,11 @@ import {
   classify,
   CLASS_TO_CATEGORY,
   EXCLUDED_CLASSES,
+  SETTLEMENT_CLASSES,
+  STRONG_TOURISM_CLASSES,
   CATEGORY_PRECEDENCE,
   REQUIRED_CATEGORIES,
+  deriveTags,
 } from '../src/import/taxonomy.js';
 
 /**
@@ -37,16 +40,48 @@ describe('exclusion of non-destinations', () => {
     expect(classify([qid]).included).toBe(false);
   });
 
-  it('rejects a settlement even when it also carries a tourism class', () => {
-    // A village that contains a temple is still a village, not a destination.
-    // This single rule is what keeps 1,747 Indian villages out of the import.
-    const result = classify(['Q56436498', 'Q842402']);
+  it('rejects a settlement whose only tourism signal is weak', () => {
+    // A village that happens to sit inside a "protected area" is still a
+    // village. This is what keeps 1,747 Indian villages out of the import.
+    const result = classify(['Q56436498', 'Q473972']);
     expect(result.included).toBe(false);
-    expect(result.reason).toMatch(/excluded type/);
+    expect(result.reason).toMatch(/settlement/);
   });
 
   it('rejects a station named after a monument', () => {
+    // Hard exclusions win outright, whatever else the item is.
     expect(classify(['Q55488', 'Q1785071']).included).toBe(false);
+  });
+
+  it('rejects a hamlet and an administrative taluk', () => {
+    expect(classify(['Q5084']).included).toBe(false);
+    expect(classify(['Q122987717']).included).toBe(false);
+  });
+});
+
+describe('settlements that ARE destinations', () => {
+  // A blanket settlement rule removed Goa's beaches: Calangute is a village
+  // and a beach at the same time. A strong tourism class has to win.
+  it('keeps a village that is also a beach', () => {
+    const result = classify(['Q56436498', 'Q40080']);
+    expect(result.included).toBe(true);
+    expect(result.category).toBe('beach');
+  });
+
+  it('keeps a town that is also a World Heritage archaeological site', () => {
+    const result = classify(['Q3957', 'Q839954']);
+    expect(result.included).toBe(true);
+    expect(result.category).toBe('heritage');
+  });
+
+  it('keeps a settlement that is also a hill station', () => {
+    expect(classify(['Q486972', 'Q2393184']).category).toBe('hill-station');
+  });
+
+  it('still rejects a settlement carrying only a weak nature class', () => {
+    // "hill" and "park" are not strong enough to promote a village.
+    expect(classify(['Q56436498', 'Q54050']).included).toBe(false);
+    expect(classify(['Q486972', 'Q22698']).included).toBe(false);
   });
 });
 
@@ -136,8 +171,20 @@ describe('reporting', () => {
 });
 
 describe('taxonomy integrity', () => {
-  it('never maps a class to both included and excluded', () => {
+  it('never maps a class to both included and hard-excluded', () => {
     const overlap = Object.keys(CLASS_TO_CATEGORY).filter((q) => EXCLUDED_CLASSES.has(q));
+    expect(overlap).toEqual([]);
+  });
+
+  it('every strong tourism class is also a mapped category', () => {
+    // A strong class that maps to nothing would promote a settlement and then
+    // fail to categorise it.
+    const unmapped = [...STRONG_TOURISM_CLASSES].filter((q) => !CLASS_TO_CATEGORY[q]);
+    expect(unmapped).toEqual([]);
+  });
+
+  it('no class is both a settlement and a hard exclusion', () => {
+    const overlap = [...SETTLEMENT_CLASSES].filter((q) => EXCLUDED_CLASSES.has(q));
     expect(overlap).toEqual([]);
   });
 
@@ -156,5 +203,37 @@ describe('taxonomy integrity', () => {
     // The brief asks for a controlled vocabulary, not dozens of overlapping
     // categories.
     expect(REQUIRED_CATEGORIES.length).toBeLessThanOrEqual(10);
+  });
+});
+
+describe('tags carry the concepts dropped as categories', () => {
+  it('tags a fort with architecture and history, not a Cultural category', () => {
+    const tags = deriveTags(['Q1785071']);
+    expect(tags).toEqual(expect.arrayContaining(['fort', 'architecture', 'historical']));
+  });
+
+  it('tags a temple as architecture, cultural and spiritual', () => {
+    const tags = deriveTags(['Q842402']);
+    expect(tags).toEqual(expect.arrayContaining(['temple', 'architecture', 'cultural', 'spiritual']));
+  });
+
+  it('adds tags from an official heritage designation', () => {
+    const tags = deriveTags(['Q839954'], ['UNESCO World Heritage Site']);
+    expect(tags).toEqual(expect.arrayContaining(['unesco', 'world-heritage']));
+  });
+
+  it('recognises an ASI monument designation', () => {
+    const tags = deriveTags(['Q1785071'], ['Monument of National Importance']);
+    expect(tags).toEqual(expect.arrayContaining(['asi', 'national-monument']));
+  });
+
+  it('returns a sorted, duplicate-free list', () => {
+    const tags = deriveTags(['Q1785071', 'Q57831']);
+    expect(tags).toEqual([...new Set(tags)].sort());
+  });
+
+  it('returns an empty list rather than inventing tags', () => {
+    expect(deriveTags([])).toEqual([]);
+    expect(deriveTags(['Q99999999'])).toEqual([]);
   });
 });

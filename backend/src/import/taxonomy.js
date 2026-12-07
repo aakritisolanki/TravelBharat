@@ -21,8 +21,18 @@
  * (1,213) and railway stations (1,136). Importing on frequency alone would
  * produce exactly the padding the brief forbids.
  */
-export const EXCLUDED_CLASSES = new Set([
-  // Settlements and administrative geography
+/**
+ * Settlements and administrative divisions.
+ *
+ * Kept SEPARATE from hard exclusions because of a real conflict: Calangute is
+ * simultaneously a beach and a village, and Mahabalipuram is a town and a
+ * World Heritage site. A blanket "also excluded, therefore reject" rule
+ * removed Goa's beaches along with the 1,747 villages.
+ *
+ * These are rejected unless the item also carries a STRONG tourism class —
+ * see `classify`.
+ */
+export const SETTLEMENT_CLASSES = new Set([
   'Q56436498', // village in India (1747)
   'Q486972', // human settlement (1213)
   'Q3957', // town (429)
@@ -35,12 +45,20 @@ export const EXCLUDED_CLASSES = new Set([
   'Q188509', // suburb (83)
   'Q18918041', // municipality of West Bengal (81)
   'Q122987710', // mandal of Andhra Pradesh (76)
+  'Q122987717', // taluk of Goa
   'Q15642541', // human-geographic territorial entity (71)
   'Q2732840', // gram panchayat (59)
   'Q2322432', // Nagar Panchayat government (28)
+  'Q5084', // hamlet
   'Q82794', // region (28)
   'Q618123', // geographical feature (40) — too vague to be an attraction
+]);
 
+/**
+ * Classes that are never a destination, whatever else the item may be.
+ * A railway station named after a fort is still a railway station.
+ */
+export const EXCLUDED_CLASSES = new Set([
   // Transport infrastructure
   'Q55488', // railway station (1136)
   'Q22808404', // station located on surface (728)
@@ -70,6 +88,10 @@ export const EXCLUDED_CLASSES = new Set([
   'Q1713379', // boys' school (36)
   'Q31855', // research institute (34)
   'Q1371037', // institute of technology (29)
+  'Q233324', // seminary
+  'Q732948', // society of apostolic life — an organisation, not a place
+  'Q1137809', // courthouse
+  'Q7075', // library — a handful are attractions, but most are not
 
   // Health, industry, utilities, politics, commerce
   'Q16917', // hospital (105)
@@ -92,6 +114,55 @@ export const EXCLUDED_CLASSES = new Set([
   // Watercourses. Rivers are rarely the attraction; the ghat, dam or valley is.
   'Q4022', // river (297)
   'Q47521', // stream (30)
+  'Q158555', // cable-stayed bridge
+]);
+
+/**
+ * Tourism classes specific enough to override a settlement classification.
+ *
+ * A place that is a village AND a beach is a beach destination. A place that
+ * is a village AND merely a "protected area" or "hill" is still just a
+ * village — those weak classes are not listed here.
+ */
+export const STRONG_TOURISM_CLASSES = new Set([
+  // Coast
+  'Q40080', // beach
+  'Q23442', // island
+  // Heritage
+  'Q1785071', // fort
+  'Q57831', // fortress
+  'Q57821', // fortification
+  'Q16560', // palace
+  'Q23413', // castle
+  'Q839954', // archaeological site
+  'Q162875', // mausoleum
+  'Q381885', // tomb
+  'Q1473950', // stepwell
+  'Q109607', // ruins
+  // Religious
+  'Q842402', // Hindu temple
+  'Q44539', // temple
+  'Q2613100', // Jain temple
+  'Q32815', // mosque
+  'Q16970', // church building
+  'Q2977', // cathedral
+  'Q163687', // basilica
+  'Q337986', // gurdwara
+  'Q44613', // monastery
+  'Q54074585', // Tibetan Buddhist monastery
+  'Q844619', // vihara
+  'Q1559394', // Gompa
+  // Nature and wildlife
+  'Q46169', // national park
+  'Q1377575', // wildlife refuge
+  'Q34038', // waterfall
+  'Q35509', // cave
+  'Q35666', // glacier
+  // Settlements that are themselves the destination
+  'Q2393184', // hill station
+  // Museums
+  'Q33506', // museum
+  'Q207694', // art museum
 ]);
 
 /**
@@ -113,6 +184,8 @@ export const CLASS_TO_CATEGORY = {
   Q44613: 'religious', // monastery
   Q163687: 'religious', // basilica — Goa's Bom Jesus
   Q16970331: 'religious', // stupa
+  Q844619: 'religious', // vihara — 6 in Sikkim alone; missed by the first pass
+  Q1091037: 'religious', // chorten
 
   // ----------------------------------------------------------------- Heritage
   Q1785071: 'heritage', // fort (226)
@@ -125,9 +198,14 @@ export const CLASS_TO_CATEGORY = {
   Q57831: 'heritage', // fortress (25)
   Q23413: 'heritage', // castle
   Q4989906: 'heritage', // monument
+  Q109607: 'heritage', // ruins
 
   // ------------------------------------------------------------------- Museum
   Q33506: 'museum', // museum (131)
+  Q207694: 'museum', // art museum
+  Q1970365: 'museum', // natural history museum
+  Q588140: 'museum', // science museum
+  Q2772772: 'museum', // military museum
 
   // ----------------------------------------------------------------- Wildlife
   Q473972: 'wildlife', // protected area (115)
@@ -143,6 +221,10 @@ export const CLASS_TO_CATEGORY = {
   Q35509: 'nature', // cave (50)
   Q54050: 'nature', // hill (27)
   Q39816: 'nature', // valley
+  Q22746: 'nature', // urban park
+  Q291177: 'nature', // rose garden
+  Q35666: 'nature', // glacier
+  Q211302: 'nature', // glacial lake
 
   // --------------------------------------------------------------------- Beach
   Q23442: 'beach', // island (51)
@@ -191,7 +273,7 @@ export function classify(classQids) {
   if (matched.length === 0) {
     // Distinguish "actively excluded" from "simply unknown": the second is a
     // signal that the allowlist may need widening, and is worth reporting.
-    const excluded = qids.filter((q) => EXCLUDED_CLASSES.has(q));
+    const excluded = qids.filter((q) => EXCLUDED_CLASSES.has(q) || SETTLEMENT_CLASSES.has(q));
     return {
       included: false,
       reason: excluded.length > 0 ? 'excluded class' : 'unrecognised class',
@@ -200,16 +282,35 @@ export function classify(classQids) {
   }
 
   /**
-   * An item that is BOTH a tourism class and an excluded one is usually a
-   * settlement that happens to contain a temple, or a station named after a
-   * fort. The exclusion wins — this is the rule that keeps villages out.
+   * Hard exclusions always win. A railway station named after a fort, or a
+   * school inside a palace compound, is not a destination.
    */
-  const alsoExcluded = qids.filter((q) => EXCLUDED_CLASSES.has(q));
-  if (alsoExcluded.length > 0) {
+  const hardExcluded = qids.filter((q) => EXCLUDED_CLASSES.has(q));
+  if (hardExcluded.length > 0) {
     return {
       included: false,
-      reason: `also classed as an excluded type (${alsoExcluded.join(', ')})`,
+      reason: `also classed as an excluded type (${hardExcluded.join(', ')})`,
     };
+  }
+
+  /**
+   * Settlements are rejected only when the tourism signal is weak.
+   *
+   * Calangute is a village AND a beach; Mahabalipuram is a town AND a World
+   * Heritage site. Rejecting those alongside the 1,747 plain villages removed
+   * real destinations — Goa came back with two beaches. So a settlement
+   * survives if it carries a strong, specific tourism class, and is rejected
+   * if its only tourism signal is something vague like "protected area".
+   */
+  const settlementClasses = qids.filter((q) => SETTLEMENT_CLASSES.has(q));
+  if (settlementClasses.length > 0) {
+    const strong = qids.filter((q) => STRONG_TOURISM_CLASSES.has(q));
+    if (strong.length === 0) {
+      return {
+        included: false,
+        reason: `settlement with no strong tourism class (${settlementClasses.join(', ')})`,
+      };
+    }
   }
 
   const distinct = [...new Set(matched)];
@@ -222,6 +323,114 @@ export function classify(classQids) {
     // Flagged so a reviewer can check the precedence call was sensible.
     ambiguous: distinct.length > 1 ? distinct : undefined,
   };
+}
+
+/**
+ * Descriptive tags derived from an item's classes.
+ *
+ * This is where Cultural, Architecture and Spiritual live. They were rejected
+ * as primary categories because they overlap almost completely with Heritage
+ * and Religious and would make category filtering meaningless — but the
+ * concepts are useful, so they are carried as tags, which already feed the
+ * search index and the destination page.
+ *
+ * A fort therefore ends up: category Heritage, tags [fort, architecture,
+ * historical]. A major temple: category Religious, tags [temple, architecture,
+ * cultural, spiritual, historical].
+ */
+const CLASS_TO_TAGS = {
+  // Heritage
+  Q1785071: ['fort', 'architecture', 'historical'],
+  Q57831: ['fort', 'architecture', 'historical'],
+  Q57821: ['fortification', 'architecture', 'historical'],
+  Q16560: ['palace', 'architecture', 'royal', 'historical'],
+  Q23413: ['castle', 'architecture', 'historical'],
+  Q839954: ['archaeology', 'historical', 'cultural'],
+  Q381885: ['tomb', 'architecture', 'historical'],
+  Q162875: ['mausoleum', 'architecture', 'historical'],
+  Q1473950: ['stepwell', 'architecture', 'historical', 'water'],
+  Q4989906: ['monument', 'historical'],
+
+  // Religious
+  Q842402: ['temple', 'architecture', 'spiritual', 'cultural'],
+  Q44539: ['temple', 'architecture', 'spiritual', 'cultural'],
+  Q2613100: ['jain', 'temple', 'architecture', 'spiritual'],
+  Q32815: ['mosque', 'architecture', 'spiritual'],
+  Q16970: ['church', 'architecture', 'spiritual'],
+  Q2977: ['cathedral', 'architecture', 'spiritual'],
+  Q163687: ['basilica', 'architecture', 'spiritual'],
+  Q337986: ['gurdwara', 'sikh', 'spiritual'],
+  Q44613: ['monastery', 'spiritual', 'cultural'],
+  Q54074585: ['monastery', 'buddhist', 'spiritual', 'cultural'],
+  Q1559394: ['gompa', 'buddhist', 'spiritual'],
+  Q16970331: ['stupa', 'buddhist', 'spiritual', 'historical'],
+
+  // Museum and culture
+  Q33506: ['museum', 'cultural'],
+
+  // Wildlife
+  Q46169: ['national-park', 'wildlife', 'conservation'],
+  Q1377575: ['sanctuary', 'wildlife', 'conservation'],
+  Q473972: ['protected-area', 'conservation'],
+
+  // Nature
+  Q34038: ['waterfall', 'scenic'],
+  Q23397: ['lake', 'scenic', 'water'],
+  Q35509: ['cave', 'geology'],
+  Q8502: ['mountain', 'scenic', 'trekking'],
+  Q46831: ['mountain-range', 'scenic'],
+  Q54050: ['hill', 'scenic'],
+  Q39816: ['valley', 'scenic'],
+  Q22698: ['park', 'garden'],
+
+  // Coast
+  Q40080: ['beach', 'coastal', 'scenic'],
+  Q23442: ['island', 'coastal', 'scenic'],
+
+  // Hill station and adventure
+  Q2393184: ['hill-station', 'scenic', 'colonial'],
+  Q133056: ['mountain-pass', 'high-altitude', 'road-trip'],
+  Q207326: ['skiing', 'winter-sports'],
+};
+
+/** Designations that indicate official recognition, and their tags. */
+const DESIGNATION_TAGS = [
+  [/world heritage/i, ['unesco', 'world-heritage']],
+  [/monument of national importance/i, ['asi', 'national-monument']],
+  [/national park/i, ['national-park']],
+  [/biosphere reserve/i, ['biosphere-reserve', 'conservation']],
+  [/tiger reserve/i, ['tiger-reserve', 'wildlife']],
+  [/ramsar/i, ['ramsar', 'wetland']],
+];
+
+/**
+ * Builds the tag list for a candidate.
+ *
+ * @param {string[]} classQids
+ * @param {string[]} designations heritage-designation labels from Wikidata
+ */
+export function deriveTags(classQids, designations = []) {
+  const tags = new Set();
+
+  for (const qid of classQids ?? []) {
+    for (const tag of CLASS_TO_TAGS[qid] ?? []) tags.add(tag);
+  }
+
+  for (const designation of designations) {
+    for (const [pattern, added] of DESIGNATION_TAGS) {
+      if (pattern.test(designation)) added.forEach((tag) => tags.add(tag));
+    }
+  }
+
+  return [...tags].sort();
+}
+
+/**
+ * An official designation is a Tier 1 confirmation that the place is a
+ * recognised destination, not merely a mapped feature.
+ */
+export function hasOfficialDesignation(designations = []) {
+  return designations.some((d) => DESIGNATION_TAGS.some(([pattern]) => pattern.test(d)));
 }
 
 /** Category slugs this module can emit, for seeding the Category collection. */

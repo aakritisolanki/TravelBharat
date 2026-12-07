@@ -246,25 +246,31 @@ describe('partitionCandidates', () => {
     expect(newRecords).toHaveLength(1);
   });
 
-  it('collapses the same entity appearing twice in one batch', () => {
+  it('collapses the same entity appearing twice in one batch, and reports it', () => {
+    // Happens across region boundaries: a site near a border is returned by
+    // both regions' queries.
     const duplicate = {
       name: 'Nahargarh Fort',
       externalIds: { wikidata: 'Q2916118' },
       coordinates: { latitude: 26.9374, longitude: 75.8153 },
     };
-    const { newRecords } = partitionCandidates([duplicate, { ...duplicate }], existing);
+    const { newRecords, collapsed } = partitionCandidates([duplicate, { ...duplicate }], existing);
     expect(newRecords).toHaveLength(1);
+    expect(collapsed).toHaveLength(1);
   });
 
-  it('never silently discards a candidate — every one is accounted for', () => {
+  it('never silently discards a candidate — the output always reconciles', () => {
     const candidates = [
       { name: 'Amber Fort', externalIds: { wikidata: 'Q1064511' }, coordinates: existing[0].coordinates },
+      { name: 'Nahargarh Fort', externalIds: { wikidata: 'Q2916118' }, coordinates: { latitude: 26.9374, longitude: 75.8153 } },
       { name: 'Nahargarh Fort', externalIds: { wikidata: 'Q2916118' }, coordinates: { latitude: 26.9374, longitude: 75.8153 } },
       { name: 'Hawa Mahal' }, // no coordinates -> review
     ];
 
-    const { newRecords, enrich, review } = partitionCandidates(candidates, existing);
-    expect(newRecords.length + enrich.length + review.length).toBe(candidates.length);
+    const { newRecords, enrich, review, collapsed } = partitionCandidates(candidates, existing);
+    expect(newRecords.length + enrich.length + review.length + collapsed.length).toBe(
+      candidates.length,
+    );
   });
 });
 
