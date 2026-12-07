@@ -22,11 +22,13 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = join(HERE, '..', 'src', 'seeds', 'data');
+const GENERATED_DIR = join(HERE, '..', 'src', 'seeds', 'generated');
 const MAP_PATH = join(DATA_DIR, 'image-map.json');
 
 const { ingestImageFromUrl, ImageRejected, activeDriverName } = await import(
   '../src/services/storage.service.js'
 );
+const { cleanImageUrl } = await import('../src/import/images.js');
 
 /** Polite spacing between upstream requests. */
 const BASE_DELAY_MS = 350;
@@ -57,22 +59,55 @@ async function collectSources() {
   const cache = await loadJson(join(DATA_DIR, 'images.json'), { destinations: {} });
   const byUrl = new Map();
 
-  for (const [slug, entry] of Object.entries(cache.destinations ?? {})) {
-    for (const image of entry.images ?? []) {
-      const url = image.url?.split('?')[0];
-      if (!url) continue;
+  const add = (url, image, usedBy) => {
+    // Shared normaliser: strips tracking parameters and upgrades Wikimedia's
+    // canonical http P18 URLs to https, which the storage driver requires.
+    const clean = cleanImageUrl(url);
+    if (!clean) return;
 
-      if (!byUrl.has(url)) {
-        byUrl.set(url, {
-          sourceUrl: url,
-          artist: image.artist ?? null,
-          licence: image.licence ?? null,
-          sourcePage: image.sourcePage ?? null,
-          usedBy: [],
-        });
-      }
-      byUrl.get(url).usedBy.push(slug);
+    if (!byUrl.has(clean)) {
+      byUrl.set(clean, {
+        sourceUrl: clean,
+        artist: image.artist ?? null,
+        licence: image.licence ?? null,
+        licenceUrl: image.licenceUrl ?? null,
+        sourcePage: image.sourcePage ?? null,
+        usedBy: [],
+      });
     }
+    byUrl.get(clean).usedBy.push(usedBy);
+  };
+
+  // The 62 hand-written destinations.
+  for (const [slug, entry] of Object.entries(cache.destinations ?? {})) {
+    for (const image of entry.images ?? []) add(image.url, image, slug);
+  }
+
+  /**
+   * The imported candidates, whose licences were resolved by
+   * `npm run images:licences`.
+   *
+   * Anything marked `unusable` is skipped deliberately: those are files whose
+   * author or licence could not be established, and downloading them would only
+   * make it easier to publish an unattributed photograph later. A missing image
+   * is recoverable; an unattributed one is a licence breach.
+   */
+  const enriched = await loadJson(join(GENERATED_DIR, 'enriched.json'), { records: [] });
+  let skippedUnusable = 0;
+
+  for (const record of enriched.records ?? []) {
+    const id = record.externalIds?.wikidata ?? record.name;
+    for (const image of record.images ?? []) {
+      if (image.unusable || !image.licence) {
+        skippedUnusable += 1;
+        continue;
+      }
+      add(image.commonsUrl, image, id);
+    }
+  }
+
+  if (skippedUnusable > 0) {
+    console.log(`  skipped (no established licence): ${skippedUnusable}`);
   }
 
   return [...byUrl.values()];

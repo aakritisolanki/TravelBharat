@@ -45,15 +45,31 @@ export function commonsTitleFromUrl(url) {
 }
 
 /**
- * Drops query strings from a Commons URL.
+ * Normalises a Commons URL: drops query strings and upgrades the scheme.
+ *
+ * Two separate corrections, both necessary before storage.
  *
  * The Wikipedia API appends `utm_source`, `utm_campaign` and friends to the
  * URLs it returns. Storing those means storing analytics parameters for another
  * organisation's campaign in our database and emitting them from our pages.
+ *
+ * Wikidata's P18 values are canonically `http://commons.wikimedia.org/...`,
+ * while the ingestion service refuses any non-https source — correctly, since a
+ * plaintext fetch is tamperable. Every one of the 3,090 candidate images was
+ * rejected on this alone. Wikimedia serves the identical resource over https,
+ * so the scheme is upgraded rather than the safety rule weakened. Only
+ * Wikimedia hosts are rewritten; an arbitrary http host is left as-is and will
+ * still be refused downstream.
  */
+const WIKIMEDIA_HOSTS = /^https?:\/\/([a-z0-9-]+\.)*(wikimedia|wikipedia)\.org\//i;
+
 export function cleanImageUrl(url) {
   if (!url) return null;
-  return url.split('?')[0];
+  const withoutQuery = url.split('?')[0];
+  if (withoutQuery.startsWith('http://') && WIKIMEDIA_HOSTS.test(withoutQuery)) {
+    return `https://${withoutQuery.slice('http://'.length)}`;
+  }
+  return withoutQuery;
 }
 
 /**

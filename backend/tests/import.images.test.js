@@ -72,6 +72,27 @@ describe('cleanImageUrl', () => {
     const url = 'https://upload.wikimedia.org/wikipedia/commons/a/ab/Hampi.jpg';
     expect(cleanImageUrl(url)).toBe(url);
   });
+
+  it('upgrades a Wikimedia http URL to https', () => {
+    // Wikidata's P18 values are canonically http. The ingestion service refuses
+    // non-https sources, so without this every candidate image is rejected.
+    expect(
+      cleanImageUrl('http://commons.wikimedia.org/wiki/Special:FilePath/Hampi.jpg'),
+    ).toBe('https://commons.wikimedia.org/wiki/Special:FilePath/Hampi.jpg');
+  });
+
+  it('does not upgrade an arbitrary http host', () => {
+    // The https rule is a safety control, not a formatting preference. Only
+    // Wikimedia is known to serve the identical resource over TLS.
+    const url = 'http://example.com/photo.jpg';
+    expect(cleanImageUrl(url)).toBe(url);
+  });
+
+  it('strips the query and upgrades the scheme together', () => {
+    expect(
+      cleanImageUrl('http://upload.wikimedia.org/wikipedia/commons/a/ab/Hampi.jpg?utm_source=x'),
+    ).toBe('https://upload.wikimedia.org/wikipedia/commons/a/ab/Hampi.jpg');
+  });
 });
 
 /**
