@@ -13,12 +13,6 @@ import { updateDestination, setVerified, setPublished, removeImage } from '../..
 
 export const metadata = { title: 'Edit destination' };
 
-interface CityOption {
-  _id: string;
-  name: string;
-  state: { name: string };
-}
-
 export default async function EditDestinationPage({
   params,
 }: PageProps<'/admin/destinations/[id]'>) {
@@ -32,11 +26,13 @@ export default async function EditDestinationPage({
     throw error;
   }
 
-  const [user, cities, categories] = await Promise.all([
+  /**
+   * Cities are not prefetched: 948 of them against a 60-record page cap means
+   * the list could never be complete. The form's CityPicker searches on demand
+   * and seeds itself with this destination's current city.
+   */
+  const [user, categories] = await Promise.all([
     getCurrentUser(),
-    adminFetch<CityOption[]>('/admin/cities', { query: { limit: 60 } })
-      .then((r) => r.data)
-      .catch(() => []),
     adminFetch<{ _id: string; name: string }[]>('/admin/categories')
       .then((r) => r.data)
       .catch(() => []),
@@ -191,7 +187,6 @@ export default async function EditDestinationPage({
         <DestinationForm
           action={action}
           destination={destination}
-          cities={cities}
           categories={categories}
           submitLabel="Save changes"
         />

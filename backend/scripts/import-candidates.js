@@ -27,8 +27,6 @@ import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import mongoose from 'mongoose';
-
 import { connectDatabase, disconnectDatabase } from '../src/config/db.js';
 import { State, City, Category, Destination } from '../src/models/index.js';
 import { slugify } from '../src/utils/slugify.js';
@@ -251,7 +249,16 @@ async function main() {
         slug,
         type: sample?.region?.kind === 'union-territory' ? 'union-territory' : 'state',
         region,
-        published: true,
+        /**
+         * Unpublished, exactly like the destinations beneath it.
+         *
+         * The first run of this import created states and cities as published
+         * while their destinations were drafts, which put 25 empty states and
+         * 924 empty cities on the public site — every one of them a link to a
+         * page with nothing on it. "Nothing reaches the public site until a
+         * human acts" has to cover the taxonomy too, not just destinations.
+         */
+        published: false,
       };
 
       /**
@@ -285,7 +292,8 @@ async function main() {
         coordinates: city.coordinates
           ? { type: 'Point', coordinates: [city.coordinates.longitude, city.coordinates.latitude] }
           : undefined,
-        published: true,
+        // Unpublished for the same reason as States above.
+        published: false,
       };
 
       // As with State: unsaved instance in a dry run, so the counts are real.

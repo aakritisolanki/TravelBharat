@@ -79,7 +79,16 @@ export const updateCitySchema = z
   });
 
 export const listCitiesQuerySchema = pagination
-  .extend({ state: slug.optional(), featured: booleanQuery.optional() })
+  .extend({
+    state: slug.optional(),
+    featured: booleanQuery.optional(),
+    /**
+     * Name prefix filter. Bounded at 100 characters — the service escapes it
+     * before it reaches a regex, and there is no legitimate city name longer
+     * than the schema's own 100-character limit.
+     */
+    search: z.string().trim().min(1).max(100).optional(),
+  })
   .strict();
 
 /** City URLs are scoped by state, since city slugs are only unique per state. */

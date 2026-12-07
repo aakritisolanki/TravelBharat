@@ -5,23 +5,16 @@ import { createDestination } from '../../../actions';
 
 export const metadata = { title: 'New destination' };
 
-interface CityOption {
-  _id: string;
-  name: string;
-  state: { name: string };
-}
-
 export default async function NewDestinationPage() {
-  // Both lists come from the admin endpoints so unpublished cities are
-  // selectable — you often add destinations before publishing the city.
-  const [cities, categories] = await Promise.all([
-    adminFetch<CityOption[]>('/admin/cities', { query: { limit: 60 } })
-      .then((r) => r.data)
-      .catch(() => []),
-    adminFetch<{ _id: string; name: string }[]>('/admin/categories')
-      .then((r) => r.data)
-      .catch(() => []),
-  ]);
+  /**
+   * Cities are no longer fetched here. There are 948 of them and the API pages
+   * at 60, so a prefetched list could never hold the one you want; the form's
+   * CityPicker searches on demand instead. Categories are a fixed set of eight
+   * and stay prefetched.
+   */
+  const categories = await adminFetch<{ _id: string; name: string }[]>('/admin/categories')
+    .then((r) => r.data)
+    .catch(() => []);
 
   return (
     <div className="max-w-3xl">
@@ -38,7 +31,6 @@ export default async function NewDestinationPage() {
       <div className="mt-8">
         <DestinationForm
           action={createDestination}
-          cities={cities}
           categories={categories}
           submitLabel="Create destination"
         />

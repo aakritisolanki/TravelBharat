@@ -134,6 +134,58 @@ describe('cities', () => {
     expect(res.body.meta.total).toBe(0);
   });
 
+  /**
+   * The catalogue holds 948 cities and the page cap is 60, so five states
+   * cannot be fully listed. Search is what makes a city reachable at all.
+   */
+  describe('search filter', () => {
+    it('finds a city by a name prefix', async () => {
+      const res = await request(app).get('/api/v1/cities?search=Jai');
+      expect(res.status).toBe(200);
+      expect(res.body.data.map((c) => c.slug)).toContain('jaipur');
+    });
+
+    it('is case-insensitive', async () => {
+      const res = await request(app).get('/api/v1/cities?search=jAiPuR');
+      expect(res.body.data.map((c) => c.slug)).toContain('jaipur');
+    });
+
+    it('anchors to the start of the name rather than matching anywhere', async () => {
+      // "aipur" is a substring of Jaipur but not a prefix; an unanchored regex
+      // would match it and scan the whole collection to do so.
+      const res = await request(app).get('/api/v1/cities?search=aipur');
+      expect(res.body.data).toEqual([]);
+    });
+
+    it('combines with the state filter', async () => {
+      const res = await request(app).get('/api/v1/cities?state=rajasthan&search=Jai');
+      expect(res.body.data.map((c) => c.slug)).toEqual(['jaipur']);
+    });
+
+    it('returns an empty list rather than everything for no match', async () => {
+      const res = await request(app).get('/api/v1/cities?search=Zzzzz');
+      expect(res.status).toBe(200);
+      expect(res.body.data).toEqual([]);
+    });
+
+    it('treats regex metacharacters as literal text', async () => {
+      // Unescaped, ".*" would match every city and defeat the filter entirely.
+      const res = await request(app).get('/api/v1/cities?search=.*');
+      expect(res.status).toBe(200);
+      expect(res.body.data).toEqual([]);
+    });
+
+    it('does not crash on an unbalanced bracket', async () => {
+      const res = await request(app).get('/api/v1/cities?search=%5B');
+      expect(res.status).toBe(200);
+    });
+
+    it('rejects a search term beyond the length bound', async () => {
+      const res = await request(app).get(`/api/v1/cities?search=${'a'.repeat(101)}`);
+      expect(res.status).toBe(422);
+    });
+  });
+
   it('returns a city with its published destinations', async () => {
     const res = await request(app).get('/api/v1/cities/rajasthan/jaipur');
 

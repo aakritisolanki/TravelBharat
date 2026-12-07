@@ -5,6 +5,7 @@ import { useFormStatus } from 'react-dom';
 import { AlertCircle, CheckCircle2 } from 'lucide-react';
 import type { ActionState } from '../../actions';
 import type { DestinationDetail } from '@/types/api';
+import { CityPicker } from './CityPicker';
 
 const MONTHS = [
   'January',
@@ -41,13 +42,11 @@ const initialState: ActionState = { ok: false };
 export function DestinationForm({
   action,
   destination,
-  cities,
   categories,
   submitLabel,
 }: {
   action: (prev: ActionState, formData: FormData) => Promise<ActionState>;
   destination?: DestinationDetail;
-  cities: { _id: string; name: string; state: { name: string } }[];
   categories: { _id: string; name: string }[];
   submitLabel: string;
 }) {
@@ -86,14 +85,14 @@ export function DestinationForm({
         />
 
         <div className="grid gap-4 sm:grid-cols-2">
-          <SelectField
-            label="City"
-            name="city"
-            required
-            defaultValue={destination?.city._id}
+          {/**
+           * Searchable rather than a flat list: there are 948 cities and the
+           * API pages at 60, so a plain select could not reach most of them.
+           */}
+          <CityPicker
+            defaultCity={destination?.city}
+            defaultStateName={destination?.state?.name}
             error={errorFor('city')}
-            hint="The state is derived from the city automatically."
-            options={cities.map((c) => ({ value: c._id, label: `${c.name} — ${c.state.name}` }))}
           />
           <SelectField
             label="Category"

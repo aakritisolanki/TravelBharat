@@ -1,6 +1,7 @@
 import { State, City, Category, Destination } from '../models/index.js';
 import { NotFoundError, ConflictError, BadRequestError } from '../utils/AppError.js';
 import { slugify, uniqueSlug } from '../utils/slugify.js';
+import { escapeRegex } from '../utils/escapeRegex.js';
 import {
   paginate,
   toCardImages,
@@ -108,11 +109,26 @@ export async function deleteState(id) {
 /* ------------------------------------------------------------------ Cities */
 
 export async function listCities(query, { includeUnpublished = false } = {}) {
-  const { page, limit, state, featured } = query;
+  const { page, limit, state, featured, search } = query;
 
   const filter = {};
   if (!includeUnpublished) filter.published = true;
   if (featured !== undefined) filter.featured = featured;
+
+  /**
+   * Name search, so a city can be found among hundreds without paging.
+   *
+   * The catalogue holds 948 cities across 36 states and five states have more
+   * than the 60-record page cap — Maharashtra alone has 129 — so an admin
+   * picker that lists a page of cities cannot reach most of them.
+   *
+   * Anchored to the start of the name and regex-escaped. Escaping is what stops
+   * a caller passing `.*` or a catastrophically backtracking pattern; anchoring
+   * lets the index on `name` do the work instead of scanning every document.
+   */
+  if (search) {
+    filter.name = new RegExp(`^${escapeRegex(search)}`, 'i');
+  }
 
   if (state) {
     const stateDoc = await State.findOne({ slug: state }).select('_id').lean();

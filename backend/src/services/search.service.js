@@ -1,5 +1,6 @@
 import { Destination, State, City, Category } from '../models/index.js';
 import { buildMeta } from '../utils/apiResponse.js';
+import { escapeRegex } from '../utils/escapeRegex.js';
 import { toCardImages, DESTINATION_CARD_FIELDS, DESTINATION_REFS } from './query.helpers.js';
 
 /**
@@ -15,10 +16,6 @@ import { toCardImages, DESTINATION_CARD_FIELDS, DESTINATION_REFS } from './query
  * "a(" cannot throw, and a pathological pattern cannot be injected.
  */
 
-/** Escapes regex metacharacters in user input. */
-function escapeRegex(value) {
-  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-}
 
 async function searchDestinations(term, page, limit) {
   const filter = { $text: { $search: term }, published: true };
