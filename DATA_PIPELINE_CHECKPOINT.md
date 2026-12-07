@@ -155,6 +155,68 @@ The great majority carry a BY or BY-SA term, each of which **requires** naming t
 the licence and linking to the source. `npm run db:verify` already fails when a stored image is
 missing any of the three.
 
+## F2. City layer — `npm run import:cities`
+
+The hierarchy is India → State → City → Destination and the URL scheme depends on it, but
+Wikidata's containment chain does not supply a city for most destinations: 1,025 candidates sit
+directly under a **district** and 389 under the **state itself**. Only about a third have a city
+or town as their immediate parent.
+
+| | |
+|---|---|
+| Destinations | 2,096 |
+| **Assigned a city** | **1,993 (95.1%)** |
+| Left unassigned | 103 |
+| Distinct cities | 945 |
+| Flagged for review (> 15 km) | 231 |
+
+Resolution method, recorded per record:
+
+| Method | Count | Meaning |
+|---|---:|---|
+| `containment` | 454 | Read from the destination's own `P131` parent — a fact from the source |
+| `nearest-town` | 872 | Nearest settlement of 20,000+ within 25 km |
+| `nearest-documented` | 667 | Nearest settlement with an English article within 20 km |
+
+"City" here means **the nearest settlement a visitor would base themselves in** — what a printed
+guide means by it. Nothing is invented: a destination with no settlement within 30 km is left
+**unassigned** rather than given a plausible-looking city. Those 103 cluster in exactly the
+places you would expect — Uttarakhand's peaks, Sikkim, the Andamans, Ladakh, Lakshadweep — and
+are the rule working rather than failing.
+
+Selection is tiered because nearest-settlement alone gave technically-correct, useless answers:
+Taragarh Fort and the Adhai Din Ka Jhonpra both resolved to "Bhawani Khera, Ajmer", a hamlet 2 km
+away inside Ajmer's own urban area, when the city a visitor searches for is **Ajmer**. A
+substantial town now outranks a closer hamlet. Spot-checked results: Hampi → Hampi, Gol Gumbaz →
+Vijayapura, Jog Falls → Jog, Arna Jharna Museum → Jodhpur, Bandipur National Park → Gundlupet
+(flagged at 16 km).
+
+**One region needed a different strategy.** Karnataka's `P131*` closure is pathological — even a
+bare `COUNT` with no label service returns 504 after 66 seconds, and the district split failed
+because Karnataka's districts are not typed as "district of India" (`fetchDistricts` finds
+exactly one). It is resolved by a bounding box derived from its own destinations' coordinates,
+with membership then confirmed by fixed-depth `P131` paths: 15,196 settlements in the box →
+2,364 verified inside Karnataka → 179 of 182 destinations assigned.
+
+## F3. Images ingested
+
+| | |
+|---|---|
+| Stored locally | 2,828 |
+| Already present / reused | 161 |
+| Rejected | 101 |
+| **Failed** | **0** |
+| Mapped total | 3,225 / 3,326 |
+
+Rejections were 13 unsupported content types and 88 files over the 15 MB cap — all refused by
+the storage service's own rules, none silently dropped.
+
+**Note for deployment:** this is 9.15 GB of full-resolution originals, 666 of them over 5 MB.
+`backend/uploads/` is gitignored so it never enters the repository, and production uses the
+Cloudinary driver, so this is a local cache rather than a deploy blocker. The Cloudinary run
+should still request width-bounded derivatives (~1600px) rather than originals — there is no
+reason to store a 15 MB source image to serve an 800px card.
+
 ## G. Thin regions
 
 Eight regions yielded fewer than ten destinations:
@@ -183,8 +245,9 @@ has `city: null`.
 
 ## H. Known limitations, stated plainly
 
-1. **The city layer is not populated.** Candidates carry a region but no city. This must be
-   resolved before import, or the URL hierarchy cannot be built.
+1. ~~**The city layer is not populated.**~~ **Resolved** — see F2. 1,993 of 2,096 assigned; the
+   103 without a city are genuinely remote and must either be attached by hand or held back from
+   publication, since the URL scheme needs a city segment.
 2. **Wikidata's containment graph is incomplete.** Neermahal, a well-known Tripura palace, has
    no `P131` statement at all, so no amount of traversal reaches it. Eight iconic misses have
    this shape. Fixing it needs a second discovery strategy keyed on geography rather than
@@ -219,16 +282,26 @@ pipeline is not verification, and 2,199 curated candidates is not 2,199 publisha
 
 ## J. Decision requested
 
-The pipeline is ready to import, but **the city layer (H1) should be resolved first** — importing
-2,096 destinations with no city would either break the URL hierarchy or require a second pass
-over every record.
+**The pipeline is now ready to import.** The city layer is resolved, images are ingested with
+attribution, and MongoDB is running locally with the original 62 destinations intact and all
+integrity checks passing.
 
-Recommended order:
+What the import would do:
 
-1. Populate the city layer from the `parentQid` already captured on each candidate.
-2. Render the description's CC BY-SA credit on the detail page (H6).
-3. Ingest images so the site does not depend on Wikimedia at runtime.
-4. Import behind the existing draft/unverified defaults.
-5. Hand-curate Nagaland, Adventure and Hill Station from Tier 1 sources.
+- Create ~945 cities and attach 1,993 destinations to them
+- Leave 103 remote destinations without a city — unpublishable until attached by hand
+- Write every record as `verified: false, published: false`, so nothing appears on the public
+  site until a human acts
+- Enrich rather than duplicate the 38 records that match the existing 62
 
-No import will be attempted without explicit authorisation.
+Remaining before a public launch, in order:
+
+1. **Import** behind the draft/unverified defaults *(needs your go-ahead)*
+2. Render the description's CC BY-SA credit on the detail page (H6) — licence-blocking
+3. Fix the two scale limits: unbounded `getCityBySlug` and the 60-item admin city dropdown, both
+   of which break at 945 cities
+4. Decide the publication policy for 2,199 unverified records (see I)
+5. Hand-curate Nagaland, Adventure and Hill Station from Tier 1 sources
+6. Phase 9 deployment — no config exists yet: no Dockerfile, no CI, no `vercel.json`
+
+**No import has been attempted, and none will be without explicit authorisation.**

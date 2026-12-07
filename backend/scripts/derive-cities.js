@@ -126,17 +126,32 @@ const SETTLEMENT_CLASSES = [
  * recorded population cannot support a city page and is not somewhere a visitor
  * would be directed to stay.
  */
-function settlementsQuery(regionQid, offset) {
+/**
+ * Two required-triple variants instead of one filtered query.
+ *
+ * The obvious form — two OPTIONALs and `FILTER (BOUND(?a) || BOUND(?b))` —
+ * forces the endpoint to build both optional joins across the whole containment
+ * closure before discarding most of it, and it timed out on Karnataka even
+ * after four attempts. Asking the two questions separately makes each a plain
+ * required join, and the union of the answers is identical.
+ */
+function settlementsQuery(regionQid, offset, variant) {
   const classes = SETTLEMENT_CLASSES.map((q) => `wd:${q}`).join(' ');
+
+  const requirement =
+    variant === 'article'
+      ? `?article schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> .
+         OPTIONAL { ?s wdt:P1082 ?population }`
+      : `?s wdt:P1082 ?population .
+         OPTIONAL { ?article schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> }`;
+
   return `
     SELECT DISTINCT ?s ?sLabel ?coord ?population ?article WHERE {
       VALUES ?class { ${classes} }
       ?s wdt:P31 ?class ;
          wdt:P131* wd:${regionQid} ;
          wdt:P625 ?coord .
-      OPTIONAL { ?s wdt:P1082 ?population }
-      OPTIONAL { ?article schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> }
-      FILTER (BOUND(?article) || BOUND(?population))
+      ${requirement}
       SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
     }
     ORDER BY ?s
@@ -144,10 +159,113 @@ function settlementsQuery(regionQid, offset) {
     OFFSET ${offset}`;
 }
 
-/** Pages one area, folding rows into `byQid`. */
-async function fetchSettlementsInto(byQid, areaQid) {
+/**
+ * Bounding box around a region's own destinations, padded.
+ *
+ * Derived from data we already hold rather than a hard-coded table of state
+ * extents, so it stays correct without maintenance. The padding is generous
+ * because the box only has to be a cheap *pre-filter* — membership is confirmed
+ * separately by `filterToRegion`.
+ */
+function boundingBox(records, padDegrees = 1.0) {
+  let minLat = Infinity;
+  let maxLat = -Infinity;
+  let minLon = Infinity;
+  let maxLon = -Infinity;
+
+  for (const record of records) {
+    const c = record.coordinates;
+    if (!c) continue;
+    minLat = Math.min(minLat, c.latitude);
+    maxLat = Math.max(maxLat, c.latitude);
+    minLon = Math.min(minLon, c.longitude);
+    maxLon = Math.max(maxLon, c.longitude);
+  }
+
+  if (!Number.isFinite(minLat)) return null;
+
+  return {
+    southWest: `Point(${(minLon - padDegrees).toFixed(4)} ${(minLat - padDegrees).toFixed(4)})`,
+    northEast: `Point(${(maxLon + padDegrees).toFixed(4)} ${(maxLat + padDegrees).toFixed(4)})`,
+  };
+}
+
+/**
+ * Settlements inside a coordinate box.
+ *
+ * Karnataka's `P131*` containment closure is pathological: even a bare COUNT
+ * with no label service returns 504 after 66 seconds, and every district split
+ * failed too because Karnataka's districts are not typed as "district of
+ * India" (fetchDistricts finds exactly one). The geospatial index does not care
+ * about the containment graph, so the box sidesteps the problem entirely.
+ */
+function bboxSettlementsQuery(box, offset, variant) {
+  const classes = SETTLEMENT_CLASSES.map((q) => `wd:${q}`).join(' ');
+
+  const requirement =
+    variant === 'article'
+      ? `?article schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> .
+         OPTIONAL { ?s wdt:P1082 ?population }`
+      : `?s wdt:P1082 ?population .
+         OPTIONAL { ?article schema:about ?s ; schema:isPartOf <https://en.wikipedia.org/> }`;
+
+  return `
+    SELECT DISTINCT ?s ?sLabel ?coord ?population ?article WHERE {
+      SERVICE wikibase:box {
+        ?s wdt:P625 ?coord .
+        bd:serviceParam wikibase:cornerSouthWest "${box.southWest}"^^geo:wktLiteral .
+        bd:serviceParam wikibase:cornerNorthEast "${box.northEast}"^^geo:wktLiteral .
+      }
+      VALUES ?class { ${classes} }
+      ?s wdt:P31 ?class .
+      ${requirement}
+      SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+    }
+    ORDER BY ?s
+    LIMIT ${PAGE_SIZE}
+    OFFSET ${offset}`;
+}
+
+/**
+ * Keeps only settlements that actually sit inside the region.
+ *
+ * A padded box necessarily spills over state lines, and assigning a Karnataka
+ * destination to a town in Goa would put a wrong city on a real page. Rather
+ * than the transitive `P131*` that fails here, membership is checked with
+ * fixed-depth paths — four levels covers settlement to taluk to district to
+ * state with room to spare, and each is a cheap indexed join.
+ */
+async function filterToRegion(byQid, regionQid) {
+  const qids = [...byQid.keys()];
+  const inRegion = new Set();
+  const BATCH = 250;
+
+  for (let i = 0; i < qids.length; i += BATCH) {
+    const values = qids.slice(i, i + BATCH).map((q) => `wd:${q}`).join(' ');
+    const data = await sparql(`
+      SELECT DISTINCT ?s WHERE {
+        VALUES ?s { ${values} }
+        ?s wdt:P131/wdt:P131?/wdt:P131?/wdt:P131? wd:${regionQid} .
+      }`);
+
+    for (const row of data.results.bindings) inRegion.add(row.s.value.split('/').pop());
+    await sleep(POLITE_DELAY_MS);
+  }
+
+  for (const qid of qids) {
+    if (!inRegion.has(qid)) byQid.delete(qid);
+  }
+}
+
+/**
+ * Pages a query into `byQid`.
+ *
+ * `buildQuery(offset)` lets the same paging and folding serve both the
+ * containment query and the bounding-box fallback.
+ */
+async function fetchSettlementsInto(byQid, buildQuery) {
   for (let page = 0; page < MAX_PAGES; page += 1) {
-    const data = await sparql(settlementsQuery(areaQid, page * PAGE_SIZE));
+    const data = await sparql(buildQuery(page * PAGE_SIZE));
     const rows = data.results.bindings;
 
     for (const row of rows) {
@@ -175,38 +293,82 @@ async function fetchSettlementsInto(byQid, areaQid) {
 }
 
 /**
- * Settlements for a region, splitting by district when the whole-region query
- * is too expensive.
+ * Settlements for a region, by containment where that works and by geography
+ * where it does not.
  *
- * Karnataka consistently exceeds the endpoint's budget as a single query — the
- * same behaviour discovery already handles this way. Without the split the
- * region silently yields no cities and every one of its destinations is left
- * unassigned.
+ * Three strategies, in descending order of directness:
+ *   1. `P131*` containment — correct and cheap for 35 of the 36 regions.
+ *   2. Bounding box + membership check — for regions whose containment closure
+ *      the endpoint cannot evaluate. Karnataka returns 504 on even a bare
+ *      COUNT after 66 seconds.
+ *   3. District split — a weak last resort, since `fetchDistricts` depends on
+ *      districts being typed as "district of India" and Karnataka's are not.
  */
-async function fetchSettlements(regionQid) {
+async function fetchSettlements(regionQid, records) {
   const byQid = new Map();
+  const variants = ['article', 'population'];
 
-  try {
-    await fetchSettlementsInto(byQid, regionQid);
-    return byQid;
-  } catch (error) {
-    process.stdout.write(`splitting (${error.message}) `);
-  }
-
-  const districts = await fetchDistricts(regionQid);
-  if (districts.length === 0) throw new Error('no districts to split by');
-
-  let failed = 0;
-  for (const district of districts) {
+  const failedVariants = [];
+  for (const variant of variants) {
     try {
-      await fetchSettlementsInto(byQid, district.qid);
+      await fetchSettlementsInto(byQid, (offset) =>
+        settlementsQuery(regionQid, offset, variant),
+      );
     } catch {
-      failed += 1;
+      failedVariants.push(variant);
     }
     await sleep(POLITE_DELAY_MS);
   }
 
-  if (failed > 0) process.stdout.write(`[${failed}/${districts.length} districts failed] `);
+  if (failedVariants.length === 0) return byQid;
+
+  // Strategy 2: geography instead of containment.
+  const box = boundingBox(records);
+  if (box) {
+    process.stdout.write(`bbox (${failedVariants.join(', ')} timed out) `);
+
+    const beforeBox = byQid.size;
+    let boxFailed = false;
+    for (const variant of failedVariants) {
+      try {
+        await fetchSettlementsInto(byQid, (offset) =>
+          bboxSettlementsQuery(box, offset, variant),
+        );
+      } catch {
+        boxFailed = true;
+      }
+      await sleep(POLITE_DELAY_MS);
+    }
+
+    if (byQid.size > beforeBox) {
+      // A padded box spills across state lines; keep only genuine members.
+      const beforeFilter = byQid.size;
+      await filterToRegion(byQid, regionQid);
+      process.stdout.write(`[${beforeFilter}→${byQid.size} in region] `);
+      if (!boxFailed) return byQid;
+    }
+  }
+
+  process.stdout.write(`splitting `);
+
+  const districts = await fetchDistricts(regionQid);
+  if (districts.length === 0) return byQid;
+
+  let failed = 0;
+  for (const district of districts) {
+    for (const variant of failedVariants) {
+      try {
+        await fetchSettlementsInto(byQid, (offset) =>
+          settlementsQuery(district.qid, offset, variant),
+        );
+      } catch {
+        failed += 1;
+      }
+    }
+    await sleep(POLITE_DELAY_MS);
+  }
+
+  if (failed > 0) process.stdout.write(`[${failed} district queries failed] `);
   return byQid;
 }
 
@@ -301,9 +463,37 @@ async function main() {
 
   console.log(`Regions to process: ${byRegion.size}\n`);
 
-  const assignments = [];
+  /**
+   * Previous output, carried forward.
+   *
+   * Without this, `--regions=Karnataka` would write a file containing only
+   * Karnataka and silently discard the other 35 regions. The taxonomy resolver
+   * had exactly this bug and it destroyed 68 resolutions before it was caught;
+   * re-running one region must never be a destructive act.
+   */
+  let assignments = [];
   const cities = new Map();
   let unassigned = 0;
+
+  try {
+    const previous = JSON.parse(
+      await readFile(join(GENERATED, 'city-assignments.json'), 'utf8'),
+    );
+    const reprocessing = new Set(byRegion.keys());
+
+    assignments = (previous.assignments ?? []).filter((a) => !reprocessing.has(a.region));
+    for (const city of previous.cities ?? []) {
+      if (reprocessing.has(city.region?.name)) continue;
+      cities.set(city.wikidataId, { ...city });
+    }
+    unassigned = assignments.filter((a) => !a.city).length;
+
+    if (assignments.length > 0) {
+      console.log(`Carried forward: ${assignments.length} assignments from regions not in this run\n`);
+    }
+  } catch {
+    // No previous run; start clean.
+  }
 
   for (const [regionName, records] of byRegion) {
     const regionQid = records[0].region.qid;
@@ -311,7 +501,7 @@ async function main() {
 
     let settlements;
     try {
-      settlements = await fetchSettlements(regionQid);
+      settlements = await fetchSettlements(regionQid, records);
     } catch (error) {
       console.log(`FAILED — ${error.message}`);
       continue;
