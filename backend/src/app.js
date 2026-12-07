@@ -10,6 +10,7 @@ import apiRoutes from './routes/index.js';
 import { generalLimiter } from './middleware/rateLimit.js';
 import { notFound } from './middleware/notFound.js';
 import { errorHandler } from './middleware/errorHandler.js';
+import { UPLOADS_DIRECTORY } from './services/storage.service.js';
 
 /**
  * Builds the Express application.
@@ -64,6 +65,27 @@ export function createApp() {
     pinoHttp({
       logger,
       autoLogging: { ignore: (req) => req.url === '/api/v1/health' },
+    }),
+  );
+
+  /**
+   * Ingested destination images (STORAGE_DRIVER=local).
+   *
+   * Mounted OUTSIDE /api so the API rate limiter does not apply: a page can
+   * legitimately request twenty images at once, and throttling our own static
+   * files would recreate the very problem this storage exists to solve.
+   *
+   * These files are content-addressed by a hash of their source URL, so a
+   * given path's bytes never change and it is safe to cache immutably.
+   */
+  app.use(
+    '/uploads',
+    express.static(UPLOADS_DIRECTORY, {
+      immutable: true,
+      maxAge: '365d',
+      index: false,
+      // Do not fall through to the SPA/404 handler with a partial response.
+      fallthrough: true,
     }),
   );
 

@@ -26,6 +26,20 @@ const nextConfig: NextConfig = {
     formats: ['image/avif', 'image/webp'],
 
     /**
+     * Next 16 blocks optimising images from loopback and private addresses by
+     * default, whatever `remotePatterns` says — the optimiser returns
+     * `"url" parameter is not allowed`. That is a sensible default, because on
+     * a server it would let a crafted URL pull content off the internal
+     * network.
+     *
+     * In development the ingested images are served by the Express API on
+     * http://localhost:5000, so it has to be allowed there. In production
+     * images come from Cloudinary over https and this stays false — the
+     * environment check is the whole point, not a formality.
+     */
+    dangerouslyAllowLocalIP: process.env.NODE_ENV !== 'production',
+
+    /**
      * 30 days. Wikimedia rate-limits repeated fetches, so the optimiser should
      * pull each source image rarely and then serve its own cached, resized
      * copies from this origin. Visitors never hit upload.wikimedia.org.

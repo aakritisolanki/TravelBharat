@@ -39,6 +39,26 @@ async function loadJson(filename) {
  * Kept as a build-time cache rather than fetched during seeding, so seeding
  * works offline, is deterministic, and does not hit Wikimedia on every re-run.
  */
+/**
+ * Map of source URL to the copy we ingested into our own storage.
+ *
+ * Destinations point at OUR url, not Wikimedia's, so browsing the site never
+ * touches an external host. The original is retained as `sourceUrl` because
+ * the CC licences require attribution and a link to the source.
+ */
+async function loadImageMap() {
+  try {
+    const raw = JSON.parse(await readFile(join(DATA_DIR, 'image-map.json'), 'utf8'));
+    return raw.images ?? {};
+  } catch {
+    logger.warn(
+      'No image-map.json — destinations will point directly at the upstream image host, ' +
+        'which rate-limits. Run `npm run images:ingest` first.',
+    );
+    return {};
+  }
+}
+
 async function loadImageCache() {
   try {
     const raw = JSON.parse(await readFile(join(DATA_DIR, 'images.json'), 'utf8'));
@@ -63,7 +83,7 @@ async function loadImageCache() {
  * Falls back to the generated SVG placeholders when a destination has no
  * cached images, so the gallery is never empty.
  */
-function buildImages(entry, cached, categorySlug, cityName, stateName) {
+function buildImages(entry, cached, categorySlug, cityName, stateName, imageMap = {}) {
   const photos = cached?.images ?? [];
 
   if (photos.length === 0) {
@@ -78,21 +98,34 @@ function buildImages(entry, cached, categorySlug, cityName, stateName) {
     ];
   }
 
-  return photos.map((photo, index) => ({
-    // Defensive: strip tracking params from any cache written before the
-    // fetch script started doing so, so the URL is stable as an image cache key.
-    url: photo.url.split('?')[0],
-    // Prefer the file's own description, which describes THIS photograph;
-    // fall back to naming the destination, which is always accurate.
-    alt:
-      photo.description && photo.description.length > 15
-        ? photo.description.slice(0, 200)
-        : `${entry.name} in ${cityName}, ${stateName}`,
-    caption: index === 0 ? entry.shortDescription : photo.description || undefined,
-    credit: `${photo.artist} — ${photo.licence}, via Wikimedia Commons`.slice(0, 200),
-    sourceUrl: photo.sourcePage,
-    isPrimary: index === 0,
-  }));
+  return photos.map((photo, index) => {
+    const sourceUrl = photo.url.split('?')[0];
+    const ingested = imageMap[sourceUrl];
+
+    return {
+      // Prefer our own stored copy. Falling back to the upstream URL keeps a
+      // not-yet-ingested image visible rather than blank, but it is the
+      // rate-limited path and the seed logs a warning when the map is absent.
+      url: ingested?.url ?? sourceUrl,
+
+      // Prefer the file's own description, which describes THIS photograph;
+      // fall back to naming the destination, which is always accurate.
+      alt:
+        photo.description && photo.description.length > 15
+          ? photo.description.slice(0, 200)
+          : `${entry.name} in ${cityName}, ${stateName}`,
+      caption: index === 0 ? entry.shortDescription : photo.description || undefined,
+
+      // Attribution is unchanged by rehosting. CC BY and BY-SA require the
+      // author, the licence and a link to the original, and rehosting the
+      // bytes does not relax that — if anything it makes it more important.
+      credit: `${photo.artist} — ${photo.licence}, via Wikimedia Commons`.slice(0, 200),
+      license: photo.licence ?? null,
+      sourceUrl: photo.sourcePage,
+
+      isPrimary: index === 0,
+    };
+  });
 }
 
 async function seedCategories() {
@@ -152,6 +185,7 @@ async function seedCities(statesBySlug) {
 async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
   const rows = await loadJson('destinations.json');
   const imageCache = await loadImageCache();
+  const imageMap = await loadImageMap();
   const bySlug = new Map();
 
   // Pass 1 — create or update every destination without its nearby links,
@@ -187,7 +221,14 @@ async function seedDestinations(statesBySlug, citiesBySlug, categoriesBySlug) {
       state: city.state,
       category: category._id,
       coordinates: toGeoPoint(latitude, longitude),
-      images: buildImages(row, imageCache[row.slug], row.category, city.name, state?.name ?? ''),
+      images: buildImages(
+        row,
+        imageCache[row.slug],
+        row.category,
+        city.name,
+        state?.name ?? '',
+        imageMap,
+      ),
       entryFee: {
         indian: null,
         foreign: null,

@@ -26,6 +26,14 @@ const envSchema = z
     CORS_ORIGINS: z.string().default('http://localhost:3000'),
 
     STORAGE_DRIVER: z.enum(['local', 'cloudinary']).default('local'),
+
+    /**
+     * Absolute base URL this API is reachable at. Locally-stored images are
+     * served from here, and their absolute URL is written into the database —
+     * so it must be the address a browser can actually reach, not an internal
+     * one.
+     */
+    PUBLIC_API_URL: z.string().url().optional(),
     CLOUDINARY_CLOUD_NAME: z.string().optional(),
     CLOUDINARY_API_KEY: z.string().optional(),
     CLOUDINARY_API_SECRET: z.string().optional(),
@@ -69,6 +77,7 @@ if (!parsed.success) {
 
 const env = Object.freeze({
   ...parsed.data,
+  publicApiUrl: parsed.data.PUBLIC_API_URL ?? `http://localhost:${parsed.data.PORT}`,
   corsOrigins: parsed.data.CORS_ORIGINS.split(',')
     .map((origin) => origin.trim())
     .filter(Boolean),

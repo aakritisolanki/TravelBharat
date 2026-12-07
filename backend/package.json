@@ -20,6 +20,7 @@
     "seed:fresh": "node src/seeds/seed.js --fresh",
     "db:verify": "node src/seeds/verify.js",
     "images:fetch": "node src/seeds/fetch-images.js",
+    "images:ingest": "node scripts/ingest-images.js",
     "user:create": "node src/seeds/create-user.js",
     "perf": "node scripts/benchmark.js",
     "import:dry-run": "node scripts/dry-run-import.js"
