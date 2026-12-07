@@ -59,7 +59,19 @@ function normalize(err) {
     return { statusCode: 400, message: 'Malformed JSON body' };
   }
 
-  // 9. Anything else is a genuine fault. Generic message only.
+  /**
+   * 9. Body beyond the 1MB parser cap.
+   *
+   * Without this the request fell through to a generic 500, which implies a
+   * server fault and would hide a deliberate oversized-payload attempt among
+   * genuine errors in monitoring. 413 is both the correct answer and a
+   * legible signal.
+   */
+  if (err.type === 'entity.too.large') {
+    return { statusCode: 413, message: 'Request body is too large' };
+  }
+
+  // 10. Anything else is a genuine fault. Generic message only.
   return { statusCode: 500, message: 'Internal server error' };
 }
 

@@ -1,4 +1,5 @@
 import jwt from 'jsonwebtoken';
+import mongoose from 'mongoose';
 import env from '../config/env.js';
 import { User } from '../models/index.js';
 import { UnauthorizedError, ForbiddenError } from '../utils/AppError.js';
@@ -39,6 +40,17 @@ export async function authenticate(req, _res, next) {
   } catch {
     // Deliberately uniform: never reveal whether the token was malformed,
     // expired, or signed with the wrong key.
+    return next(new UnauthorizedError('Invalid or expired session'));
+  }
+
+  /**
+   * A token can carry any `sub` its signer chose. Passing a malformed one
+   * straight to `findById` makes Mongoose throw a CastError, which the error
+   * handler maps to 400 — the wrong answer for a bad credential, and it tells
+   * the caller their token parsed but its subject was malformed. Anything that
+   * is not a plausible id is simply an invalid session.
+   */
+  if (!mongoose.isValidObjectId(payload.sub)) {
     return next(new UnauthorizedError('Invalid or expired session'));
   }
 

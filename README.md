@@ -6,9 +6,9 @@ A centralized tourism information platform providing state-wise and city-wise in
 tourist destinations across India — heritage sites, natural attractions, religious landmarks and
 adventure destinations, organised as `India → State/UT → City → Destination`.
 
-> **Project status: Phase 7 of 9 complete (Polish).**
-> The data layer, REST API, public site and admin dashboard are built, audited and tested.
-> Remaining: a full test sweep (Phase 8) and deployment plus final documentation (Phase 9).
+> **Project status: Phase 8 of 9 complete (Testing).**
+> The data layer, REST API, public site and admin dashboard are built, audited and covered by
+> 207 automated tests. Remaining: deployment configuration and final documentation (Phase 9).
 
 ---
 
@@ -173,7 +173,7 @@ To run them separately, use `npm run dev:api` and `npm run dev:web`.
 | `npm run build` | Production build of the frontend |
 | `npm run lint` | Lint both applications |
 | `npm run format` | Format both applications with Prettier |
-| `npm test` | Backend test suite |
+| `npm test` | Backend test suite — 207 tests, no database setup needed ([TESTING.md](TESTING.md)) |
 | `npm run db:up` / `db:down` | Start / stop the MongoDB container |
 
 Backend-only (run from `backend/`):
@@ -365,7 +365,7 @@ and errors are sanitised before reaching a client. The full checklist is in
 | 5 | Public frontend pages | Complete |
 | 6 | Admin dashboard | Complete |
 | 7 | Responsive, accessibility, SEO, performance | Complete |
-| 8 | Testing | Not started |
+| 8 | Testing | Complete |
 | 9 | Deployment & documentation | Not started |
 
 Post-launch enhancements are listed in [ARCHITECTURE.md](ARCHITECTURE.md); the Phase 1

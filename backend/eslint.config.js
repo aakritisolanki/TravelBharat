@@ -25,7 +25,7 @@ export default [
   },
   {
     // CLI scripts: stdout is their user interface, not stray debug output.
-    files: ['src/seeds/**/*.js'],
+    files: ['src/seeds/**/*.js', 'scripts/**/*.js'],
     rules: { 'no-console': 'off' },
   },
 ];

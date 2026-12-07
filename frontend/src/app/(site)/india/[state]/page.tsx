@@ -9,7 +9,7 @@ import { JsonLd } from '@/components/JsonLd';
 import env from '@/lib/env';
 import { openGraph } from '@/lib/seo';
 import { ApiError } from '@/lib/api';
-import { getState, getStates } from '@/lib/queries';
+import { getState, getStates, isApiReachable } from '@/lib/queries';
 
 export const revalidate = 900;
 
@@ -18,6 +18,11 @@ export const revalidate = 900;
  * and this makes the most-linked pages in the hierarchy instant.
  */
 export async function generateStaticParams() {
+  // Checked explicitly and uncached: the param list below can be served from
+  // the build cache even when the API is down, and prerendering a page we
+  // cannot then fetch fails the whole build. See isApiReachable().
+  if (!(await isApiReachable())) return [];
+
   try {
     const { data } = await getStates({ limit: 60 });
     return data.map((state) => ({ state: state.slug }));

@@ -7,11 +7,15 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import env from '@/lib/env';
 import { openGraph } from '@/lib/seo';
 import { ApiError } from '@/lib/api';
-import { getCategories, getCategory } from '@/lib/queries';
+import { getCategories, getCategory, isApiReachable } from '@/lib/queries';
 
 export const revalidate = 900;
 
 export async function generateStaticParams() {
+  // See isApiReachable(): a cached param list plus an unreachable API fails
+  // the build outright.
+  if (!(await isApiReachable())) return [];
+
   try {
     const { data } = await getCategories();
     return data.map((category) => ({ slug: category.slug }));

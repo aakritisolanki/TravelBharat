@@ -1,3 +1,4 @@
+import env from './env';
 import { apiFetch, type ApiResult } from './api';
 import type {
   Category,
@@ -26,6 +27,35 @@ import type {
 const REVALIDATE_REFERENCE = 3600;
 /** Content listings and detail pages. */
 const REVALIDATE_CONTENT = 900;
+
+/**
+ * Uncached liveness probe, used only by `generateStaticParams`.
+ *
+ * WHY THIS IS NEEDED
+ * `generateStaticParams` results are themselves cached by Next. If the API is
+ * unreachable during a build, the param list can still be served from
+ * `.next/cache` while the per-page render — a different URL, so a different
+ * cache entry — misses and throws. The build then dies on a page it only
+ * attempted because of a stale cache. That is exactly what happened here:
+ * the build failed on `/india/tamil-nadu` with the API completely down.
+ *
+ * Checking reachability explicitly, with caching disabled, means a build
+ * either prerenders pages it can actually render or prerenders none at all.
+ * Nothing is lost when it returns false: `dynamicParams` defaults to true, so
+ * those routes simply render on demand and populate the ISR cache on first
+ * request.
+ */
+export async function isApiReachable(): Promise<boolean> {
+  try {
+    const response = await fetch(`${env.apiBaseUrl}/health`, {
+      cache: 'no-store',
+      signal: AbortSignal.timeout(5000),
+    });
+    return response.ok;
+  } catch {
+    return false;
+  }
+}
 
 export function getStats(): Promise<ApiResult<PublicStats>> {
   return apiFetch<PublicStats>('/stats', { revalidate: REVALIDATE_REFERENCE });
