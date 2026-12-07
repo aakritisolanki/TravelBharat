@@ -1,26 +1,147 @@
 @import 'tailwindcss';
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/**
+ * TravelBharat design tokens.
+ *
+ * Tailwind v4 is configured CSS-first: everything in @theme becomes a utility
+ * (--color-clay-600 -> bg-clay-600, text-clay-600, border-clay-600).
+ *
+ * DIRECTION (PRD §24, §41)
+ * Editorial and restrained — closer to a museum publication than a travel-deals
+ * site. Warm sandstone and terracotta drawn from Rajasthani and Mughal
+ * architecture, deep indigo as a secondary, generous warm-neutral ground.
+ * Two accents only, no gradients, motion under 200ms.
+ *
+ * Deliberately single-theme (warm light). Dark mode is not in the PRD, and a
+ * photography-led editorial layout reads better on one consistent warm ground.
+ */
+@theme {
+  /* Warm neutrals — the page ground and text. */
+  --color-sand-50: #fbf8f3;
+  --color-sand-100: #f5efe6;
+  --color-sand-200: #ebe2d4;
+  --color-sand-300: #ddd0bc;
+  --color-sand-400: #c4b299;
+
+  --color-ink-900: #1c1917;
+  --color-ink-700: #3f3833;
+  --color-ink-500: #6b6259;
+  --color-ink-400: #8a8079;
+
+  --color-line: #e7e0d6;
+  --color-line-strong: #d6ccbd;
+
+  /* Primary — terracotta / sandstone. */
+  --color-clay-50: #fdf5f1;
+  --color-clay-100: #f8e6dc;
+  --color-clay-200: #efc9b4;
+  --color-clay-300: #e0a583;
+  --color-clay-500: #b8603a;
+  --color-clay-600: #9c4a21;
+  --color-clay-700: #7e3b1a;
+  --color-clay-800: #5f2d15;
+
+  /* Secondary — deep indigo. */
+  --color-indigo-50: #eef1f7;
+  --color-indigo-200: #c3ccdf;
+  --color-indigo-600: #38496f;
+  --color-indigo-700: #2a3a5c;
+  --color-indigo-800: #1e2a44;
+
+  /* Status. Contrast checked against sand-50 for AA body text. */
+  --color-success-600: #2f6b4f;
+  --color-success-50: #eaf2ed;
+  --color-danger-600: #a32a1f;
+  --color-danger-50: #fbeceb;
+
+  --font-display: var(--font-fraunces), ui-serif, Georgia, 'Times New Roman', serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  --radius-card: 0.5rem;
+
+  --shadow-card: 0 1px 2px rgb(28 25 23 / 0.04), 0 8px 24px -12px rgb(28 25 23 / 0.12);
+  --shadow-raised: 0 2px 4px rgb(28 25 23 / 0.06), 0 16px 32px -16px rgb(28 25 23 / 0.18);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  body {
+    background-color: var(--color-sand-50);
+    color: var(--color-ink-900);
+    font-family: var(--font-sans);
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+  }
+
+  /**
+   * One visible focus treatment for every interactive element. Never removed
+   * without a replacement (PRD §25).
+   */
+  :focus-visible {
+    outline: 2px solid var(--color-clay-600);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Respect the OS-level reduced-motion preference (PRD §24). */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /**
+   * A jaali-derived rule, used sparingly as section punctuation. The one piece
+   * of overt Indian motif in the system — more than this becomes wallpaper.
+   */
+  .rule-jaali {
+    height: 1px;
+    background-image: repeating-linear-gradient(
+      to right,
+      var(--color-line-strong) 0 6px,
+      transparent 6px 12px
+    );
+  }
+
+  /* Readable prose without pulling in a typography plugin. */
+  .prose-tb {
+    max-width: 68ch;
+    line-height: 1.75;
+    color: var(--color-ink-700);
+  }
+  .prose-tb p + p {
+    margin-top: 1.25em;
+  }
+
+  /* Skip link: off-screen until focused. */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+  }
+  .skip-link:focus {
+    left: 1rem;
+    top: 1rem;
+  }
 }
