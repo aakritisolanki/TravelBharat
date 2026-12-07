@@ -45,7 +45,9 @@ async function run() {
   }
 
   if (!Object.values(USER_ROLES).includes(role)) {
-    console.error(`Invalid role "${role}". Must be one of: ${Object.values(USER_ROLES).join(', ')}`);
+    console.error(
+      `Invalid role "${role}". Must be one of: ${Object.values(USER_ROLES).join(', ')}`,
+    );
     process.exit(1);
   }
 

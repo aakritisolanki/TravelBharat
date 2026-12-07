@@ -7,6 +7,7 @@ import { CardGrid, CityCard, DestinationCard } from '@/components/cards';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import env from '@/lib/env';
+import { openGraph } from '@/lib/seo';
 import { ApiError } from '@/lib/api';
 import { getState, getStates } from '@/lib/queries';
 
@@ -42,14 +43,12 @@ export async function generateMetadata({ params }: PageProps<'/india/[state]'>):
       title,
       description,
       alternates: { canonical: `/india/${state.slug}` },
-      openGraph: {
-        title: `${title} | TravelBharat`,
+      openGraph: openGraph({
+        title,
         description,
         url: `/india/${state.slug}`,
-        images: state.heroImage
-          ? [{ url: state.heroImage.url, alt: state.heroImage.alt }]
-          : undefined,
-      },
+        image: state.heroImage ? { url: state.heroImage.url, alt: state.heroImage.alt } : undefined,
+      }),
     };
   } catch {
     return { title: 'State not found' };

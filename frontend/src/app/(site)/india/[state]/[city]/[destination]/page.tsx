@@ -124,11 +124,11 @@ export default async function DestinationPage({ params }: Props) {
           ) : (
             <div className="bg-sand-200 h-full w-full" />
           )}
-          <div className="bg-ink-900/65 absolute inset-0" />
+          <div className="photo-scrim absolute inset-0" />
         </div>
 
         <Container className="py-12 sm:py-20">
-          <div className="[&_*]:text-white/80">
+          <div className="[&_*]:text-white/85">
             <Breadcrumbs
               items={[
                 { label: 'Home', href: '/' },
@@ -161,7 +161,7 @@ export default async function DestinationPage({ params }: Props) {
             {destination.name}
           </h1>
 
-          <p className="mt-3 text-lg text-white/80">
+          <p className="mt-3 text-lg text-white/90">
             <Link
               href={`/india/${destination.state.slug}/${destination.city.slug}`}
               className="underline decoration-white/30 underline-offset-4 hover:text-white"
@@ -177,11 +177,13 @@ export default async function DestinationPage({ params }: Props) {
             </Link>
           </p>
 
-          <p className="mt-5 max-w-3xl text-lg text-white/85">{destination.shortDescription}</p>
+          <p className="mt-5 max-w-3xl text-lg text-white/90">{destination.shortDescription}</p>
         </Container>
 
         {hero?.credit && (
-          <p className="absolute right-3 bottom-2 text-[11px] text-white/55">{hero.credit}</p>
+          <p className="photo-credit absolute right-3 bottom-2 max-w-[70%] truncate rounded px-1.5 py-0.5 text-[11px]">
+            {hero.credit}
+          </p>
         )}
       </section>
 
@@ -452,6 +454,15 @@ function nearbyDescription(strategy: string | undefined, cityName: string): stri
   return 'Places worth combining with this visit.';
 }
 
+/**
+ * One row of the quick-information list.
+ *
+ * The wrapping <div> contains ONLY <dt> and <dd>. An earlier version nested
+ * them two divs deep alongside a sibling <span> for the icon, which is invalid
+ * inside a <dl> — axe flagged it as both `definition-list` and `dlitem`, and
+ * assistive technology would not have paired the terms with their values. The
+ * icon now lives inside the <dt> where it belongs.
+ */
 function QuickFact({
   icon,
   label,
@@ -462,14 +473,14 @@ function QuickFact({
   children: React.ReactNode;
 }) {
   return (
-    <div className="flex gap-3">
-      <span className="text-clay-600 mt-0.5 shrink-0" aria-hidden="true">
-        {icon}
-      </span>
-      <div className="min-w-0">
-        <dt className="text-ink-400 text-xs tracking-wide uppercase">{label}</dt>
-        <dd className="text-ink-900 mt-0.5">{children}</dd>
-      </div>
+    <div>
+      <dt className="text-ink-500 flex items-center gap-2 text-xs tracking-wide uppercase">
+        <span className="text-clay-600 shrink-0" aria-hidden="true">
+          {icon}
+        </span>
+        {label}
+      </dt>
+      <dd className="text-ink-900 mt-1 pl-6">{children}</dd>
     </div>
   );
 }

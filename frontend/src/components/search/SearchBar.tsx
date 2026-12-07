@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
-import Link from 'next/link';
 import { Search, Loader2 } from 'lucide-react';
 import { useDebounce } from '@/hooks/useDebounce';
 import env from '@/lib/env';
@@ -170,6 +169,31 @@ export function SearchBar({
   const showEmpty =
     open && !loading && !tooShort && currentResults !== null && suggestions.length === 0;
 
+  /**
+   * Whether the listbox element is actually in the DOM.
+   *
+   * `aria-controls` and `aria-activedescendant` must only be set when their
+   * target exists — axe flags a dangling reference as a critical
+   * `aria-valid-attr-value` failure, and a screen reader following the pointer
+   * to a missing element is left with nothing.
+   */
+  const listboxVisible = open && !failed && !showEmpty && suggestions.length > 0;
+
+  /**
+   * Options below carry no nested link, deliberately.
+   *
+   * An anchor inside `role="option"` is a `nested-interactive` violation: the
+   * option is already the interactive element as far as ARIA is concerned, and
+   * a focusable descendant leaves screen readers announcing two overlapping
+   * controls. The ARIA combobox pattern expects the option itself to be
+   * activated, which is what happens here — by click, or by Enter through the
+   * input's key handler.
+   *
+   * Losing middle-click-to-open is the cost, and a fair one: this dropdown is
+   * a progressive enhancement, and the /search page it submits to renders the
+   * same results as real, crawlable links.
+   */
+
   return (
     <div ref={containerRef} className="relative w-full">
       {/* A real form, so Enter submits and the control works without JS. */}
@@ -203,10 +227,12 @@ export function SearchBar({
             onFocus={() => suggestions.length > 0 && setOpen(true)}
             onKeyDown={onKeyDown}
             role="combobox"
-            aria-expanded={open}
-            aria-controls="search-suggestions"
+            aria-expanded={listboxVisible}
+            aria-controls={listboxVisible ? 'search-suggestions' : undefined}
             aria-autocomplete="list"
-            aria-activedescendant={activeIndex >= 0 ? `search-option-${activeIndex}` : undefined}
+            aria-activedescendant={
+              listboxVisible && activeIndex >= 0 ? `search-option-${activeIndex}` : undefined
+            }
             className={cn(
               'border-line-strong text-ink-900 shadow-card placeholder:text-ink-400 w-full rounded-full border bg-white pr-11 pl-11',
               size === 'lg' ? 'h-14 text-base' : 'h-12 text-sm',
@@ -233,7 +259,7 @@ export function SearchBar({
               : ''}
       </p>
 
-      {(open && suggestions.length > 0) || showEmpty || (open && failed) ? (
+      {listboxVisible || showEmpty || (open && failed) ? (
         <div className="rounded-card border-line shadow-raised absolute top-full right-0 left-0 z-40 mt-2 overflow-hidden border bg-white">
           {failed ? (
             <p className="text-danger-600 px-4 py-6 text-center text-sm">
@@ -251,23 +277,23 @@ export function SearchBar({
                   id={`search-option-${index}`}
                   role="option"
                   aria-selected={index === activeIndex}
+                  onClick={() => {
+                    setOpen(false);
+                    router.push(item.href);
+                  }}
+                  onMouseEnter={() => setActiveIndex(index)}
+                  className={cn(
+                    'border-line flex cursor-pointer items-baseline justify-between gap-3 border-b px-4 py-3 last:border-0',
+                    index === activeIndex ? 'bg-sand-100' : 'hover:bg-sand-50',
+                  )}
                 >
-                  <Link
-                    href={item.href}
-                    onClick={() => setOpen(false)}
-                    className={cn(
-                      'border-line flex items-baseline justify-between gap-3 border-b px-4 py-3 last:border-0',
-                      index === activeIndex ? 'bg-sand-100' : 'hover:bg-sand-50',
-                    )}
-                  >
-                    <span className="min-w-0">
-                      <span className="text-ink-900 block truncate text-sm font-medium">
-                        {item.label}
-                      </span>
-                      <span className="text-ink-500 block truncate text-xs">{item.meta}</span>
+                  <span className="min-w-0">
+                    <span className="text-ink-900 block truncate text-sm font-medium">
+                      {item.label}
                     </span>
-                    <span className="text-ink-400 shrink-0 text-xs">{item.kind}</span>
-                  </Link>
+                    <span className="text-ink-500 block truncate text-xs">{item.meta}</span>
+                  </span>
+                  <span className="text-ink-400 shrink-0 text-xs">{item.kind}</span>
                 </li>
               ))}
             </ul>

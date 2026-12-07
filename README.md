@@ -6,10 +6,9 @@ A centralized tourism information platform providing state-wise and city-wise in
 tourist destinations across India — heritage sites, natural attractions, religious landmarks and
 adventure destinations, organised as `India → State/UT → City → Destination`.
 
-> **Project status: Phase 6 of 9 complete (Admin dashboard).**
-> The data layer, REST API, public site and admin dashboard are all built and tested.
-> Remaining: a polish pass (Phase 7), full test sweep (Phase 8), and deployment plus
-> final documentation (Phase 9).
+> **Project status: Phase 7 of 9 complete (Polish).**
+> The data layer, REST API, public site and admin dashboard are built, audited and tested.
+> Remaining: a full test sweep (Phase 8) and deployment plus final documentation (Phase 9).
 
 ---
 
@@ -365,7 +364,7 @@ and errors are sanitised before reaching a client. The full checklist is in
 | 4 | Backend APIs, auth, search, admin CRUD | Complete |
 | 5 | Public frontend pages | Complete |
 | 6 | Admin dashboard | Complete |
-| 7 | Responsive, accessibility, SEO, performance | Not started |
+| 7 | Responsive, accessibility, SEO, performance | Complete |
 | 8 | Testing | Not started |
 | 9 | Deployment & documentation | Not started |
 

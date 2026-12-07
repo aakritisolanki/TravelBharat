@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Static assets are served verbatim, never compiled. Linting third-party
+    // or minified files here produces hundreds of meaningless findings.
+    "public/**",
   ]),
 ]);
 

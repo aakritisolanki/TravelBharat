@@ -3,6 +3,7 @@ import { Container, EmptyState, Section } from '@/components/ui';
 import { CardGrid, StateCard } from '@/components/cards';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import env from '@/lib/env';
+import { openGraph } from '@/lib/seo';
 import { getStates, getStats } from '@/lib/queries';
 import type { Region, StateSummary } from '@/types/api';
 
@@ -13,11 +14,11 @@ export const metadata: Metadata = {
   description:
     'Browse every Indian state and union territory covered by TravelBharat, grouped by region, with destination and city counts for each.',
   alternates: { canonical: '/explore' },
-  openGraph: {
-    title: 'Explore India — States & Union Territories | TravelBharat',
+  openGraph: openGraph({
+    title: 'Explore India — States & Union Territories',
     description: 'Browse Indian states and union territories, grouped by region.',
     url: '/explore',
-  },
+  }),
 };
 
 /** Display order and labels for the region groupings used by the API. */

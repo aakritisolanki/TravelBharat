@@ -35,6 +35,70 @@ const nextConfig: NextConfig = {
      */
     minimumCacheTTL: 2_592_000,
   },
+
+  async headers() {
+    return [{ source: '/:path*', headers: securityHeaders }];
+  },
 };
+
+/**
+ * The browser origin the client-side search box calls directly. Everything
+ * else reaches the API server-side, where CSP does not apply.
+ */
+const apiOrigin = (() => {
+  try {
+    return new URL(process.env.NEXT_PUBLIC_API_BASE_URL ?? 'http://localhost:5000').origin;
+  } catch {
+    return 'http://localhost:5000';
+  }
+})();
+
+/**
+ * Content Security Policy.
+ *
+ * HONEST LIMITATION: `script-src` includes 'unsafe-inline'. Next injects inline
+ * bootstrap and flight-data scripts, and removing that would require generating
+ * a per-request nonce in `proxy.ts` and threading it through every response —
+ * meaningful infrastructure that also forces every page to be dynamically
+ * rendered, which would undo the ISR strategy the whole site depends on.
+ *
+ * So this policy does not stop inline-script injection. What it does stop is
+ * arguably the more valuable half: loading script from any other origin,
+ * exfiltrating to an arbitrary endpoint (`connect-src`), being framed
+ * (`frame-ancestors`), plugin content (`object-src`), and `<base>` hijacking.
+ * Combined with React's automatic escaping and the fact that
+ * `dangerouslySetInnerHTML` appears in exactly one audited, escaped component,
+ * the residual XSS surface is small.
+ *
+ * A nonce-based policy is the right upgrade if the app ever renders
+ * user-authored HTML.
+ */
+const contentSecurityPolicy = [
+  "default-src 'self'",
+  "script-src 'self' 'unsafe-inline'",
+  // Tailwind and next/font emit inline <style>; there is no nonce-free way around it.
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data: blob: https://upload.wikimedia.org https://res.cloudinary.com https://*.tile.openstreetmap.org",
+  "font-src 'self' data:",
+  `connect-src 'self' ${apiOrigin}`,
+  "frame-ancestors 'none'",
+  "base-uri 'self'",
+  "form-action 'self'",
+  "object-src 'none'",
+  'upgrade-insecure-requests',
+].join('; ');
+
+const securityHeaders = [
+  { key: 'Content-Security-Policy', value: contentSecurityPolicy },
+  // Stops a response being reinterpreted as a different content type.
+  { key: 'X-Content-Type-Options', value: 'nosniff' },
+  // Redundant with frame-ancestors, kept for older browsers.
+  { key: 'X-Frame-Options', value: 'DENY' },
+  { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+  // The site needs none of these; denying them shrinks the attack surface.
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
+  // Only meaningful over HTTPS; harmless on localhost.
+  { key: 'Strict-Transport-Security', value: 'max-age=63072000; includeSubDomains; preload' },
+];
 
 export default nextConfig;

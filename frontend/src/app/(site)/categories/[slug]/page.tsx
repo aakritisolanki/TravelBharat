@@ -5,6 +5,7 @@ import { Container, EmptyState, Pagination, ButtonLink } from '@/components/ui';
 import { CardGrid, DestinationCard } from '@/components/cards';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import env from '@/lib/env';
+import { openGraph } from '@/lib/seo';
 import { ApiError } from '@/lib/api';
 import { getCategories, getCategory } from '@/lib/queries';
 
@@ -35,7 +36,7 @@ export async function generateMetadata({
       title,
       description,
       alternates: { canonical: `/categories/${slug}` },
-      openGraph: { title: `${title} | TravelBharat`, description, url: `/categories/${slug}` },
+      openGraph: openGraph({ title, description, url: `/categories/${slug}` }),
     };
   } catch {
     return { title: 'Category not found' };

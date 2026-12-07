@@ -26,7 +26,14 @@
   --color-ink-900: #1c1917;
   --color-ink-700: #3f3833;
   --color-ink-500: #6b6259;
-  --color-ink-400: #8a8079;
+  /**
+   * Darkened from #8a8079, which measured 3.64:1 against the sand-50 ground
+   * and failed WCAG AA for text. This value is 4.69:1. The token is used for
+   * small supporting copy, so fixing it here corrects every usage at once
+   * rather than leaving the trap in place for the next person who reaches
+   * for the lightest grey.
+   */
+  --color-ink-400: #7a7069;
 
   --color-line: #e7e0d6;
   --color-line-strong: #d6ccbd;
@@ -121,6 +128,29 @@
       var(--color-line-strong) 0 6px,
       transparent 6px 12px
     );
+  }
+
+  /**
+   * Scrim for text laid over a photograph.
+   *
+   * 70% is not arbitrary. Against the worst case — a pure-white photograph —
+   * this composites to roughly #605F5E, which gives white text 6.4:1 and
+   * text-white/80 4.8:1, both clear of WCAG AA. At the 65% used previously,
+   * text-white/80 measured 4.23:1 and failed. Since the underlying image is
+   * arbitrary content, the scrim has to hold up against the brightest one.
+   */
+  .photo-scrim {
+    background-color: color-mix(in srgb, var(--color-ink-900) 70%, transparent);
+  }
+
+  /**
+   * Attribution over a photograph. Carries its own opaque-enough background
+   * rather than relying on the image behind it, because a credit sitting on a
+   * bright patch of sky would otherwise be unreadable.
+   */
+  .photo-credit {
+    background-color: color-mix(in srgb, var(--color-ink-900) 72%, transparent);
+    color: rgb(255 255 255 / 0.92);
   }
 
   /* Readable prose without pulling in a typography plugin. */

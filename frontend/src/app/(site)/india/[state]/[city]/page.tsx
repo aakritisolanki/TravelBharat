@@ -7,6 +7,7 @@ import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { MapSection } from '@/components/destination/MapSection';
 import env from '@/lib/env';
+import { openGraph } from '@/lib/seo';
 import { ApiError } from '@/lib/api';
 import { getCity } from '@/lib/queries';
 
@@ -28,11 +29,14 @@ export async function generateMetadata({
       title,
       description,
       alternates: { canonical: `/india/${state}/${citySlug}` },
-      openGraph: {
-        title: `${title} | TravelBharat`,
+      openGraph: openGraph({
+        title,
         description,
         url: `/india/${state}/${citySlug}`,
-      },
+        image: data.city.heroImage
+          ? { url: data.city.heroImage.url, alt: data.city.heroImage.alt }
+          : undefined,
+      }),
     };
   } catch {
     return { title: 'City not found' };

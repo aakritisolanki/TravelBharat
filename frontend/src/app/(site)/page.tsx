@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -22,6 +23,14 @@ import type { DestinationCard as DestinationCardType } from '@/types/api';
  */
 
 export const revalidate = 3600;
+
+/**
+ * The homepage is reachable as `/`, `/?utm_source=…` and so on, so it needs a
+ * canonical like every other route — it was the one page missing one.
+ */
+export const metadata: Metadata = {
+  alternates: { canonical: '/' },
+};
 
 export default async function HomePage() {
   // One parallel round trip rather than a waterfall. Each is independently
@@ -89,8 +98,9 @@ export default async function HomePage() {
           ) : (
             <div className="bg-sand-200 h-full w-full" />
           )}
-          {/* Flat scrim rather than a gradient (PRD §24), sized for AA contrast. */}
-          <div className="bg-ink-900/62 absolute inset-0" />
+          {/* Flat scrim rather than a gradient (PRD §24), at the opacity that
+              keeps white text above AA even over a pure-white photograph. */}
+          <div className="photo-scrim absolute inset-0" />
         </div>
 
         <Container className="py-24 sm:py-32">
@@ -104,7 +114,7 @@ export default async function HomePage() {
               Explore India, one destination at a time.
             </h1>
 
-            <p className="mt-5 max-w-2xl text-lg text-white/85">
+            <p className="mt-5 max-w-2xl text-lg text-white/90">
               A structured guide to {stats?.destinations ?? 'hundreds of'} tourist destinations
               across {stats?.cities ?? 'dozens of'} cities — heritage, nature, faith and adventure,
               organised so you can actually find things.
@@ -114,7 +124,7 @@ export default async function HomePage() {
               <SearchBar size="lg" placeholder="Try “Jaipur”, “Kerala”, or “Amer Fort”…" />
             </div>
 
-            <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-white/70">
+            <p className="mt-4 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-white/85">
               <span>Popular:</span>
               {['Rajasthan', 'Taj Mahal', 'Kerala', 'Ladakh'].map((term) => (
                 <Link
@@ -130,7 +140,9 @@ export default async function HomePage() {
         </Container>
 
         {heroImage?.credit && (
-          <p className="absolute right-3 bottom-2 text-[11px] text-white/55">{heroImage.credit}</p>
+          <p className="photo-credit absolute right-3 bottom-2 max-w-[70%] truncate rounded px-1.5 py-0.5 text-[11px]">
+            {heroImage.credit}
+          </p>
         )}
       </section>
 
@@ -236,7 +248,7 @@ export default async function HomePage() {
           <h2 className="font-display text-3xl text-white sm:text-4xl">
             Start with a state. End up somewhere unexpected.
           </h2>
-          <p className="mx-auto mt-4 max-w-xl text-white/75">
+          <p className="mx-auto mt-4 max-w-xl text-white/90">
             Browse India state by state, narrow down to a city, and find what is actually worth
             seeing there.
           </p>
